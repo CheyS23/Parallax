@@ -286,7 +286,7 @@
           <h2 class="section-title">What you can do here</h2>
           <div class="cards three">
             <div class="card plain"><strong>Read</strong><p class="muted">Every Act and set of rules is laid out chapter by chapter, with links between provisions.</p></div>
-            <div class="card plain"><strong>Compare</strong><p class="muted">Check two Acts for overlapping or duplicate provisions, side by side.</p>
+            <div class="card plain"><strong>Compare</strong><p class="muted">Check two Acts for duplicate, overlapping or possibly conflicting provisions, side by side.</p>
               <a class="btn" href="#compare">Compare two Acts</a></div>
             <div class="card plain"><strong>Search</strong><p class="muted">The search bar at the top looks through the full text of everything in the library.</p></div>
             <div class="card plain"><strong>Ask AI</strong><p class="muted">Ask a question about any Act or rules. The answer cites the provisions it relies on.</p>
@@ -807,7 +807,7 @@ The conversation follows.`;
 
   // Routes are plain names so they survive in a published page's address:
   // ---- Compare: redundancy check between two Acts or sets of rules (or within one) ----
-  const cmp = { key: '', A: [], B: [], pairs: [], sel: 0, thr: 55, best: true };
+  const cmp = { key: '', A: [], B: [], pairs: [], sel: 0, thr: 55, best: true, conf: false };
 
   function sectionsOf(doc) {
     return doc.rules.map((r) => ({ num: String(r.n), heading: r.heading || '', body: r.blocks.map((b) => b.text).join('\n') }))
@@ -815,6 +815,7 @@ The conversation follows.`;
   }
 
   function cmpVisible() {
+    if (cmp.conf) return cmp.pairs.filter((p) => p.conf.length);  // every flagged pair, whatever its similarity
     let ps = cmp.pairs.filter((p) => p.cos * 100 >= cmp.thr);
     if (cmp.best) { const seen = new Set(); ps = ps.filter((p) => !seen.has(p.i) && seen.add(p.i)); }
     return ps;
@@ -831,10 +832,11 @@ The conversation follows.`;
     const stats = [
       [same ? cmp.A.length : cmp.A.length + ' / ' + cmp.B.length, same ? 'Provisions checked' : 'Provisions in each'],
       [count('dup'), 'Near-duplicate pairs'], [count('ov'), 'Substantial overlaps'], [count('rel'), 'Related pairs'],
+      [cmp.pairs.filter((p) => p.conf.length).length, 'Possible conflicts'],
       [Math.round(100 * covered / Math.max(1, cmp.A.length)) + '%', same ? 'of provisions resemble another one' : 'of the first text has a match in the second'],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
     if (!ps.length) {
-      box.innerHTML = `<div class="cmp-stats">${stats}</div><p class="muted">No pairs at this similarity level. Lower the minimum similarity.</p>`;
+      box.innerHTML = `<div class="cmp-stats">${stats}</div><p class="muted">${cmp.conf ? 'No possible conflicts found between these two. Untick the filter to see all matches.' : 'No pairs at this similarity level. Lower the minimum similarity.'}</p>`;
       return;
     }
     if (cmp.sel >= ps.length) cmp.sel = 0;
@@ -846,7 +848,7 @@ The conversation follows.`;
     box.innerHTML = `<div class="cmp-stats">${stats}</div>
       <div class="cmp-grid">
         <div class="cmp-list" id="cmpList">${shown.map((q, idx) => `<button type="button" class="cmp-pair ${idx === cmp.sel ? 'sel' : ''}" data-cmp="${idx}">
-            <span class="cmp-top"><span class="cmp-badge ${q.cls}">${C.CLASSES[q.cls].label}</span><b>${Math.round(q.cos * 100)}%</b></span>
+            <span class="cmp-top"><span><span class="cmp-badge ${q.cls}">${C.CLASSES[q.cls].label}</span>${q.conf.length ? ' <span class="cmp-badge conf">Possible conflict</span>' : ''}</span><b>${Math.round(q.cos * 100)}%</b></span>
             <span class="cmp-t"><i>${esc(cmp.A[q.i].num)}</i> ${esc(cmp.A[q.i].heading)}</span>
             <span class="cmp-t"><i>${esc(cmp.B[q.j].num)}</i> ${esc(cmp.B[q.j].heading)}</span></button>`).join('')}
           ${ps.length > shown.length ? `<p class="muted small">Showing the top ${shown.length} of ${ps.length} pairs. Raise the minimum similarity to narrow the list.</p>` : ''}</div>
@@ -854,6 +856,10 @@ The conversation follows.`;
           <div class="cmp-top"><span class="cmp-badge ${p.cls}">${C.CLASSES[p.cls].label}</span>
             <span><b>${Math.round(p.cos * 100)}%</b> similarity · <b>${Math.round(p.cont * 100)}%</b> shared wording</span></div>
           <p class="muted small">${C.CLASSES[p.cls].note} Highlighted text appears in both provisions.</p>
+          ${p.conf.length ? `<div class="cmp-conf"><h4>Possible conflict: differences to check</h4>
+            <p class="muted small">These clauses say nearly the same thing but differ in the words shown in bold. The difference may be deliberate; read both provisions in full.</p>
+            ${p.conf.map((c) => `<div class="cmp-conf-item"><span class="cmp-kind">${esc(C.KINDS[c.kind])}</span>
+              <p><i>${esc(a.num)}</i> ${C.markDiff(c.a, c.da, esc)}</p><p><i>${esc(b.num)}</i> ${C.markDiff(c.b, c.db, esc)}</p></div>`).join('')}</div>` : ''}
           <div class="cmp-side">${side(mA, a, b)}${side(mB, b, a)}</div>
         </div>
       </div>`;
@@ -871,7 +877,7 @@ The conversation follows.`;
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a></nav>
       <header class="chapter-head"><h1>Compare</h1>
-        <p class="muted">Check two Acts or sets of rules for overlapping or duplicate provisions, side by side. Pick the same one twice to look for repetition inside it.</p></header>
+        <p class="muted">Check two Acts or sets of rules for duplicate, overlapping or possibly conflicting provisions, side by side. Pick the same one twice to look inside a single text.</p></header>
       <form class="finder" id="cmpForm" onsubmit="return false">
         <label class="grow">First<select id="cmpA"><option value="">Choose an Act or rules</option>${options(valid ? ids[0] : '')}</select></label>
         <label class="grow">Second<select id="cmpB"><option value="">Choose an Act or rules</option>${options(valid ? ids[1] : '')}</select></label>
@@ -880,15 +886,17 @@ The conversation follows.`;
       ${valid ? `<div class="cmp-controls">
           <label>Minimum similarity <input type="range" id="cmpThr" min="20" max="95" step="5" value="${cmp.thr}"> <span id="cmpThrV">${cmp.thr}%</span></label>
           <label><input type="checkbox" id="cmpBest" ${cmp.best ? 'checked' : ''}> Best match only for each provision</label>
+          <label><input type="checkbox" id="cmpConf" ${cmp.conf ? 'checked' : ''}> Only possible conflicts</label>
         </div>
         <div id="cmpResults"><p class="muted">Comparing…</p></div>
-        <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant is a judgment for the reader.</p>`
+        <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. A possible conflict means two closely matching clauses differ in a figure, a time limit, shall or may, or a negative. Conflicts expressed in different words are not detected.</p>`
       : `${hosted ? '' : '<p class="muted small">Text not in the library? <a href="paste.html">Paste or upload two Acts</a> to compare them instead.</p>'}
         <p class="muted" id="cmpMsg">Or start with an example:</p>
         <div class="chips-row">
           <a class="chip-link" href="#compare~hindu-marriage-act-1955~special-marriage-act-1954">Hindu Marriage Act and Special Marriage Act</a>
           <a class="chip-link" href="#compare~tm-act-1999~gi-act-1999">Trade Marks Act and Geographical Indications Act</a>
           <a class="chip-link" href="#compare~water-act-1974~air-act-1981">Water Act and Air Act</a>
+          <a class="chip-link" href="#compare~code-on-wages-2019~social-security-code-2020">Code on Wages and Social Security Code</a>
           <a class="chip-link" href="#compare~contract-act-1872~contract-act-1872">Repetition inside the Contract Act</a>
         </div>`}`;
     if (!valid) return;
@@ -913,6 +921,7 @@ The conversation follows.`;
   });
   main.addEventListener('input', (e) => {
     if (e.target.id === 'cmpThr') { cmp.thr = Number(e.target.value); $('#cmpThrV').textContent = cmp.thr + '%'; cmp.sel = 0; renderCompareResults(); }
+    if (e.target.id === 'cmpConf') { cmp.conf = e.target.checked; cmp.sel = 0; renderCompareResults(); }
     if (e.target.id === 'cmpBest') { cmp.best = e.target.checked; cmp.sel = 0; renderCompareResults(); }
   });
   main.addEventListener('click', (e) => {

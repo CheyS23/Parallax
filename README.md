@@ -1,6 +1,6 @@
 # Statute Redundancy Explorer
 
-Read Indian Acts and rules, and check them for overlapping or duplicate provisions side by side.
+Read Indian Acts and rules, and check them for duplicate, overlapping or possibly conflicting provisions side by side.
 
 **Live site:** https://cheys23.github.io/statute-redundancy-explorer/
 
@@ -10,7 +10,8 @@ The site opens on **Rulebook**, a reader with a library of 79 Acts and sets of r
 
 - **Library:** 73 Acts and 6 sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name.
 - **Reader:** each text laid out section by section, with links between provisions, bookmarks and full-text search across the library.
-- **Compare:** pick two Acts or sets of rules and see matching provisions labelled as near-duplicate, substantial overlap or related, with shared wording highlighted. Pick the same text twice to look for repetition inside it.
+- **Compare:** pick two Acts or sets of rules and see matching provisions labelled as near-duplicate, substantial overlap or related, with shared wording highlighted. Pick the same text twice to look inside a single text.
+- **Possible conflicts:** within matching provisions, Compare flags clauses that say nearly the same thing but differ in a figure, a time limit, shall or may, or a negative. For example, the Code on Wages allows removal-of-difficulties orders for three years and the Code on Social Security for two.
 - **Paste or upload:** [`paste.html`](paste.html) is the original explorer. Paste text or load a `.txt`, `.pdf` or `.docx` file for Acts that are not in the library. Nothing is uploaded; reading PDF and Word files fetches a reader library from a CDN the first time.
 
 The work grew out of statutory analysis of state business, welfare fund and cess legislation, where the same boards, contributions and recovery clauses recur across Acts.
@@ -20,7 +21,9 @@ The work grew out of statutory analysis of state business, welfare fund and cess
 - **Similarity:** cosine similarity of TF-IDF weighted words across all sections of both texts.
 - **Shared wording:** the share of three-word phrases in the shorter section that also appear in the other.
 
-The score is a text measure. It finds candidates for review; whether two provisions are legally redundant is a judgment for the reader.
+- **Possible conflict:** each provision is split into clauses; a clause is paired with the closest clause on the other side (at least 60% of words in common), and the pair is flagged when the few words that differ include a number on both sides, shall against may, or a negative on one side only. Cross-references, list markers and years are ignored.
+
+These are text measures. They find candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. A flagged difference may be deliberate, and a conflict expressed in different words will not be found.
 
 ## Sources and limits
 

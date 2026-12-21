@@ -329,3 +329,17 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
   header.top .topnav { margin-left: auto; gap: 12px; }
   .topnav a[href="#library"] { display: none; }
 }
+
+/* Possible conflicts */
+.cmp-badge.conf { background: #fbe3e0; color: #8a2a1f; border-color: #eab8b1; }
+.cmp-conf { border: 1px solid #eab8b1; border-left-width: 4px; border-radius: 8px; padding: 10px 14px; margin: 12px 0 4px; }
+.cmp-conf h4 { margin: 0 0 4px; font: 600 15px var(--sans); }
+.cmp-conf-item { border-top: 1px solid var(--line); padding: 8px 0 2px; }
+.cmp-conf-item p { margin: 4px 0; font: 14.5px/1.5 var(--serif); }
+.cmp-conf-item i { font-style: normal; color: var(--muted); font: 12px var(--sans); margin-right: 6px; }
+.cmp-kind { font: 600 12px var(--sans); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.cmp-diff { background: #fbe3e0; color: #8a2a1f; border-radius: 3px; padding: 0 2px; }
+@media (prefers-color-scheme: dark) {
+  .cmp-badge.conf, .cmp-diff { background: #4a1f1a; color: #f5c2bb; border-color: #7a3a32; }
+  .cmp-conf { border-color: #7a3a32; }
+}
