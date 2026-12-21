@@ -213,6 +213,20 @@
     }).join('');
   }
 
+  // "6 Acts", "1 Act · 1 set of rules": only what is there, in the right number.
+  function countLine(list) {
+    const a = list.filter((m) => m.kind === 'act').length, r = list.length - a;
+    return [a ? a + (a === 1 ? ' Act' : ' Acts') : '', r ? r + (r === 1 ? ' set of rules' : ' sets of rules') : ''].filter(Boolean).join(' · ');
+  }
+
+  // The last few entries opened in this browser, newest first, for "Continue reading" on the home page.
+  function recentIds() {
+    try { return JSON.parse(localStorage.getItem('rulebook.recent') || '[]'); } catch (e) { return []; }
+  }
+  function noteOpened(id) {
+    try { localStorage.setItem('rulebook.recent', JSON.stringify([id, ...recentIds().filter((x) => x !== id)].slice(0, 5))); } catch (e) { /* no storage here */ }
+  }
+
   function viewLibrary(kind) {
     state.current = null;
     renderToc();
@@ -235,6 +249,10 @@
           <p class="muted">${blurb}</p>
           <p class="muted small">${byPlace(list).map((g) => esc(g.place) + ' (' + g.items.length + ')').join(' · ')}</p></a>`;
       const everything = byPlace(state.library);
+      const chip = (m) => `<a class="chip-link" href="#${m.id}">${esc(m.short || m.title)}</a>`;
+      const recent = recentIds().map(meta).filter(Boolean);
+      const popular = ['contract-act-1872', 'bns-2023', 'companies-act-2013', 'consumer-protection-act-2019', 'hindu-marriage-act-1955',
+        'transfer-of-property-act-1882', 'it-act-2000', 'code-on-wages-2019', 'rti-act-2005', 'tm-act-1999'].map(meta).filter(Boolean);
       main.innerHTML = `
         <section class="hero home">
           <p class="eyebrow">Welcome to Rulebook</p>
@@ -245,6 +263,9 @@
         </section>
         <div id="homeResults" hidden>${placeSections(state.library, true)}</div>
         <div id="homeDefault">
+          ${recent.length ? `<h2 class="section-title">Continue reading</h2><div class="chips-row">${recent.map(chip).join('')}</div>` : ''}
+          <h2 class="section-title">Often opened</h2>
+          <div class="chips-row">${popular.map(chip).join('')}</div>
           <h2 class="section-title">Browse</h2>
           <div class="cards two">
             ${tile('#acts', 'Acts', acts, 'Legislation passed by Parliament and the State legislatures.')}
@@ -254,13 +275,13 @@
           <div class="cards three">
             ${[...new Set(state.library.map((m) => m.subject))].sort().map((x) => `<button type="button" class="card state" data-area-pick="${esc(x)}">
               <strong>${esc(x)}</strong>
-              <span class="muted small">${state.library.filter((m) => m.subject === x && m.kind === 'act').length} Acts · ${state.library.filter((m) => m.subject === x && m.kind !== 'act').length} sets of rules</span></button>`).join('')}
+              <span class="muted small">${countLine(state.library.filter((m) => m.subject === x))}</span></button>`).join('')}
           </div>
           <h2 class="section-title">By State</h2>
           <div class="cards three">
             ${everything.map((g) => `<button type="button" class="card state" data-pick="${placeId(g.place)}">
               <strong>${esc(g.place)}</strong>
-              <span class="muted small">${g.items.filter((m) => m.kind === 'act').length} Acts · ${g.items.filter((m) => m.kind !== 'act').length} sets of rules</span></button>`).join('')}
+              <span class="muted small">${countLine(g.items)}</span></button>`).join('')}
           </div>
           <h2 class="section-title">What you can do here</h2>
           <div class="cards three">
@@ -863,7 +884,13 @@ The conversation follows.`;
         <div id="cmpResults"><p class="muted">Comparing…</p></div>
         <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant is a judgment for the reader.</p>`
       : `${hosted ? '' : '<p class="muted small">Text not in the library? <a href="paste.html">Paste or upload two Acts</a> to compare them instead.</p>'}
-        <p class="muted" id="cmpMsg">Try the Hindu Marriage Act against the Special Marriage Act, or the Trade Marks Act against the Geographical Indications Act.</p>`}`;
+        <p class="muted" id="cmpMsg">Or start with an example:</p>
+        <div class="chips-row">
+          <a class="chip-link" href="#compare~hindu-marriage-act-1955~special-marriage-act-1954">Hindu Marriage Act and Special Marriage Act</a>
+          <a class="chip-link" href="#compare~tm-act-1999~gi-act-1999">Trade Marks Act and Geographical Indications Act</a>
+          <a class="chip-link" href="#compare~water-act-1974~air-act-1981">Water Act and Air Act</a>
+          <a class="chip-link" href="#compare~contract-act-1872~contract-act-1872">Repetition inside the Contract Act</a>
+        </div>`}`;
     if (!valid) return;
     const key = ids.join('~');
     if (cmp.key !== key) {
@@ -912,6 +939,7 @@ The conversation follows.`;
         .sort((x, y) => y.id.length - x.id.length)[0];
       if (!m) return viewNotFound();
       const id = m.id;
+      noteOpened(id);
       const rest = hash.slice(id.length + 1);
       if (!rest) return await viewOverview(id);
       const part = /^(c|r|a)-(.+)$/.exec(rest);
