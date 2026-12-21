@@ -1,0 +1,263 @@
+{
+ "cases": [
+  {
+   "id": "child-marriage",
+   "title": "A child marriage is valid, but sex within it is a crime",
+   "kind": [
+    "In spirit"
+   ],
+   "acts": [
+    [
+     "child-marriage-act-2006",
+     [
+      "3"
+     ]
+    ],
+    [
+     "pocso-act-2012",
+     [
+      "2",
+      "3",
+      "42A"
+     ]
+    ],
+    [
+     "hindu-marriage-act-1955",
+     [
+      "5",
+      "18"
+     ]
+    ],
+    [
+     "bns-2023",
+     [
+      "63"
+     ]
+    ]
+   ],
+   "conflict": "The Prohibition of Child Marriage Act makes a child marriage voidable, not void: it stands unless the child later asks a court to annul it (section 3). The Hindu Marriage Act sets minimum ages but only punishes a breach; the marriage is not made void (sections 5 and 18). The POCSO Act treats every person under eighteen as a child and makes any sexual act with a child an offence, with no exception for marriage (sections 2 and 3).",
+   "problem": "One law recognises the marriage while another makes its consummation a serious crime. Until 2017 the criminal code added a third position, exempting a husband where the wife was over fifteen. Husbands, families, police and courts faced three different ages and three different answers.",
+   "outcome": "In Independent Thought v. Union of India (Supreme Court, 11 October 2017) the Court read the criminal-code exception down so that it does not apply where the wife is under eighteen, bringing it into line with POCSO. The Bharatiya Nyaya Sanhita now states eighteen (section 63). Child marriages remain voidable rather than void, so the tension between the marriage laws and POCSO is still there.",
+   "source": [
+    "Supreme Court Observer: Exception to rape within child marriages",
+    "https://www.scobserver.in/cases/independent-thought-union-of-india-exception-to-rape-within-child-marriages-case-background/"
+   ],
+   "compare": [
+    "child-marriage-act-2006",
+    "pocso-act-2012"
+   ]
+  },
+  {
+   "id": "sarfaesi-rent",
+   "title": "A bank may take the property; the tenant may not be evicted",
+   "kind": [
+    "In letter",
+    "In spirit"
+   ],
+   "acts": [
+    [
+     "sarfaesi-act-2002",
+     [
+      "13",
+      "14",
+      "35"
+     ]
+    ],
+    [
+     "mh-rent-control-act-1999",
+     [
+      "15",
+      "16"
+     ]
+    ]
+   ],
+   "conflict": "The SARFAESI Act lets a bank take possession of mortgaged property without going to court (sections 13 and 14) and says it overrides any inconsistent law (section 35). The Maharashtra Rent Control Act says a landlord cannot recover possession from a tenant who pays the rent, except on the grounds it lists (sections 15 and 16).",
+   "problem": "When a landlord defaulted on a loan, banks used SARFAESI to remove tenants who had done nothing wrong, and tenants relied on the Rent Control Act to stay. Both sides had a statute on their side.",
+   "outcome": "In Vishal N. Kalsaria v. Bank of India (Supreme Court, 20 January 2016) the Court held that the two Acts operate in different fields and that tenants protected by the Rent Control Act cannot be dispossessed in a bank's action against the landlord, despite the override clause.",
+   "source": [
+    "IndiaLaw: Vishal N. Kalsaria v. Bank of India",
+    "https://www.indialaw.in/blog/real-estate/vishal-n-kalsaria-v-bank-of-india-ors/"
+   ],
+   "compare": [
+    "sarfaesi-act-2002",
+    "mh-rent-control-act-1999"
+   ]
+  },
+  {
+   "id": "arbitration-consumer",
+   "title": "The court must send the dispute to arbitration; the consumer may stay in the consumer forum",
+   "kind": [
+    "In letter"
+   ],
+   "acts": [
+    [
+     "arbitration-act-1996",
+     [
+      "8"
+     ]
+    ],
+    [
+     "consumer-protection-act-2019",
+     [
+      "100"
+     ]
+    ]
+   ],
+   "conflict": "The Arbitration Act says a judicial authority shall refer the parties to arbitration where there is an arbitration agreement (section 8). The Consumer Protection Act says its remedies are in addition to, and not in derogation of, any other law (section 100).",
+   "problem": "Builders and service providers put arbitration clauses in standard contracts and then asked consumer forums to stop hearing complaints and send buyers to arbitration. Buyers argued the consumer remedy could not be taken away by a clause in a form.",
+   "outcome": "In Emaar MGF Land v. Aftab Singh (Supreme Court, 2018) the Court held that an arbitration clause does not oust the consumer forum, even after section 8 was strengthened in 2015. The consumer may choose which route to take.",
+   "source": [
+    "Khaitan & Co: Supreme Court rules on the arbitrability of consumer disputes",
+    "https://www.khaitanco.com/thought-leadership/supreme-court-rules-on-the-arbitrability-of-consumer-disputes"
+   ],
+   "compare": [
+    "arbitration-act-1996",
+    "consumer-protection-act-2019"
+   ]
+  },
+  {
+   "id": "appeal-period",
+   "title": "How long to appeal an arbitration order: no period, 90 days, 120 days or 60 days",
+   "kind": [
+    "In letter"
+   ],
+   "acts": [
+    [
+     "arbitration-act-1996",
+     [
+      "37",
+      "43"
+     ]
+    ],
+    [
+     "commercial-courts-act-2015",
+     [
+      "13",
+      "21"
+     ]
+    ],
+    [
+     "limitation-act-1963",
+     [
+      "5",
+      "29"
+     ]
+    ]
+   ],
+   "conflict": "The Arbitration Act allows an appeal against certain orders but sets no time limit for it (section 37). The Limitation Act supplies general periods for appeals. The Commercial Courts Act sets sixty days for appeals in commercial matters and overrides inconsistent law (sections 13 and 21).",
+   "problem": "Three statutes pointed to different deadlines for the same appeal, and courts disagreed. An earlier Supreme Court decision had borrowed a 120-day outer limit from another section of the Arbitration Act. Parties lost appeals, or had late ones admitted, depending on which reading the court adopted.",
+   "outcome": "In Government of Maharashtra v. Borse Brothers Engineers and Contractors (Supreme Court, 19 March 2021) a three-judge bench overruled the earlier decision and held that the sixty days in the Commercial Courts Act govern these appeals in commercial disputes, with delay to be excused only by way of exception.",
+   "source": [
+    "Supreme Court of India: judgment of 19 March 2021",
+    "https://api.sci.gov.in/supremecourt/2021/195/195_2021_33_1501_27050_Judgement_19-Mar-2021.pdf"
+   ],
+   "compare": [
+    "arbitration-act-1996",
+    "commercial-courts-act-2015"
+   ]
+  },
+  {
+   "id": "rera-ibc",
+   "title": "Two Acts each say they override every other law",
+   "kind": [
+    "In letter"
+   ],
+   "acts": [
+    [
+     "rera-2016",
+     [
+      "88",
+      "89"
+     ]
+    ],
+    [
+     "insolvency-code-2016",
+     [
+      "14",
+      "238"
+     ]
+    ]
+   ],
+   "conflict": "The real estate Act says it has effect notwithstanding anything inconsistent in any other law (section 89). The Insolvency and Bankruptcy Code says the same thing about itself in almost the same words (section 238). When a builder becomes insolvent, the Code freezes all proceedings (section 14), including a homebuyer's claim under the real estate Act.",
+   "problem": "Homebuyers with orders from the real estate regulator found them stalled by insolvency proceedings, and builders challenged homebuyers' right to use the Code at all. Each side pointed to its Act's override clause.",
+   "outcome": "In Pioneer Urban Land and Infrastructure v. Union of India (Supreme Court, 9 August 2019) the Court held that the two Acts should be read together where possible, and that in a real conflict the Code prevails, partly because the real estate Act also says it is in addition to other laws (section 88).",
+   "source": [
+    "BCAJ: IBC or RERA, and the winner is",
+    "https://bcajonline.org/journal/ibc-or-rera-and-the-winner-is/"
+   ],
+   "compare": [
+    "rera-2016",
+    "insolvency-code-2016"
+   ]
+  },
+  {
+   "id": "msme-arbitration",
+   "title": "The contract names an arbitrator; the small-business Act names a different forum",
+   "kind": [
+    "In letter"
+   ],
+   "acts": [
+    [
+     "msme-act-2006",
+     [
+      "18",
+      "24"
+     ]
+    ],
+    [
+     "arbitration-act-1996",
+     [
+      "8"
+     ]
+    ]
+   ],
+   "conflict": "The Arbitration Act gives effect to the parties' own arbitration agreement. The MSME Development Act lets a small supplier take a payment dispute to a statutory council, notwithstanding any other law (section 18), and gives that part of the Act overriding effect (section 24).",
+   "problem": "Buyers insisted on the arbitrator and seat named in the contract; small suppliers went to the council near them. Parallel proceedings and challenges to jurisdiction followed.",
+   "outcome": "In Gujarat State Civil Supplies Corporation v. Mahakali Foods (Supreme Court, 31 October 2022) the Court held that the MSME Act's dispute provisions override the Arbitration Act, so a supplier can go to the council even where the contract has its own arbitration clause.",
+   "source": [
+    "Supreme Court of India: judgment of 31 October 2022",
+    "https://api.sci.gov.in/supremecourt/2020/21518/21518_2020_1_1503_39396_Judgement_31-Oct-2022.pdf"
+   ],
+   "compare": [
+    "msme-act-2006",
+    "arbitration-act-1996"
+   ]
+  },
+  {
+   "id": "competition-patents",
+   "title": "Two regulators for the same patent licensing dispute",
+   "kind": [
+    "In spirit"
+   ],
+   "acts": [
+    [
+     "competition-act-2002",
+     [
+      "3",
+      "4",
+      "60",
+      "62"
+     ]
+    ],
+    [
+     "patents-act-1970",
+     [
+      "84",
+      "140"
+     ]
+    ]
+   ],
+   "conflict": "The Competition Act prohibits anti-competitive agreements and abuse of a dominant position, and overrides inconsistent law (sections 3, 4 and 60). The Patents Act has its own remedies for abusive patent licensing: compulsory licences and a bar on restrictive conditions (sections 84 and 140). Neither Act says which applies when a patent holder's licensing terms are challenged.",
+   "problem": "Patent holders faced investigation by the Competition Commission for conduct the Patents Act already regulates through the Controller of Patents. The question of which body had authority was litigated for about a decade.",
+   "outcome": "In Telefonaktiebolaget LM Ericsson v. Competition Commission of India (Delhi High Court, Division Bench, July 2023) the court held that the Patents Act, as the special law, governs these disputes and quashed the Commission's proceedings. Check the current position on appeal before relying on it.",
+   "source": [
+    "Business Standard: Patent rights disputes to be examined under Patents Act",
+    "https://business-standard.com/india-news/patents-rights-disputes-to-be-examined-under-patents-act-delhi-hc-123071400918_1.html"
+   ],
+   "compare": [
+    "competition-act-2002",
+    "patents-act-1970"
+   ]
+  }
+ ]
+}

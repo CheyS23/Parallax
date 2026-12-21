@@ -258,7 +258,7 @@
         <section class="hero home">
           <p class="eyebrow">Welcome to Parallax</p>
           <h1>See where Indian laws overlap and conflict.</h1>
-          <p>A selection of ${state.library.length} Acts and sets of rules, mostly central, not a complete collection. Read any of them section by section, or <a href="#compare">check one against the rest</a> for overlapping and possibly conflicting provisions. To open one, pick a State or an area of law, or start typing a name<span class="ai-only">; you can also ask the AI assistant a question in plain language</span>.</p>
+          <p>A selection of ${state.library.length} Acts and sets of rules, mostly central, not a complete collection. Read any of them section by section, or <a href="#compare">check one against the rest</a> for overlapping and possibly conflicting provisions. See <a href="#cases">real conflicts the courts have had to resolve</a>. To open one, pick a State or an area of law, or start typing a name<span class="ai-only">; you can also ask the AI assistant a question in plain language</span>.</p>
           ${finderHtml(state.library, 'Click for the full list, or start typing a name such as Contract', true)}
           <p class="muted" id="finderEmpty" hidden>Nothing in the library matches that yet. Try fewer letters, another State or another area of law.</p>
         </section>
@@ -289,6 +289,8 @@
             <div class="card plain"><strong>Read</strong><p class="muted">Every Act and set of rules is laid out chapter by chapter, with links between provisions.</p></div>
             <div class="card plain"><strong>Compare</strong><p class="muted">Check two Acts for duplicate, overlapping or possibly conflicting provisions, side by side.</p>
               <a class="btn" href="#compare">Compare two Acts</a></div>
+            <div class="card plain"><strong>Documented conflicts</strong><p class="muted">Seven real cases where two Acts collided and a court had to choose, with the provisions on each side.</p>
+              <a class="btn" href="#cases">See the cases</a></div>
             <div class="card plain"><strong>Search</strong><p class="muted">The search bar at the top looks through the full text of everything in the library.</p></div>
             <div class="card plain"><strong>Ask AI</strong><p class="muted">Ask a question about any Act or rules. The answer cites the provisions it relies on.</p>
               <button type="button" class="btn" data-act="ask">Ask a question</button></div>
@@ -432,6 +434,31 @@
       ${forms}
       ${annex.text ? `<pre class="annex">${esc(annex.text)}</pre>` : ''}`;
     window.scrollTo(0, 0);
+  }
+
+  // ---- Documented conflicts: cases where courts had to decide between two Acts ----
+  let casesData = null;
+  async function viewCases() {
+    state.current = null;
+    renderToc();
+    document.title = 'Documented conflicts · Parallax';
+    if (!casesData) casesData = (await (await fetch('data/cases.json')).json()).cases;
+    const ref = (id, n) => { const m = meta(id); return `<a href="#${id}-r-${encodeURIComponent(n)}">${words(m).unit.toLowerCase()} ${esc(n)}</a>`; };
+    main.innerHTML = `
+      <nav class="crumbs"><a href="#library">Home</a></nav>
+      <header class="chapter-head"><h1>Documented conflicts</h1>
+        <p class="muted">Real cases where two Acts in this library pulled in different directions and a court had to decide between them. Each one links to the provisions involved, so you can read both sides and run the comparison yourself.</p></header>
+      <div class="case-list">${casesData.map((c) => `<article class="case" id="case-${c.id}">
+          <div class="case-kinds">${c.kind.map((k) => `<span class="cmp-badge ${k === 'In letter' ? 'conf' : 'mean'}">Conflict ${esc(k.toLowerCase())}</span>`).join(' ')}</div>
+          <h2>${esc(c.title)}</h2>
+          <ul class="case-acts">${c.acts.map(([id, ns]) => `<li><a href="#${id}"><b>${esc(meta(id).short)}</b></a> ${statusBadge(meta(id))} <span class="muted">${ns.map((n) => ref(id, n)).join(', ')}</span></li>`).join('')}</ul>
+          <h3>What the Acts say</h3><p>${esc(c.conflict)}</p>
+          <h3>The problem it caused</h3><p>${esc(c.problem)}</p>
+          <h3>How it was dealt with</h3><p>${esc(c.outcome)}</p>
+          <p class="case-foot"><a class="btn primary" href="#compare~${c.compare[0]}~${c.compare[1]}">Compare these two Acts</a>
+            <a class="btn" href="${esc(c.source[1])}" target="_blank" rel="noopener">Source: ${esc(c.source[0])}</a></p>
+        </article>`).join('')}</div>
+      <p class="muted small">These summaries are a starting point, not legal advice. Each rests on the source linked under it; read the judgment itself and check for later decisions before relying on any of them. The automatic check on the Compare page works on wording and stated terms, so it will not find every conflict of this kind on its own.</p>`;
   }
 
   function viewNotFound() {
@@ -983,6 +1010,7 @@ The conversation follows.`;
         <div id="cmpResults"><p class="muted">Comparing…</p></div>
         <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. Provisions are matched on wording and on legal concepts, so differently worded provisions on the same subject can be found. A possible conflict means matching clauses differ in a figure, shall or may, or a negative, or that two provisions on the same subject set a different time limit, term of imprisonment, fine or age. The difference may be deliberate, and a conflict that turns on reasoning rather than a stated term can still be missed.</p>`
       : `${hosted ? '' : '<p class="muted small">Text not in the library? <a href="paste.html">Paste or upload two Acts</a> to compare them instead.</p>'}
+        <p class="muted">Want proof that this happens? See <a href="#cases">seven documented conflicts</a> between Acts in the library.</p>
         <p class="muted" id="cmpMsg">Or start with an example:</p>
         <div class="chips-row">
           <a class="chip-link" href="#compare~hindu-marriage-act-1955~special-marriage-act-1954">Hindu Marriage Act and Special Marriage Act</a>
@@ -1042,6 +1070,7 @@ The conversation follows.`;
       if (hash === 'saved') return await viewSaved();
       if (hash === 'acts') return viewLibrary('act');
       if (hash === 'rules') return viewLibrary('rules');
+      if (hash === 'cases') return await viewCases();
       if (hash === 'compare' || hash.startsWith('compare~')) return await viewCompare(hash.split('~').slice(1));
       if (hash === 'search') return state.query ? await viewSearch(state.query) : viewLibrary();
       const m = state.library.filter((x) => hash === x.id || hash.startsWith(x.id + '-'))

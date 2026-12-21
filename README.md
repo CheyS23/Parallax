@@ -12,6 +12,7 @@ The site opens on a reader with a library of 79 Acts and sets of rules, and a **
 - **Find overlaps:** type the name of one Act and the site checks it against every other text in the library, ranking the ones with overlapping or possibly conflicting provisions.
 - **Matching in substance:** provisions are also matched on legal concepts (fine, penalty and punishable count as one idea), so differently worded provisions on the same subject are found, and two provisions on the same subject that set a different time limit, term of imprisonment, fine or age are flagged as possible conflicts.
 - **In force or not:** every Act and set of rules carries a status label.
+- **Documented conflicts:** seven real cases where two Acts in the library collided and a court had to choose between them, each linked to the provisions on both sides and to its source.
 - **Reader:** each text laid out section by section, with links between provisions, bookmarks and full-text search across the library.
 - **Compare:** pick two Acts or sets of rules and see matching provisions labelled as near-duplicate, substantial overlap or related, with shared wording highlighted. Pick the same text twice to look inside a single text.
 - **Possible conflicts:** within matching provisions, Compare flags clauses that say nearly the same thing but differ in a figure, a time limit, shall or may, or a negative. For example, the Code on Wages allows removal-of-difficulties orders for three years and the Code on Social Security for two.
