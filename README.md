@@ -6,6 +6,8 @@ Read Indian Acts and rules, and check them for duplicate, overlapping or possibl
 
 The site opens on a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
 
+**Status:** a project in progress. The site works and can be tried now; the library, the checks and the list of documented conflicts are still being extended.
+
 ## Try it
 
 - **[Three-minute tour](https://cheys23.github.io/Parallax/#tour)**: five steps through the live site, from a real conflict between two Acts to the tool finding it.
