@@ -385,3 +385,8 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .combo-item { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); font: 400 15px var(--sans); text-transform: none; letter-spacing: 0; padding: 9px 10px; border-radius: 7px; cursor: pointer; }
 .combo-item:hover, .combo-item.on { background: var(--accent-soft); color: var(--accent); }
 .combo-none { margin: 0; padding: 9px 10px; font: 400 14px var(--sans); text-transform: none; letter-spacing: 0; color: var(--muted); }
+
+.finder label.grow input[data-combo] { padding-right: 44px; }
+.finder label.grow input[data-combo]::-webkit-calendar-picker-indicator { display: none !important; }
+.combo-arrow { position: absolute; right: 6px; bottom: 5px; width: 34px; height: 34px; border: 0; border-radius: 7px; background: none; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.combo-arrow:hover { background: var(--accent-soft); color: var(--accent); }

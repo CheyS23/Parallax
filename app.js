@@ -191,7 +191,7 @@
             ${areas.map((x) => `<option value="${esc(x)}">${esc(x)} (${list.filter((m) => m.subject === x).length})</option>`).join('')}
           </select></label>
         <label class="grow">Name
-           <input id="nameFind" type="search" data-combo="nameList" autocomplete="off" placeholder="${placeholder}">
+           <input id="nameFind" type="search" data-combo="nameList" autocomplete="off" placeholder="${placeholder}"><button type="button" class="combo-arrow" data-combo-for="nameFind" aria-label="Show the full list" tabindex="-1">▾</button>
           <datalist id="nameList">${list.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
       </form>
       <p class="muted small" id="finderCount" aria-live="polite"></p>`;
@@ -965,7 +965,7 @@ The conversation follows.`;
       <header class="chapter-head"><h1>Compare</h1>
         <p class="muted">Type the name of an Act or set of rules and Parallax checks it against every other text in the library, listing the ones with overlapping or possibly conflicting provisions. You can also pick two to compare side by side, or the same one twice to look inside a single text.</p></header>
       <form class="finder" id="cmpForm" onsubmit="return false">
-        <label class="grow">Act or rules to check<input id="cmpType" data-combo="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
+        <label class="grow">Act or rules to check<input id="cmpType" data-combo="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}"><button type="button" class="combo-arrow" data-combo-for="cmpType" aria-label="Show the full list" tabindex="-1">▾</button>
           <datalist id="cmpNames">${state.library.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
         <label class="grow">Check against<select id="cmpB"><option value="all" ${!valid || scanAll ? 'selected' : ''}>Every other text in the library</option>${options(valid && !scanAll ? ids[1] : '')}</select></label>
         <button type="submit" class="btn primary" id="cmpGo">Find overlaps</button>
@@ -1093,7 +1093,7 @@ The conversation follows.`;
   // ---- Dropdown of names under a text box (drawn in the page, so it opens the same in every browser) ----
   let combo = null;  // { input, box, at }
   function comboClose() { if (combo) { combo.box.remove(); combo = null; } }
-  function comboOpen(input) {
+  function comboOpen(input, all) {
     if (!combo || combo.input !== input) {
       comboClose();
       const box = document.createElement('div');
@@ -1102,7 +1102,7 @@ The conversation follows.`;
       input.parentElement.appendChild(box);
       combo = { input, box, at: -1 };
     }
-    const typed = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const typed = all ? [] : input.value.toLowerCase().split(/\s+/).filter(Boolean);
     const names = [...document.querySelectorAll('#' + input.dataset.combo + ' option')].map((o) => o.value)
       .filter((t) => typed.every((w) => t.toLowerCase().includes(w)));
     combo.at = -1;
@@ -1119,6 +1119,15 @@ The conversation follows.`;
   }
   document.addEventListener('focusin', (e) => { if (e.target.dataset && e.target.dataset.combo) comboOpen(e.target); });
   document.addEventListener('click', (e) => {
+    const arrow = e.target.closest('.combo-arrow');
+    if (arrow) {  // the arrow shows every name, or closes the list if it is open
+      const input = document.getElementById(arrow.dataset.comboFor);
+      if (combo && combo.input === input && combo.fromArrow) return comboClose();
+      input.focus();
+      comboOpen(input, true);
+      combo.fromArrow = true;
+      return;
+    }
     if (e.target.dataset && e.target.dataset.combo) return comboOpen(e.target);
     if (combo && !e.target.closest('.combo')) comboClose();
   });
