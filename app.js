@@ -256,8 +256,8 @@
       main.innerHTML = `
         <section class="hero home">
           <p class="eyebrow">Welcome to Parallax</p>
-          <h1>Find and read Indian law, by State.</h1>
-          <p>Acts and the rules made under them, section by section. Pick a State or an area of law, start typing a name<span class="ai-only">, or ask the AI assistant a question in plain language</span>.</p>
+          <h1>See where Indian laws overlap and conflict.</h1>
+          <p>A selection of ${state.library.length} Acts and sets of rules, mostly central, not a complete collection. Read any of them section by section, or <a href="#compare">check one against the rest</a> for overlapping and possibly conflicting provisions. To open one, pick a State or an area of law, or start typing a name<span class="ai-only">; you can also ask the AI assistant a question in plain language</span>.</p>
           ${finderHtml(state.library, 'Start typing the name of an Act or rules, such as Contract', true)}
           <p class="muted" id="finderEmpty" hidden>Nothing in the library matches that yet. Try fewer letters, another State or another area of law.</p>
         </section>
@@ -300,7 +300,7 @@
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a></nav>
       <header class="chapter-head"><h1>${kind === 'act' ? 'Acts' : 'Rules'}</h1>
-        <p class="muted">${kind === 'act' ? 'Legislation by State and area of law. Central Acts apply across India.' : 'Rules and regulations by State and area of law, each made under a parent Act.'}</p></header>
+        <p class="muted">${kind === 'act' ? 'A selection of Acts by State and area of law, not a complete list. Central Acts apply across India.' : 'A selection of rules and regulations by State and area of law, each made under a parent Act. Not a complete list.'}</p></header>
       ${tabs}
       ${area(kind === 'act' ? acts : rules)}`;
   }
