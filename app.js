@@ -290,7 +290,7 @@
             <div class="card plain"><strong>Read</strong><p class="muted">Every Act and set of rules is laid out chapter by chapter, with links between provisions.</p></div>
             <div class="card plain"><strong>Compare</strong><p class="muted">Check two Acts for duplicate, overlapping or possibly conflicting provisions, side by side.</p>
               <a class="btn" href="#compare">Compare two Acts</a></div>
-            <div class="card plain"><strong>Documented conflicts</strong><p class="muted">Seven real cases where two Acts collided and a court had to choose, with the provisions on each side.</p>
+            <div class="card plain"><strong>Documented conflicts</strong><p class="muted">Seven real cases where two or more Acts collided and a court had to choose, with the provisions on each side.</p>
               <a class="btn" href="#cases">See the cases</a></div>
             <div class="card plain"><strong>Search</strong><p class="muted">The search bar at the top looks through the full text of everything in the library.</p></div>
             <div class="card plain"><strong>Ask AI</strong><p class="muted">Ask a question about any Act or rules. The answer cites the provisions it relies on.</p>
@@ -448,7 +448,7 @@
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a></nav>
       <header class="chapter-head"><h1>Documented conflicts</h1>
-        <p class="muted">Real cases where two Acts in this library pulled in different directions and a court had to decide between them. Each one links to the provisions involved, so you can read both sides and run the comparison yourself.</p></header>
+        <p class="muted">Real cases where two or more Acts in this library pulled in different directions and a court had to decide between them. Each one links to the provisions involved, so you can read both sides and run the comparison yourself.</p></header>
       <div class="case-list">${casesData.map((c) => `<article class="case" id="case-${c.id}">
           <div class="case-kinds">${c.kind.map((k) => `<span class="cmp-badge ${k === 'In letter' ? 'conf' : 'mean'}">Conflict ${esc(k.toLowerCase())}</span>`).join(' ')}</div>
           <h2>${esc(c.title)}</h2>
@@ -456,10 +456,25 @@
           <h3>What the Acts say</h3><p>${esc(c.conflict)}</p>
           <h3>The problem it caused</h3><p>${esc(c.problem)}</p>
           <h3>How it was dealt with</h3><p>${esc(c.outcome)}</p>
-          <p class="case-foot"><a class="btn primary" href="#compare~${c.compare[0]}~${c.compare[1]}">Compare these two Acts</a>
+          ${comparePairs(c)}
+          <p class="case-foot">
             <a class="btn" href="${esc(c.source[1])}" target="_blank" rel="noopener">Source: ${esc(c.source[0])}</a></p>
         </article>`).join('')}</div>
       <p class="muted small">These summaries are a starting point, not legal advice. Each rests on the source linked under it; read the judgment itself and check for later decisions before relying on any of them. The automatic check on the Compare page works on wording and stated terms, so it will not find every conflict of this kind on its own.</p>`;
+  }
+
+  // Comparisons for a documented conflict: one button when it involves two Acts,
+  // otherwise a named link for every pair, with the main pair first.
+  function comparePairs(c) {
+    const ids = c.acts.map(([id]) => id);
+    const name = (id) => esc(meta(id).short.replace(/,\s*\d{4}$/, ''));
+    if (ids.length <= 2) return `<p class="case-foot"><a class="btn primary" href="#compare~${ids[0]}~${ids[1]}">Compare these two Acts</a></p>`;
+    const pairs = [];
+    for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) pairs.push([ids[i], ids[j]]);
+    const main = (p) => (c.compare && p[0] === c.compare[0] && p[1] === c.compare[1] ? 0 : 1);
+    pairs.sort((a, b) => main(a) - main(b));
+    return `<h3>Compare any two of these ${ids.length} Acts</h3>
+      <ul class="case-pairs">${pairs.map((p) => `<li><a class="btn${main(p) ? '' : ' primary'}" href="#compare~${p[0]}~${p[1]}">${name(p[0])} <span aria-hidden="true">/</span> ${name(p[1])}</a></li>`).join('')}</ul>`;
   }
 
   // ---- Tour: a three-minute run-through of what the site does ----
@@ -469,7 +484,7 @@
     document.title = 'Three-minute tour · Parallax';
     const steps = [
       ['Start with a real problem', '#cases', 'Open the documented conflicts',
-        'Seven cases where two Acts collided and a court had to choose. Look at "Two Acts each say they override every other law": the real estate Act and the Insolvency Code each claim to prevail over the other.'],
+        'Seven cases where two or more Acts collided and a court had to choose. Look at "Two Acts each say they override every other law": the real estate Act and the Insolvency Code each claim to prevail over the other.'],
       ['Watch the tool find that clash', '#compare~rera-2016~insolvency-code-2016', 'Compare the two Acts',
         'In the list on the left, find section 89 against section 238. The tool pairs the two override clauses as near-duplicates on its own, with the shared wording highlighted.'],
       ['Check one Act against the whole library', '#compare~code-on-wages-2019~all', 'Scan the Code on Wages',

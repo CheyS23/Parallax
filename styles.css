@@ -408,3 +408,6 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .tour-n { width: 40px; height: 40px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 600 19px var(--serif); display: grid; place-items: center; }
 .tour-step h2 { font: 600 19px var(--serif); margin: 4px 0 6px; }
 .tour-step p { margin: 0 0 12px; line-height: 1.6; }
+
+.case-pairs { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.case-pairs .btn { font-size: 14px; padding: 7px 12px; }
