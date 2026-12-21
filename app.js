@@ -191,7 +191,8 @@
             ${areas.map((x) => `<option value="${esc(x)}">${esc(x)} (${list.filter((m) => m.subject === x).length})</option>`).join('')}
           </select></label>
         <label class="grow">Name
-          <input id="nameFind" type="search" autocomplete="off" placeholder="${placeholder}"></label>
+          <input id="nameFind" type="search" list="nameList" autocomplete="off" placeholder="${placeholder}">
+          <datalist id="nameList">${list.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
       </form>
       <p class="muted small" id="finderCount" aria-live="polite"></p>`;
   }
@@ -258,7 +259,7 @@
           <p class="eyebrow">Welcome to Parallax</p>
           <h1>See where Indian laws overlap and conflict.</h1>
           <p>A selection of ${state.library.length} Acts and sets of rules, mostly central, not a complete collection. Read any of them section by section, or <a href="#compare">check one against the rest</a> for overlapping and possibly conflicting provisions. To open one, pick a State or an area of law, or start typing a name<span class="ai-only">; you can also ask the AI assistant a question in plain language</span>.</p>
-          ${finderHtml(state.library, 'Start typing the name of an Act or rules, such as Contract', true)}
+          ${finderHtml(state.library, 'Click for the full list, or start typing a name such as Contract', true)}
           <p class="muted" id="finderEmpty" hidden>Nothing in the library matches that yet. Try fewer letters, another State or another area of law.</p>
         </section>
         <div id="homeResults" hidden>${placeSections(state.library, true)}</div>
@@ -1089,7 +1090,15 @@ The conversation follows.`;
     if (example) sendQuestion(example.textContent);
   });
 
-  main.addEventListener('input', (e) => { if (e.target.closest('#finder')) applyFinder(); });
+  main.addEventListener('input', (e) => {
+    if (!e.target.closest('#finder')) return;
+    if (e.target.id === 'nameFind') {  // a name picked from the dropdown opens that text
+      const typed = e.target.value.trim().toLowerCase();
+      const hit = typed && state.library.find((m) => m.title.toLowerCase() === typed);
+      if (hit) { location.hash = '#' + hit.id; return; }
+    }
+    applyFinder();
+  });
   main.addEventListener('change', (e) => { if (e.target.closest('#finder')) applyFinder(); });
   main.addEventListener('click', (e) => {
     const state_ = e.target.closest('[data-pick]');
