@@ -1,8 +1,8 @@
-# Concord
+# Parallax
 
 Read Indian Acts and rules, and check them for duplicate, overlapping or possibly conflicting provisions side by side.
 
-**Live site:** https://cheys23.github.io/Concord/
+**Live site:** https://cheys23.github.io/Parallax/
 
 The site opens on a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
 

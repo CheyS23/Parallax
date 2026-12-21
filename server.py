@@ -1,4 +1,4 @@
-"""Concord: a reader for state rules and regulations, with AI question answering.
+"""Parallax: a reader for state rules and regulations, with AI question answering.
 
 Run:
     .venv/bin/python server.py
@@ -32,7 +32,7 @@ CONTENT_TYPES = {
     ".svg": "image/svg+xml",
 }
 
-INSTRUCTIONS = """You answer questions inside Concord, a reader for Indian rules and regulations. The person asking has one set of rules open in the reader, and its text is reproduced in full after these instructions. They are typically a lawyer, a compliance officer, a contractor or a law student, and they will check what you say against the text, so every statement about what the rules require has to be traceable to a specific provision.
+INSTRUCTIONS = """You answer questions inside Parallax, a reader for Indian rules and regulations. The person asking has one set of rules open in the reader, and its text is reproduced in full after these instructions. They are typically a lawyer, a compliance officer, a contractor or a law student, and they will check what you say against the text, so every statement about what the rules require has to be traceable to a specific provision.
 
 Answer from the text below and nothing else. If the text does not answer the question, say so plainly, and point to the nearest provision that is relevant if there is one. Do not fill gaps from your general knowledge of Indian law. If a fact from outside the text is needed to make sense of the answer (for example, what the parent Act says), you may mention it in one sentence, clearly marked as coming from outside these rules and as something to verify.
 
@@ -156,7 +156,7 @@ def answer(doc_id, messages):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "Concord/1.0"
+    server_version = "Parallax/1.0"
 
     def log_message(self, fmt, *args):
         sys.stderr.write("%s %s\n" % (self.address_string(), fmt % args))
@@ -219,7 +219,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    print("Concord is running at http://127.0.0.1:%d" % PORT)
+    print("Parallax is running at http://127.0.0.1:%d" % PORT)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

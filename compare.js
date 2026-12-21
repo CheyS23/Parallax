@@ -304,5 +304,5 @@
     return out + esc(text.slice(pos));
   }
 
-  window.ConcordCompare = { analyse, highlight, markDiff, CLASSES, KINDS };
+  window.ParallaxCompare = { analyse, highlight, markDiff, CLASSES, KINDS };
 })();
