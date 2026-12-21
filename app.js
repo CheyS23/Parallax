@@ -191,7 +191,7 @@
             ${areas.map((x) => `<option value="${esc(x)}">${esc(x)} (${list.filter((m) => m.subject === x).length})</option>`).join('')}
           </select></label>
         <label class="grow">Name
-          <input id="nameFind" type="search" list="nameList" autocomplete="off" placeholder="${placeholder}">
+           <input id="nameFind" type="search" data-combo="nameList" autocomplete="off" placeholder="${placeholder}">
           <datalist id="nameList">${list.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
       </form>
       <p class="muted small" id="finderCount" aria-live="polite"></p>`;
@@ -965,7 +965,7 @@ The conversation follows.`;
       <header class="chapter-head"><h1>Compare</h1>
         <p class="muted">Type the name of an Act or set of rules and Parallax checks it against every other text in the library, listing the ones with overlapping or possibly conflicting provisions. You can also pick two to compare side by side, or the same one twice to look inside a single text.</p></header>
       <form class="finder" id="cmpForm" onsubmit="return false">
-        <label class="grow">Act or rules to check<input id="cmpType" list="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
+        <label class="grow">Act or rules to check<input id="cmpType" data-combo="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
           <datalist id="cmpNames">${state.library.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
         <label class="grow">Check against<select id="cmpB"><option value="all" ${!valid || scanAll ? 'selected' : ''}>Every other text in the library</option>${options(valid && !scanAll ? ids[1] : '')}</select></label>
         <button type="submit" class="btn primary" id="cmpGo">Find overlaps</button>
@@ -1089,6 +1089,59 @@ The conversation follows.`;
     const example = e.target.closest('.example');
     if (example) sendQuestion(example.textContent);
   });
+
+  // ---- Dropdown of names under a text box (drawn in the page, so it opens the same in every browser) ----
+  let combo = null;  // { input, box, at }
+  function comboClose() { if (combo) { combo.box.remove(); combo = null; } }
+  function comboOpen(input) {
+    if (!combo || combo.input !== input) {
+      comboClose();
+      const box = document.createElement('div');
+      box.className = 'combo';
+      box.setAttribute('role', 'listbox');
+      input.parentElement.appendChild(box);
+      combo = { input, box, at: -1 };
+    }
+    const typed = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const names = [...document.querySelectorAll('#' + input.dataset.combo + ' option')].map((o) => o.value)
+      .filter((t) => typed.every((w) => t.toLowerCase().includes(w)));
+    combo.at = -1;
+    combo.box.innerHTML = names.length
+      ? names.map((t) => `<button type="button" class="combo-item" role="option" tabindex="-1" data-name="${esc(t)}">${esc(t)}</button>`).join('')
+      : '<p class="combo-none">Nothing in the library has that name.</p>';
+  }
+  function comboPick(name) {
+    const input = combo.input;
+    comboClose();
+    input.value = name;
+    input.dispatchEvent(new Event('input', { bubbles: true }));
+    comboClose();  // the input event reopens it; a picked name needs no list
+  }
+  document.addEventListener('focusin', (e) => { if (e.target.dataset && e.target.dataset.combo) comboOpen(e.target); });
+  document.addEventListener('click', (e) => {
+    if (e.target.dataset && e.target.dataset.combo) return comboOpen(e.target);
+    if (combo && !e.target.closest('.combo')) comboClose();
+  });
+  document.addEventListener('input', (e) => { if (e.target.dataset && e.target.dataset.combo) comboOpen(e.target); });
+  document.addEventListener('mousedown', (e) => {
+    const item = e.target.closest('.combo-item');
+    if (item && combo) { e.preventDefault(); comboPick(item.dataset.name); }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!combo || e.target !== combo.input) return;
+    const items = [...combo.box.querySelectorAll('.combo-item')];
+    if (e.key === 'Escape') return comboClose();
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (!items.length) return;
+      combo.at = (combo.at + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+      items.forEach((b, k) => b.classList.toggle('on', k === combo.at));
+      items[combo.at].scrollIntoView({ block: 'nearest' });
+    }
+    if (e.key === 'Enter' && combo.at >= 0 && items[combo.at]) { e.preventDefault(); comboPick(items[combo.at].dataset.name); }
+    if (e.key === 'Tab') comboClose();
+  });
+  window.addEventListener('hashchange', comboClose);
 
   main.addEventListener('input', (e) => {
     if (!e.target.closest('#finder')) return;

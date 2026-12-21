@@ -378,3 +378,10 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .cmp-ai { margin: 12px 0 4px; }
 .cmp-ai-out { white-space: pre-wrap; font: 14.5px/1.55 var(--sans); margin-top: 8px; }
 .cmp-ai-out:empty { display: none; }
+
+/* Dropdown of names under a text box */
+.finder label.grow { position: relative; }
+.combo { position: absolute; top: 100%; left: 0; right: 0; z-index: 40; margin-top: 4px; max-height: 320px; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); padding: 4px; }
+.combo-item { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); font: 400 15px var(--sans); text-transform: none; letter-spacing: 0; padding: 9px 10px; border-radius: 7px; cursor: pointer; }
+.combo-item:hover, .combo-item.on { background: var(--accent-soft); color: var(--accent); }
+.combo-none { margin: 0; padding: 9px 10px; font: 400 14px var(--sans); text-transform: none; letter-spacing: 0; color: var(--muted); }
