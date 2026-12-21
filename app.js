@@ -964,9 +964,8 @@ The conversation follows.`;
       <header class="chapter-head"><h1>Compare</h1>
         <p class="muted">Type the name of an Act or set of rules and Concord checks it against every other text in the library, listing the ones with overlapping or possibly conflicting provisions. You can also pick two to compare side by side, or the same one twice to look inside a single text.</p></header>
       <form class="finder" id="cmpForm" onsubmit="return false">
-        <label class="grow">Type a name<input id="cmpType" list="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
+        <label class="grow">Act or rules to check<input id="cmpType" list="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
           <datalist id="cmpNames">${state.library.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
-        <label class="grow">Or choose from the list<select id="cmpA"><option value="">Choose an Act or rules</option>${options(valid ? ids[0] : '')}</select></label>
         <label class="grow">Check against<select id="cmpB"><option value="all" ${!valid || scanAll ? 'selected' : ''}>Every other text in the library</option>${options(valid && !scanAll ? ids[1] : '')}</select></label>
         <button type="submit" class="btn primary" id="cmpGo">Find overlaps</button>
       </form>
@@ -1008,17 +1007,16 @@ The conversation follows.`;
 
   main.addEventListener('submit', (e) => {
     if (e.target.id !== 'cmpForm') return;
-    const a = $('#cmpA').value, b = $('#cmpB').value;
+    const typed = $('#cmpType').value.trim().toLowerCase(), b = $('#cmpB').value;
+    const near = typed ? state.library.filter((m) => m.title.toLowerCase().includes(typed) || m.short.toLowerCase().includes(typed)) : [];
+    const exact = state.library.find((m) => m.title.toLowerCase() === typed);
+    if (!exact && near.length > 1) { toast('Several texts match. Pick one of the suggestions.'); return; }
+    if (typed && !exact && !near.length) { toast('No Act or rules in the library has that name.'); return; }
+    const a = exact ? exact.id : near.length ? near[0].id : '';
     if (!a || !b) { const msg = $('#cmpMsg'); if (msg) msg.textContent = 'Type or choose the name of an Act first.'; else toast('Type or choose the name of an Act first.'); return; }
     location.hash = '#compare~' + a + '~' + b;
   });
   main.addEventListener('input', (e) => {
-    if (e.target.id === 'cmpType') {
-      const typed = e.target.value.trim().toLowerCase();
-      const hit = state.library.find((m) => m.title.toLowerCase() === typed);
-      if (hit) $('#cmpA').value = hit.id;
-    }
-    if (e.target.id === 'cmpA') { const m = meta(e.target.value); $('#cmpType').value = m ? m.title : ''; }
     if (e.target.id === 'scanConf') { scan.conf = e.target.checked; renderScan(); }
     if (e.target.id === 'cmpThr') { cmp.thr = Number(e.target.value); $('#cmpThrV').textContent = cmp.thr + '%'; cmp.sel = 0; renderCompareResults(); }
     if (e.target.id === 'cmpConf') { cmp.conf = e.target.checked; cmp.sel = 0; renderCompareResults(); }
