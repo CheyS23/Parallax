@@ -1,4 +1,4 @@
-/* Rulebook: library, reader, search, bookmarks and the Ask AI panel. */
+/* Concord: library, reader, search, bookmarks and the Ask AI panel. */
 (function () {
   'use strict';
 
@@ -243,7 +243,7 @@
         <a href="#rules" class="${kind === 'rules' ? 'on' : ''}">Rules <span>${rules.length}</span></a>
       </nav>`;
     if (!kind) {
-      document.title = 'Rulebook';
+      document.title = 'Concord';
       const tile = (href, name, list, blurb) => `<a class="card area" href="${href}">
           <h2>${name} <span class="count">${list.length}</span></h2>
           <p class="muted">${blurb}</p>
@@ -255,7 +255,7 @@
         'transfer-of-property-act-1882', 'it-act-2000', 'code-on-wages-2019', 'rti-act-2005', 'tm-act-1999'].map(meta).filter(Boolean);
       main.innerHTML = `
         <section class="hero home">
-          <p class="eyebrow">Welcome to Rulebook</p>
+          <p class="eyebrow">Welcome to Concord</p>
           <h1>Find and read Indian law, by State.</h1>
           <p>Acts and the rules made under them, section by section. Pick a State or an area of law, start typing a name<span class="ai-only">, or ask the AI assistant a question in plain language</span>.</p>
           ${finderHtml(state.library, 'Start typing the name of an Act or rules, such as Contract', true)}
@@ -296,7 +296,7 @@
         </div>`;
       return;
     }
-    document.title = (kind === 'act' ? 'Acts' : 'Rules') + ' · Rulebook';
+    document.title = (kind === 'act' ? 'Acts' : 'Rules') + ' · Concord';
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a></nav>
       <header class="chapter-head"><h1>${kind === 'act' ? 'Acts' : 'Rules'}</h1>
@@ -311,7 +311,7 @@
     const m = meta(id);
     state.current = id;
     renderToc(null);
-    document.title = m.short + ' · Rulebook';
+    document.title = m.short + ' · Concord';
     const amendments = (m.amendments || []).map((a) =>
       `<li>${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.label)}</a>` : esc(a.label)}</li>`).join('');
     const contents = doc.parts.map((p) => `
@@ -439,7 +439,7 @@
   async function viewSaved() {
     state.current = null;
     renderToc();
-    document.title = 'Saved · Rulebook';
+    document.title = 'Saved · Concord';
     const all = saved.all();
     let html = '';
     for (const m of state.library) {
@@ -507,7 +507,7 @@
     state.current = null;
     renderToc();
     $('#q').value = query;
-    document.title = 'Search: ' + query + ' · Rulebook';
+    document.title = 'Search: ' + query + ' · Concord';
     await Promise.all(state.library.map((x) => loadDoc(x.id)));
     const hits = [];
     let direct = '';
@@ -764,7 +764,7 @@
       for (const r of doc.rules) if (r.chapter === c.n) contents.push(`  ${w.unit} ${r.n}. ${r.heading}`);
     }
     for (const a of doc.annexes) contents.push(`${a.label}. ${a.title} ${a.see}`);
-    return `You answer questions inside Rulebook, a reader for Indian Acts and rules. The person asking has this open: ${m.title} (${m.kind === 'act' ? 'an Act, ' + m.citation + ', ' + m.jurisdiction : 'rules made under the ' + m.parentAct}). In what follows, "the text" means that instrument and nothing else. They are typically a lawyer, a compliance officer or a law student, and they will check what you say against the text, so every statement about what the text requires has to be traceable to a specific provision.
+    return `You answer questions inside Concord, a reader for Indian Acts and rules. The person asking has this open: ${m.title} (${m.kind === 'act' ? 'an Act, ' + m.citation + ', ' + m.jurisdiction : 'rules made under the ' + m.parentAct}). In what follows, "the text" means that instrument and nothing else. They are typically a lawyer, a compliance officer or a law student, and they will check what you say against the text, so every statement about what the text requires has to be traceable to a specific provision.
 
 Below is the table of contents. You do not have the text itself in front of you: use the tools to search it and to read its ${w.units} in full. Read the complete text of every ${w.lower} you rely on before you answer, because headings and search excerpts leave out conditions and exceptions. Answer from that text and nothing else. If the text does not answer the question, say so plainly and point to the nearest relevant provision if there is one. Do not fill gaps from your general knowledge of Indian law; if a fact from outside the text is needed to make sense of the answer, give it in one sentence, marked as coming from outside ${w.these} and as something to verify.
 
@@ -826,7 +826,7 @@ The conversation follows.`;
     if (!box || !cmp.key) return;
     const [idA, idB] = cmp.key.split('~');
     const mA = meta(idA), mB = meta(idB), same = idA === idB;
-    const C = window.RulebookCompare, ps = cmpVisible();
+    const C = window.ConcordCompare, ps = cmpVisible();
     const count = (c) => ps.filter((p) => p.cls === c).length;
     const covered = new Set(ps.map((p) => p.i)).size;
     const stats = [
@@ -868,7 +868,7 @@ The conversation follows.`;
   async function viewCompare(ids) {
     state.current = null;
     renderToc();
-    document.title = 'Compare · Rulebook';
+    document.title = 'Compare · Concord';
     const valid = ids.length === 2 && ids.every((id) => meta(id));
     const areas = [...new Set(state.library.map((m) => m.subject))].sort();
     const options = (picked) => areas.map((x) => `<optgroup label="${esc(x)}">${state.library.filter((m) => m.subject === x)
@@ -907,7 +907,7 @@ The conversation follows.`;
       const same = ids[0] === ids[1];
       cmp.A = sectionsOf(dA);
       cmp.B = same ? cmp.A : sectionsOf(dB);
-      cmp.pairs = window.RulebookCompare.analyse(cmp.A, cmp.B, same);
+      cmp.pairs = window.ConcordCompare.analyse(cmp.A, cmp.B, same);
       cmp.key = key; cmp.sel = 0;
     }
     if (location.hash === '#compare~' + key) renderCompareResults();

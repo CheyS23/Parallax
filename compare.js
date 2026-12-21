@@ -1,5 +1,5 @@
 /* Redundancy check: scores every section of one Act against every section of another.
-   Scoring carried over from the Statute Redundancy Explorer:
+   Scoring carried over from the original Statute Redundancy Explorer:
    - similarity: cosine similarity of TF-IDF weighted words across all sections of both texts
    - shared wording: share of three-word phrases in the shorter section that also appear in the other
    The score is a text measure. It finds candidates for review, not legal conclusions.
@@ -149,5 +149,5 @@
     return out + esc(text.slice(pos));
   }
 
-  window.RulebookCompare = { analyse, highlight, markDiff, CLASSES, KINDS };
+  window.ConcordCompare = { analyse, highlight, markDiff, CLASSES, KINDS };
 })();

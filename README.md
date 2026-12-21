@@ -1,10 +1,10 @@
-# Statute Redundancy Explorer
+# Concord
 
 Read Indian Acts and rules, and check them for duplicate, overlapping or possibly conflicting provisions side by side.
 
-**Live site:** https://cheys23.github.io/statute-redundancy-explorer/
+**Live site:** https://cheys23.github.io/concord/
 
-The site opens on **Rulebook**, a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
+The site opens on a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
 
 ## What it does
 
