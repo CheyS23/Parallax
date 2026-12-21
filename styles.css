@@ -355,3 +355,19 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .scan-share { display: flex; flex-direction: column; text-align: right; }
 .scan-share b { font: 600 18px var(--serif); }
 @media (max-width: 720px) { .scan-row { grid-template-columns: 1fr; gap: 8px; } .scan-share { text-align: left; flex-direction: row; gap: 6px; align-items: baseline; } }
+
+/* Whether a text is in force: shown wherever a text is named */
+.badge.status { font: 700 12px var(--sans); letter-spacing: .02em; white-space: nowrap; vertical-align: middle; }
+.badge.status::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: currentColor; margin-right: 6px; vertical-align: 1px; }
+.badge.status.in-force { background: #dff3e4; color: #17612f; border-color: #b5dfc1; }
+.badge.status.repealed { background: #fbe3e0; color: #8a2a1f; border-color: #eab8b1; }
+.crumbs .badge.status { margin-left: 10px; }
+.status-line { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 10px 0 14px; padding: 10px 14px; border: 1px solid var(--line); border-left: 4px solid #2f9151; border-radius: 8px; background: var(--surface); font-size: 14.5px; }
+.status-line.partly, .status-line.unverified { border-left-color: var(--warn-line); }
+.status-line.repealed { border-left-color: #c0483a; }
+.status-line .badge.status { font-size: 13.5px; padding: 4px 12px; }
+.status-line span:last-child { flex: 1 1 320px; color: var(--muted); }
+@media (prefers-color-scheme: dark) {
+  .badge.status.in-force { background: #153a25; color: #9fe0b4; border-color: #2a6a43; }
+  .badge.status.repealed { background: #4a1f1a; color: #f5c2bb; border-color: #7a3a32; }
+}

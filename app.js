@@ -129,8 +129,8 @@
   /* ---------- views ---------- */
 
   function statusBadge(m) {
-    const label = m.status === 'in-force' ? 'In force' : m.status === 'repealed' ? 'Repealed' : 'Status not verified';
-    return `<span class="badge ${esc(m.status)}">${label}</span>`;
+    const label = m.status === 'in-force' ? 'In force' : m.status === 'partly' ? 'Partly in force' : m.status === 'repealed' ? 'Repealed: not in force' : 'Status not verified';
+    return `<span class="badge status ${esc(m.status)}">${label}</span>`;
   }
 
   // Central law first, then the States in alphabetical order.
@@ -202,7 +202,7 @@
         ${showKind ? `<span class="tag">${m.kind === 'act' ? 'Act' : 'Rules'}</span>` : ''}
         <span class="row-title">${esc(m.title)}</span>
         <span class="muted small">${esc(m.kind === 'act' ? (m.citation || '') : 'Under the ' + m.parentAct.split(',')[0])}</span>
-        ${m.status === 'in-force' ? '' : statusBadge(m)}</a>`;
+        ${statusBadge(m)}</a>`;
     return byPlace(list).map((g) => {
       const areas = [...new Set(g.items.map((m) => m.subject))].sort();
       return `<section class="place" id="${placeId(g.place)}">
@@ -329,9 +329,10 @@
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a><a href="#${m.kind === 'act' ? 'acts' : 'rules'}">${m.kind === 'act' ? 'Acts' : 'Rules'}</a><span>${esc(m.jurisdiction)}</span></nav>
       <header class="doc-head">
-        <div class="card-top"><span class="tag">${esc(m.subject)}</span>${statusBadge(m)}</div>
+        <div class="card-top"><span class="tag">${esc(m.subject)}</span></div>
         <h1>${esc(m.title)}</h1>
         <p class="muted">${madeUnder(m)}.</p>
+        <p class="status-line ${esc(m.status)}">${statusBadge(m)} <span>${esc(m.statusLine || (m.status === 'in-force' ? 'Listed as a current ' + (m.kind === 'act' ? 'Act' : 'set of rules') + ' by the official source. Individual sections may have been amended since; see the note below.' : ''))}</span></p>
         <div class="doc-actions">
           <a class="btn primary" href="#${id}-c-1">Start reading</a>
           <button class="btn" type="button" data-act="ask">Ask AI about ${words(m).these}</button>
@@ -385,7 +386,7 @@
     const prev = doc.chapters.find((c) => c.n === chapterNo - 1);
     const next = doc.chapters.find((c) => c.n === chapterNo + 1);
     main.innerHTML = `
-      <nav class="crumbs"><a href="#library">Home</a><a href="#${id}">${esc(m.short)}</a><span>${esc(part.title ? part.label + ': ' + part.title : part.label)}</span></nav>
+      <nav class="crumbs"><a href="#library">Home</a><a href="#${id}">${esc(m.short)}</a><span>${esc(part.title ? part.label + ': ' + part.title : part.label)}</span>${statusBadge(m)}</nav>
       <header class="chapter-head">
         <p class="eyebrow">${esc(chapter.label)}</p>
         <h1>${esc(chapter.title)}</h1>
@@ -419,7 +420,7 @@
         `<li><a href="#${id}-a-${a.id}"><span class="ch-no">${esc(a.label)}</span><span class="ch-title">${esc(a.title)}</span></a></li>`).join('')}</ol>`
       : '';
     main.innerHTML = `
-      <nav class="crumbs"><a href="#library">Home</a><a href="#${id}">${esc(m.short)}</a><span>${annex.kind === 'form' ? 'Forms' : 'Schedules'}</span></nav>
+      <nav class="crumbs"><a href="#library">Home</a><a href="#${id}">${esc(m.short)}</a><span>${annex.kind === 'form' ? 'Forms' : 'Schedules'}</span>${statusBadge(m)}</nav>
       <header class="chapter-head">
         <p class="eyebrow">${esc(annex.label)}</p>
         <h1>${esc(annex.title)}</h1>
@@ -843,7 +844,7 @@ The conversation follows.`;
     if (cmp.sel >= ps.length) cmp.sel = 0;
     const shown = ps.slice(0, 300);
     const p = ps[cmp.sel], a = cmp.A[p.i], b = cmp.B[p.j];
-    const side = (m, x, other) => `<div><div class="muted small">${esc(m.short || m.title)}</div>
+    const side = (m, x, other) => `<div><div class="muted small">${esc(m.short || m.title)} ${statusBadge(m)}</div>
         <h3><a href="#${m.id}-r-${encodeURIComponent(x.num)}">${words(m).unit} ${esc(x.num)}. ${esc(x.heading)}</a></h3>
         <div class="cmp-body">${C.highlight(x.body, other.tri, esc)}</div></div>`;
     box.innerHTML = `<div class="cmp-stats">${stats}</div>
@@ -908,10 +909,10 @@ The conversation follows.`;
       [sum('conf'), 'Possible conflicts found'],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
     box.innerHTML = `<div class="cmp-stats">${stats}</div>
-      <h2 class="scan-h">${rows.length ? `Texts that may overlap with ${esc(mA.short)}` : (scan.conf ? 'No possible conflicts found. Untick the filter to see overlaps.' : `Nothing in the library overlaps with ${esc(mA.short)} at this level.`)}</h2>
+      <h2 class="scan-h">${rows.length ? `Texts that may overlap with ${esc(mA.short)} ${statusBadge(mA)}` : (scan.conf ? 'No possible conflicts found. Untick the filter to see overlaps.' : `Nothing in the library overlaps with ${esc(mA.short)} at this level.`)}</h2>
       ${rows.length ? '<p class="muted small">Most overlap first. Open one to read the matching provisions side by side.</p>' : ''}
       <div class="scan-list">${rows.map((r) => `<a class="scan-row" href="#compare~${scan.id}~${r.m.id}">
-          <span class="scan-name"><b>${esc(r.m.title)}</b><span class="muted small">${esc(r.m.subject)} · ${esc(r.m.jurisdiction)}</span></span>
+          <span class="scan-name"><b>${esc(r.m.title)}</b><span class="muted small">${statusBadge(r.m)} ${esc(r.m.subject)} · ${esc(r.m.jurisdiction)}</span></span>
           <span class="scan-badges">
             ${r.dup ? `<span class="cmp-badge dup">${n(r.dup, 'near-duplicate', 'near-duplicates')}</span>` : ''}
             ${r.ov ? `<span class="cmp-badge ov">${n(r.ov, 'overlap', 'overlaps')}</span>` : ''}
