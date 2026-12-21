@@ -866,11 +866,66 @@ The conversation follows.`;
       </div>`;
   }
 
+  // ---- Scan: one text against every other text in the library ----
+  const scan = { id: '', rows: [], total: 0, conf: false };
+  const scanSections = {};
+
+  async function runScan(id) {
+    const box = $('#cmpResults'), here = '#compare~' + id + '~all';
+    if (scan.id !== id) {
+      await Promise.all(state.library.map((x) => loadDoc(x.id)));
+      const secs = (x) => scanSections[x] || (scanSections[x] = sectionsOf(state.docs[x]));
+      const A = secs(id), others = state.library.filter((m) => m.id !== id), rows = [];
+      for (let k = 0; k < others.length; k++) {
+        if (location.hash !== here) return;  // the reader moved on
+        box.innerHTML = `<p class="muted">Checking ${k + 1} of ${others.length}: ${esc(others[k].short)}…</p>`;
+        await new Promise((r) => setTimeout(r, 0));
+        const pairs = window.ConcordCompare.analyse(A, secs(others[k].id), false);
+        // Same counting as the side-by-side view at its starting settings: best match for each provision, 55% or more.
+        const seen = new Set();
+        const best = pairs.filter((p) => p.cos >= 0.55 && !seen.has(p.i) && seen.add(p.i));
+        const dup = best.filter((p) => p.cls === 'dup').length, ov = best.filter((p) => p.cls === 'ov').length;
+        const conf = pairs.filter((p) => p.conf.length).length;
+        if (dup + ov + conf) rows.push({ m: others[k], dup, ov, conf, share: best.length / Math.max(1, A.length) });
+      }
+      rows.sort((p, q) => (q.dup + q.ov) - (p.dup + p.ov) || q.conf - p.conf || q.dup - p.dup);
+      scan.id = id; scan.rows = rows; scan.total = others.length; scan.count = A.length;
+    }
+    if (location.hash === here) renderScan();
+  }
+
+  function renderScan() {
+    const box = $('#cmpResults');
+    if (!box || !scan.id) return;
+    const mA = meta(scan.id), rows = scan.conf ? scan.rows.filter((r) => r.conf) : scan.rows;
+    const sum = (f) => scan.rows.reduce((n, r) => n + r[f], 0);
+    const n = (v, one, many) => v + ' ' + (v === 1 ? one : many);
+    const stats = [
+      [scan.total, 'Other texts checked'],
+      [scan.rows.filter((r) => r.dup + r.ov).length, 'Texts with overlapping provisions'],
+      [scan.rows.filter((r) => r.conf).length, 'Texts with possible conflicts'],
+      [sum('dup'), 'Near-duplicate provisions found'],
+      [sum('conf'), 'Possible conflicts found'],
+    ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+    box.innerHTML = `<div class="cmp-stats">${stats}</div>
+      <h2 class="scan-h">${rows.length ? `Texts that may overlap with ${esc(mA.short)}` : (scan.conf ? 'No possible conflicts found. Untick the filter to see overlaps.' : `Nothing in the library overlaps with ${esc(mA.short)} at this level.`)}</h2>
+      ${rows.length ? '<p class="muted small">Most overlap first. Open one to read the matching provisions side by side.</p>' : ''}
+      <div class="scan-list">${rows.map((r) => `<a class="scan-row" href="#compare~${scan.id}~${r.m.id}">
+          <span class="scan-name"><b>${esc(r.m.title)}</b><span class="muted small">${esc(r.m.subject)} · ${esc(r.m.jurisdiction)}</span></span>
+          <span class="scan-badges">
+            ${r.dup ? `<span class="cmp-badge dup">${n(r.dup, 'near-duplicate', 'near-duplicates')}</span>` : ''}
+            ${r.ov ? `<span class="cmp-badge ov">${n(r.ov, 'overlap', 'overlaps')}</span>` : ''}
+            ${r.conf ? `<span class="cmp-badge conf">${n(r.conf, 'possible conflict', 'possible conflicts')}</span>` : ''}
+          </span>
+          <span class="scan-share"><b>${Math.round(100 * r.share)}%</b><span class="muted small">of its ${scan.count} provisions matched</span></span></a>`).join('')}</div>`;
+  }
+
   async function viewCompare(ids) {
     state.current = null;
     renderToc();
     document.title = 'Compare · Concord';
-    const valid = ids.length === 2 && ids.every((id) => meta(id));
+    const scanAll = ids.length === 2 && ids[1] === 'all' && !!meta(ids[0]);
+    const valid = scanAll || (ids.length === 2 && ids.every((id) => meta(id)));
     const areas = [...new Set(state.library.map((m) => m.subject))].sort();
     const options = (picked) => areas.map((x) => `<optgroup label="${esc(x)}">${state.library.filter((m) => m.subject === x)
       .sort((p, q) => p.title.localeCompare(q.title))
@@ -878,13 +933,20 @@ The conversation follows.`;
     main.innerHTML = `
       <nav class="crumbs"><a href="#library">Home</a></nav>
       <header class="chapter-head"><h1>Compare</h1>
-        <p class="muted">Check two Acts or sets of rules for duplicate, overlapping or possibly conflicting provisions, side by side. Pick the same one twice to look inside a single text.</p></header>
+        <p class="muted">Type the name of an Act or set of rules and Concord checks it against every other text in the library, listing the ones with overlapping or possibly conflicting provisions. You can also pick two to compare side by side, or the same one twice to look inside a single text.</p></header>
       <form class="finder" id="cmpForm" onsubmit="return false">
-        <label class="grow">First<select id="cmpA"><option value="">Choose an Act or rules</option>${options(valid ? ids[0] : '')}</select></label>
-        <label class="grow">Second<select id="cmpB"><option value="">Choose an Act or rules</option>${options(valid ? ids[1] : '')}</select></label>
-        <button type="submit" class="btn primary" id="cmpGo">Compare</button>
+        <label class="grow">Type a name<input id="cmpType" list="cmpNames" autocomplete="off" placeholder="Start typing, for example Hindu Marriage" value="${valid ? esc(meta(ids[0]).title) : ''}">
+          <datalist id="cmpNames">${state.library.slice().sort((p, q) => p.title.localeCompare(q.title)).map((m) => `<option value="${esc(m.title)}"></option>`).join('')}</datalist></label>
+        <label class="grow">Or choose from the list<select id="cmpA"><option value="">Choose an Act or rules</option>${options(valid ? ids[0] : '')}</select></label>
+        <label class="grow">Check against<select id="cmpB"><option value="all" ${!valid || scanAll ? 'selected' : ''}>Every other text in the library</option>${options(valid && !scanAll ? ids[1] : '')}</select></label>
+        <button type="submit" class="btn primary" id="cmpGo">Find overlaps</button>
       </form>
-      ${valid ? `<div class="cmp-controls">
+      ${scanAll ? `<div class="cmp-controls">
+          <label><input type="checkbox" id="scanConf" ${scan.conf ? 'checked' : ''}> Only texts with possible conflicts</label>
+        </div>
+        <div id="cmpResults"><p class="muted">Loading the library…</p></div>
+        <p class="muted small">The score measures wording, not law. Formal provisions such as short titles, powers to make rules and protection of action taken in good faith match across many Acts; the texts at the top of the list share the most. A possible conflict means two closely matching clauses differ in a figure, a time limit, shall or may, or a negative. Conflicts expressed in different words are not detected.</p>`
+      : valid ? `<div class="cmp-controls">
           <label>Minimum similarity <input type="range" id="cmpThr" min="20" max="95" step="5" value="${cmp.thr}"> <span id="cmpThrV">${cmp.thr}%</span></label>
           <label><input type="checkbox" id="cmpBest" ${cmp.best ? 'checked' : ''}> Best match only for each provision</label>
           <label><input type="checkbox" id="cmpConf" ${cmp.conf ? 'checked' : ''}> Only possible conflicts</label>
@@ -901,6 +963,7 @@ The conversation follows.`;
           <a class="chip-link" href="#compare~contract-act-1872~contract-act-1872">Repetition inside the Contract Act</a>
         </div>`}`;
     if (!valid) return;
+    if (scanAll) return runScan(ids[0]);
     const key = ids.join('~');
     if (cmp.key !== key) {
       const [dA, dB] = await Promise.all(ids.map(loadDoc));
@@ -917,10 +980,17 @@ The conversation follows.`;
   main.addEventListener('submit', (e) => {
     if (e.target.id !== 'cmpForm') return;
     const a = $('#cmpA').value, b = $('#cmpB').value;
-    if (!a || !b) { const msg = $('#cmpMsg'); if (msg) msg.textContent = 'Choose both texts first.'; return; }
+    if (!a || !b) { const msg = $('#cmpMsg'); if (msg) msg.textContent = 'Type or choose the name of an Act first.'; else toast('Type or choose the name of an Act first.'); return; }
     location.hash = '#compare~' + a + '~' + b;
   });
   main.addEventListener('input', (e) => {
+    if (e.target.id === 'cmpType') {
+      const typed = e.target.value.trim().toLowerCase();
+      const hit = state.library.find((m) => m.title.toLowerCase() === typed);
+      if (hit) $('#cmpA').value = hit.id;
+    }
+    if (e.target.id === 'cmpA') { const m = meta(e.target.value); $('#cmpType').value = m ? m.title : ''; }
+    if (e.target.id === 'scanConf') { scan.conf = e.target.checked; renderScan(); }
     if (e.target.id === 'cmpThr') { cmp.thr = Number(e.target.value); $('#cmpThrV').textContent = cmp.thr + '%'; cmp.sel = 0; renderCompareResults(); }
     if (e.target.id === 'cmpConf') { cmp.conf = e.target.checked; cmp.sel = 0; renderCompareResults(); }
     if (e.target.id === 'cmpBest') { cmp.best = e.target.checked; cmp.sel = 0; renderCompareResults(); }

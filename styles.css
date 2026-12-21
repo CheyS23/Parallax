@@ -343,3 +343,15 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
   .cmp-badge.conf, .cmp-diff { background: #4a1f1a; color: #f5c2bb; border-color: #7a3a32; }
   .cmp-conf { border-color: #7a3a32; }
 }
+
+/* Scan: one text against the whole library */
+.scan-h { font: 600 19px var(--serif); margin: 18px 0 4px; }
+.scan-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0 18px; }
+.scan-row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.4fr) 150px; gap: 14px; align-items: center; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); padding: 11px 14px; text-decoration: none; }
+.scan-row:hover { border-color: var(--accent); }
+.scan-name { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.scan-name b { font: 600 15.5px var(--serif); }
+.scan-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.scan-share { display: flex; flex-direction: column; text-align: right; }
+.scan-share b { font: 600 18px var(--serif); }
+@media (max-width: 720px) { .scan-row { grid-template-columns: 1fr; gap: 8px; } .scan-share { text-align: left; flex-direction: row; gap: 6px; align-items: baseline; } }
