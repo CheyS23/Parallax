@@ -371,3 +371,10 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
   .badge.status.in-force { background: #153a25; color: #9fe0b4; border-color: #2a6a43; }
   .badge.status.repealed { background: #4a1f1a; color: #f5c2bb; border-color: #7a3a32; }
 }
+
+.cmp-badge.mean { background: #e6e3f7; color: #44348f; border-color: #cbc5ee; }
+@media (prefers-color-scheme: dark) { .cmp-badge.mean { background: #2b2552; color: #cdc5f7; border-color: #4a408a; } }
+
+.cmp-ai { margin: 12px 0 4px; }
+.cmp-ai-out { white-space: pre-wrap; font: 14.5px/1.55 var(--sans); margin-top: 8px; }
+.cmp-ai-out:empty { display: none; }

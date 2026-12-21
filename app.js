@@ -808,7 +808,31 @@ The conversation follows.`;
 
   // Routes are plain names so they survive in a published page's address:
   // ---- Compare: redundancy check between two Acts or sets of rules (or within one) ----
-  const cmp = { key: '', A: [], B: [], pairs: [], sel: 0, thr: 55, best: true, conf: false };
+  const cmp = { key: '', A: [], B: [], pairs: [], sel: 0, thr: 55, best: true, conf: false, ai: {} };
+
+  // Asks Claude to read one matched pair for meaning: the wording scores cannot judge substance.
+  async function reviewPair() {
+    const p = cmpVisible()[cmp.sel], out = $('#cmpAiOut'), btn = $('#cmpAiBtn');
+    if (!p || !out) return;
+    const [idA, idB] = cmp.key.split('~'), a = cmp.A[p.i], b = cmp.B[p.j], k = p.i + '~' + p.j;
+    const show = (t) => { const o = $('#cmpAiOut'); if (o && cmpVisible()[cmp.sel] === p) o.textContent = t; };
+    btn.disabled = true; show('Reading both provisions…');
+    try {
+      if (sampler === undefined) sampler = await window.claude.use('sample');
+      if (!sampler) throw new Error('AI review is not available in this view of the page.');
+      const part = (m, x) => `${m.title}, ${words(m).unit} ${x.num} (${x.heading}):\n${x.body.slice(0, 6000)}`;
+      const res = await sampler([{ role: 'user', content: `You are helping a lawyer review Indian legislation for consolidation. Compare these two provisions for substance, not wording.\n\nFIRST PROVISION\n${part(meta(idA), a)}\n\nSECOND PROVISION\n${part(meta(idB), b)}\n\nAnswer in plain text with no markdown, under 180 words, in three short labelled parts. "Same ground:" what, if anything, both provisions cover in substance, even where worded differently. "Differences or conflicts:" any point where they set different duties, conditions, time limits, penalties or outcomes for the same situation, and whether that looks like a true conflict or a deliberate difference because the Acts apply to different people or situations. "View:" one sentence on whether this pair is a candidate for consolidation, harmonisation or neither. Rely only on the text given, and say so if it is not enough to tell.` }],
+        { cache: false, onText: (t) => { if (t.text && t.text !== 'Thinking...') show(t.text); } });
+      cmp.ai[k] = res.text || '';
+      show(cmp.ai[k] || 'Claude gave no answer. Try again.');
+    } catch (e) {
+      const code = e && e.code;
+      show(code === 'not_granted' ? 'AI review needs your permission to ask Claude from this page. Click again and allow it.'
+        : code === 'rate_limited' ? 'You have reached a usage limit for now. Try again in a little while.'
+        : (e && e.message) || 'Claude could not answer just now. Try again.');
+    }
+    const again = $('#cmpAiBtn'); if (again) again.disabled = false;
+  }
 
   function sectionsOf(doc) {
     return doc.rules.map((r) => ({ num: String(r.n), heading: r.heading || '', body: r.blocks.map((b) => b.text).join('\n') }))
@@ -817,7 +841,7 @@ The conversation follows.`;
 
   function cmpVisible() {
     if (cmp.conf) return cmp.pairs.filter((p) => p.conf.length);  // every flagged pair, whatever its similarity
-    let ps = cmp.pairs.filter((p) => p.cos * 100 >= cmp.thr);
+    let ps = cmp.pairs.filter((p) => p.score * 100 >= cmp.thr);
     if (cmp.best) { const seen = new Set(); ps = ps.filter((p) => !seen.has(p.i) && seen.add(p.i)); }
     return ps;
   }
@@ -833,7 +857,7 @@ The conversation follows.`;
     const stats = [
       ...(same ? [[cmp.A.length, 'Provisions checked']]
         : [[cmp.A.length, 'Provisions in ' + esc(mA.short)], [cmp.B.length, 'Provisions in ' + esc(mB.short)]]),
-      [count('dup'), 'Near-duplicate pairs'], [count('ov'), 'Substantial overlaps'], [count('rel'), 'Related pairs'],
+      [count('dup'), 'Near-duplicate pairs'], [count('ov'), 'Substantial overlaps'], [count('mean'), 'Similar in substance'], [count('rel'), 'Related pairs'],
       [cmp.pairs.filter((p) => p.conf.length).length, 'Possible conflicts'],
       [Math.round(100 * covered / Math.max(1, cmp.A.length)) + '%', same ? 'of provisions resemble another one' : 'of ' + esc(mA.short) + ' has a match in ' + esc(mB.short)],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
@@ -850,18 +874,20 @@ The conversation follows.`;
     box.innerHTML = `<div class="cmp-stats">${stats}</div>
       <div class="cmp-grid">
         <div class="cmp-list" id="cmpList">${shown.map((q, idx) => `<button type="button" class="cmp-pair ${idx === cmp.sel ? 'sel' : ''}" data-cmp="${idx}">
-            <span class="cmp-top"><span><span class="cmp-badge ${q.cls}">${C.CLASSES[q.cls].label}</span>${q.conf.length ? ' <span class="cmp-badge conf">Possible conflict</span>' : ''}</span><b>${Math.round(q.cos * 100)}%</b></span>
+            <span class="cmp-top"><span><span class="cmp-badge ${q.cls}">${C.CLASSES[q.cls].label}</span>${q.conf.length ? ' <span class="cmp-badge conf">Possible conflict</span>' : ''}</span><b>${Math.round(q.score * 100)}%</b></span>
             <span class="cmp-t"><i>${esc(cmp.A[q.i].num)}</i> ${esc(cmp.A[q.i].heading)}</span>
             <span class="cmp-t"><i>${esc(cmp.B[q.j].num)}</i> ${esc(cmp.B[q.j].heading)}</span></button>`).join('')}
           ${ps.length > shown.length ? `<p class="muted small">Showing the top ${shown.length} of ${ps.length} pairs. Raise the minimum similarity to narrow the list.</p>` : ''}</div>
         <div class="cmp-detail">
           <div class="cmp-top"><span class="cmp-badge ${p.cls}">${C.CLASSES[p.cls].label}</span>
-            <span><b>${Math.round(p.cos * 100)}%</b> similarity · <b>${Math.round(p.cont * 100)}%</b> shared wording</span></div>
+            <span><b>${Math.round(p.cos * 100)}%</b> wording · <b>${Math.round(p.sem * 100)}%</b> substance · <b>${Math.round(p.cont * 100)}%</b> shared phrases</span></div>
           <p class="muted small">${C.CLASSES[p.cls].note} Highlighted text appears in both provisions.</p>
           ${p.conf.length ? `<div class="cmp-conf"><h4>Possible conflict: differences to check</h4>
             <p class="muted small">These clauses say nearly the same thing but differ in the words shown in bold. The difference may be deliberate; read both provisions in full.</p>
             ${p.conf.map((c) => `<div class="cmp-conf-item"><span class="cmp-kind">${esc(C.KINDS[c.kind])}</span>
               <p><i>${esc(a.num)}</i> ${C.markDiff(c.a, c.da, esc)}</p><p><i>${esc(b.num)}</i> ${C.markDiff(c.b, c.db, esc)}</p></div>`).join('')}</div>` : ''}
+          ${hosted ? `<div class="cmp-ai"><button type="button" class="btn" id="cmpAiBtn">Ask AI whether these overlap or conflict in substance</button>
+            <div id="cmpAiOut" class="cmp-ai-out">${cmp.ai[p.i + '~' + p.j] ? esc(cmp.ai[p.i + '~' + p.j]) : ''}</div></div>` : ''}
           <div class="cmp-side">${side(mA, a, b)}${side(mB, b, a)}</div>
         </div>
       </div>`;
@@ -884,12 +910,12 @@ The conversation follows.`;
         const pairs = window.ConcordCompare.analyse(A, secs(others[k].id), false);
         // Same counting as the side-by-side view at its starting settings: best match for each provision, 55% or more.
         const seen = new Set();
-        const best = pairs.filter((p) => p.cos >= 0.55 && !seen.has(p.i) && seen.add(p.i));
-        const dup = best.filter((p) => p.cls === 'dup').length, ov = best.filter((p) => p.cls === 'ov').length;
+        const best = pairs.filter((p) => p.score >= 0.55 && !seen.has(p.i) && seen.add(p.i));
+        const dup = best.filter((p) => p.cls === 'dup').length, ov = best.filter((p) => p.cls === 'ov').length, mean = best.filter((p) => p.cls === 'mean').length;
         const conf = pairs.filter((p) => p.conf.length).length;
-        if (dup + ov + conf) rows.push({ m: others[k], dup, ov, conf, share: best.length / Math.max(1, A.length) });
+        if (dup + ov + mean + conf) rows.push({ m: others[k], dup, ov, mean, conf, share: best.length / Math.max(1, A.length) });
       }
-      rows.sort((p, q) => (q.dup + q.ov) - (p.dup + p.ov) || q.conf - p.conf || q.dup - p.dup);
+      rows.sort((p, q) => (q.dup + q.ov + q.mean) - (p.dup + p.ov + p.mean) || q.conf - p.conf || q.dup - p.dup);
       scan.id = id; scan.rows = rows; scan.total = others.length; scan.count = A.length;
     }
     if (location.hash === here) renderScan();
@@ -903,9 +929,10 @@ The conversation follows.`;
     const n = (v, one, many) => v + ' ' + (v === 1 ? one : many);
     const stats = [
       [scan.total, 'Other texts checked'],
-      [scan.rows.filter((r) => r.dup + r.ov).length, 'Texts with overlapping provisions'],
+      [scan.rows.filter((r) => r.dup + r.ov + r.mean).length, 'Texts with overlapping provisions'],
       [scan.rows.filter((r) => r.conf).length, 'Texts with possible conflicts'],
       [sum('dup'), 'Near-duplicate provisions found'],
+      [sum('mean'), 'Similar in substance, worded differently'],
       [sum('conf'), 'Possible conflicts found'],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
     box.innerHTML = `<div class="cmp-stats">${stats}</div>
@@ -916,6 +943,7 @@ The conversation follows.`;
           <span class="scan-badges">
             ${r.dup ? `<span class="cmp-badge dup">${n(r.dup, 'near-duplicate', 'near-duplicates')}</span>` : ''}
             ${r.ov ? `<span class="cmp-badge ov">${n(r.ov, 'overlap', 'overlaps')}</span>` : ''}
+            ${r.mean ? `<span class="cmp-badge mean">${r.mean} similar in substance</span>` : ''}
             ${r.conf ? `<span class="cmp-badge conf">${n(r.conf, 'possible conflict', 'possible conflicts')}</span>` : ''}
           </span>
           <span class="scan-share"><b>${Math.round(100 * r.share)}%</b><span class="muted small">of its ${scan.count} provisions matched</span></span></a>`).join('')}</div>`;
@@ -946,14 +974,14 @@ The conversation follows.`;
           <label><input type="checkbox" id="scanConf" ${scan.conf ? 'checked' : ''}> Only texts with possible conflicts</label>
         </div>
         <div id="cmpResults"><p class="muted">Loading the library…</p></div>
-        <p class="muted small">The score measures wording, not law. Formal provisions such as short titles, powers to make rules and protection of action taken in good faith match across many Acts; the texts at the top of the list share the most. A possible conflict means two closely matching clauses differ in a figure, a time limit, shall or may, or a negative. Conflicts expressed in different words are not detected.</p>`
+        <p class="muted small">The score measures wording, not law. Formal provisions such as short titles, powers to make rules and protection of action taken in good faith match across many Acts; the texts at the top of the list share the most. Provisions are matched on wording and on legal concepts, so differently worded provisions on the same subject can be found. A possible conflict means matching clauses differ in a figure, shall or may, or a negative, or that two provisions on the same subject set a different time limit, term of imprisonment, fine or age. The difference may be deliberate, and a conflict that turns on reasoning rather than a stated term can still be missed.</p>`
       : valid ? `<div class="cmp-controls">
           <label>Minimum similarity <input type="range" id="cmpThr" min="20" max="95" step="5" value="${cmp.thr}"> <span id="cmpThrV">${cmp.thr}%</span></label>
           <label><input type="checkbox" id="cmpBest" ${cmp.best ? 'checked' : ''}> Best match only for each provision</label>
           <label><input type="checkbox" id="cmpConf" ${cmp.conf ? 'checked' : ''}> Only possible conflicts</label>
         </div>
         <div id="cmpResults"><p class="muted">Comparing…</p></div>
-        <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. A possible conflict means two closely matching clauses differ in a figure, a time limit, shall or may, or a negative. Conflicts expressed in different words are not detected.</p>`
+        <p class="muted small">The score measures wording, not law. It finds candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. Provisions are matched on wording and on legal concepts, so differently worded provisions on the same subject can be found. A possible conflict means matching clauses differ in a figure, shall or may, or a negative, or that two provisions on the same subject set a different time limit, term of imprisonment, fine or age. The difference may be deliberate, and a conflict that turns on reasoning rather than a stated term can still be missed.</p>`
       : `${hosted ? '' : '<p class="muted small">Text not in the library? <a href="paste.html">Paste or upload two Acts</a> to compare them instead.</p>'}
         <p class="muted" id="cmpMsg">Or start with an example:</p>
         <div class="chips-row">
@@ -973,7 +1001,7 @@ The conversation follows.`;
       cmp.A = sectionsOf(dA);
       cmp.B = same ? cmp.A : sectionsOf(dB);
       cmp.pairs = window.ConcordCompare.analyse(cmp.A, cmp.B, same);
-      cmp.key = key; cmp.sel = 0;
+      cmp.key = key; cmp.sel = 0; cmp.ai = {};
     }
     if (location.hash === '#compare~' + key) renderCompareResults();
   }
@@ -997,6 +1025,7 @@ The conversation follows.`;
     if (e.target.id === 'cmpBest') { cmp.best = e.target.checked; cmp.sel = 0; renderCompareResults(); }
   });
   main.addEventListener('click', (e) => {
+    if (e.target.id === 'cmpAiBtn') return void reviewPair();
     const pair = e.target.closest('[data-cmp]');
     if (!pair) return;
     cmp.sel = Number(pair.dataset.cmp);
