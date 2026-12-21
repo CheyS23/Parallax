@@ -1,0 +1,1221 @@
+{
+ "id": "designs-rules-2001",
+ "parts": [
+  {
+   "n": 1,
+   "label": "Rules",
+   "title": ""
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter 1",
+   "title": "Preliminary",
+   "part": 1,
+   "rules": [
+    "1",
+    "10"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Chapter 2",
+   "title": "Application for Registration",
+   "part": 1,
+   "rules": [
+    "11",
+    "25"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Chapter 3",
+   "title": "Marking of Articles",
+   "part": 1,
+   "rules": [
+    "26",
+    "26"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "Chapter 4",
+   "title": "Inspections and Searches",
+   "part": 1,
+   "rules": [
+    "27",
+    "28"
+   ]
+  },
+  {
+   "n": 5,
+   "label": "Chapter 5",
+   "title": "Cancellation",
+   "part": 1,
+   "rules": [
+    "29",
+    "29"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "Chapter 6",
+   "title": "Register of Designs",
+   "part": 1,
+   "rules": [
+    "30",
+    "40"
+   ]
+  },
+  {
+   "n": 7,
+   "label": "Chapter 7",
+   "title": "Certificates",
+   "part": 1,
+   "rules": [
+    "41",
+    "42"
+   ]
+  },
+  {
+   "n": 8,
+   "label": "Chapter 8",
+   "title": "Award of Cost by Controller",
+   "part": 1,
+   "rules": [
+    "43",
+    "43"
+   ]
+  },
+  {
+   "n": 9,
+   "label": "Chapter 9",
+   "title": "Miscellaneous Powers of Controller",
+   "part": 1,
+   "rules": [
+    "44",
+    "47A"
+   ]
+  },
+  {
+   "n": 10,
+   "label": "Chapter 10",
+   "title": "Repeal",
+   "part": 1,
+   "rules": [
+    "48",
+    "48"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "n": "1",
+   "heading": "Short title and commencement",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) These rules may be called the Designs Rules, 2001.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) They shall come into force on the date of their publication in the Official Gazette.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-1-3"
+  },
+  {
+   "n": "2",
+   "heading": "Definitions",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "In these rules, unless there is anything repugnant in the subject or context,—",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) \"Act\" means the Designs Act, 2000;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) \"Application in United Kingdom or convention country or group of countries or inter-governmental organisation\" means an application made by any person in any part of United Kingdom or convention country or group of countries or inter-governmental organisation, of a design for the protection in India under the provisions of section 44 of the Act;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) \"Office\" means the Patent Office referred to in section 74 of the Patent Act, 1970 (39 of 1970);",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) \"Reciprocity Application\" means an application in India under section 44 of the Act;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) \"Set\" means a number of articles of the same general character ordinarily sold together or intended to be used together, all bearing the same design, with or without modification not sufficient to alter the character or substantially to affect the identity thereof;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(ea) \"small entity\" means,—",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) in case of small enterprise engaged in manufacture or production of goods, an enterprise where the investment in plant and machinery does not exceed the limit specified for a medium enterprise under clause (a) of sub-section (1) of section 7 of the Micro, Small and Medium Enterprises Development Act, 2006 (27 of 2006); and",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) in case of an enterprise engaged in providing or rendering of services, an enterprise where the investment in equipment is not more than the limit specified for medium enterprises under clause (b) of sub-section (1) of section 7 of the Micro, Small and Medium Enterprises Development Act, 2006.",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(eb) \"Startup\" means—",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(a) an entity in India recognised as a startup by the competent authority under Startup India initiative; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) in case of a foreign entity, an entity fulfilling the criteria for turnover and period of incorporation or registration as per Startup India Initiative and submitting declaration to that effect.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Amended by Designs (Amendment) Rules, 2014 and Designs (Amendment) Rules, 2021",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-2-2"
+  },
+  {
+   "n": "3",
+   "heading": "Manner for leaving and serving documents",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Any application, notice or other document authorised or required to be filed, left, made or given at the Office, or to the Controller or to any other person under the Act or these rules, may be sent by hand or by a prepaid letter through the post or registered post or speed post or courier service, and, if sent by a prepaid letter or registered post or speed post or courier service, shall be deemed to have been filed, left, made or given at the time when the letter containing the same would be delivered in the ordinary course of mail, and in proving such sending, it shall be sufficient to prove that the letter was properly addressed and mailed. If the documents sent through tele-fax/e-mail, are clear and fully legible, they shall also be accepted provided that original documents corresponding to the one sent by tele-fax/e-mail is submitted to the office within fifteen days from the date of receipt of the documents so faxed/e-mailed.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Any written communication addressed to a registered proprietor of a design at his address as it appears on the Register of Designs, or at his address for service, or to any applicant or opponent in any proceedings under the Act or these rules, at the address appearing on the application or notice of opposition, or given for service, as hereinafter provided, shall be deemed to be properly addressed.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Any application for registration of design, application for extension of copyright, petition for cancellation of registration of design and application for rectification of Register of Design along with the prescribed fees authorised or required may be filed, left, made or given to the branch offices also by the applicant.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The branch offices shall transmit such applications or documents along with the fees to the Head Office of the Patent Office for processing and prosecuting the same.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-3-2"
+  },
+  {
+   "n": "4",
+   "heading": "Address for service",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every applicant or opponent in any proceeding under the Act or these rules, and every person who shall hereafter become a registered proprietor of a design, shall give an address for service in India and such address may be treated, for all purpose connected with the design as the actual address of such applicant, opponent, registered proprietor. Unless such an address is given, the Controller shall be under no obligation either to proceed with the application or the opposition, or to send any notice that may be required by the Act or rules framed there under:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that such address for service shall include e-mail address and mobile number registered in India.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Amended by Designs (Amendment) Rules, 2021",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-4-2"
+  },
+  {
+   "n": "5",
+   "heading": "Fees",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The fees to be paid in respect of the registration of designs, and application therefor, and in respect of other matters, with relation to Designs Act and rules framed there under, shall be those as specified in the First Schedule of the rules.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2)(a) Fees may be paid in cash at the office, or the same may be paid by Cheque or Demand Draft on a scheduled bank payable to the Controller at Calcutta and if sent through the post or registered post or speed post or courier service shall be deemed to have been paid at the time when properly addressed and prepaid letter containing the cheque would be delivered in the ordinary course of mail.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(b) Cheques or Demand Drafts not carrying the correct amount of commission, and cheques or demand drafts on which the full value specified therein cannot be collected in cash within the time allowed for payment of the fee, shall be accepted only at the discretion of the Controller.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) Stamps and Indian postal order shall not be accepted in payment of fees.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) Subject to the approval of the competent authority any applicant or an agent may deposit money in advance once in a financial year and request the Controller to realise any fee payable by him from the said deposit and in such case date of the receipt of the request to realise the fee or the date on which the request to realise the fee is deemed to have been received, whichever is earlier, shall be taken as date of payment of fee:",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Provided that the requisite amount of money is available at the credit of the person making the request.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-5-2"
+  },
+  {
+   "n": "6",
+   "heading": "Forms",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The forms set forth in the Second Schedule, with such variations, as the circumstances of each case require, shall be used for the purposes mentioned therein.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) When no form is so specified for any purpose, the applicant may adopt any form specified in the Second Schedule with such modification and variation as the Controller may permit.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-6-2"
+  },
+  {
+   "n": "7",
+   "heading": "Size, etc., of documents",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) All documents and copies of documents except drawings or representation, sent to or filed, left at the Office or otherwise furnished to the Controller shall be written, typewritten, lithographed, or printed in the English/Hindi language (unless otherwise directed), in large and legible character with deep permanent ink upon one side only of strong white paper of A4 size with a margin of at least one inch and a half or four centimeters on the left hand part thereof. Signatures thereto shall be written in a large and legible hand and any signature which is not legible or which is written in a script other than English shall be accompanied by a transcription of the name in English in block letters.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Additional copies of documents shall be filed at the Office, if at any time required by the Controller.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Names and addresses of applicants and other persons shall be given in full together with their nationality and such other particulars, if any, as are necessary for identification.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-7-2"
+  },
+  {
+   "n": "8",
+   "heading": "Signature and verification of documents specified in Sections 5, 12, 19, and 37",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The documents specified in sections 5, 12, 19 and 37 of the Act shall be dated and signed at the foot, and shall contain a statement that the facts and matters stated therein are true to the best of the knowledge, information and belief of the person signing them.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-8-3"
+  },
+  {
+   "n": "9",
+   "heading": "Agency",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "For all matters falling under the provisions of section 43 of the Act, applicant may, unless otherwise directed by the Controller, authorize under his personal signature, any person specified in section 43 to act as his agent and to receive all notices, requisitions and communications. The authority may be given in Form-21.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-9"
+  },
+  {
+   "n": "10",
+   "heading": "Classification of goods",
+   "chapter": 1,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) For the purposes of the registration of designs and of these rules, article shall be classified as specified in the Third Schedule hereto.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) If any doubt arises as to the class to which any particular description of article belongs, it shall be determined by the Controller in consultation with the applicant wherever required.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-10"
+  },
+  {
+   "n": "11",
+   "heading": "Application",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) An application under section 5 of the Act for the registration of a design shall be accompanied by four copies of the representation of the design and the application and each copy of the representation of the design shall be dated and signed by the applicant or his agent.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The application shall state the class in which the design is to be registered, and the article or articles to which the design is to be applied.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) If it is desired to register the same design in more than one class of article, a separate application shall be made in each class of article and the application shall contain the number or numbers of the registration or registrations already effected.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) If so required by the Controller, the applicant shall state purpose for which the article is used.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-11-2"
+  },
+  {
+   "n": "12",
+   "heading": "Statement of novelty",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The applicant may, and shall, if required by the Controller in any case so to do, endorse on the application and each of the representation a brief statement of the novelty he claims for his design.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-12-2"
+  },
+  {
+   "n": "13",
+   "heading": "Additional copies of representation or specimens",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If the Controller in any case so requires, the applicant shall supply one or more representations or specimens of the design in addition to those supplied with the application.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-13-2"
+  },
+  {
+   "n": "14",
+   "heading": "Representation",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The four copies of the design required by rule 11 shall be exactly similar drawings, photographs, tracings or other representations of the design or shall be specimens of the design.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) When a design is to be applied to a set, each representation accompanying the application shall show all the various arrangements in which it is proposed to apply the design to the articles included in the set.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Each representation of the design whether to be applied to a single article or to a set, shall be on durable paper of A4 size (and not on cardboard) and shall appear on one side only of the paper. The figure or figures shall be placed in an upright position on the sheet. When more figures than one are shown, these shall, where possible, be on one and the same sheet, and each shall be designated (e.g. perspective view; front view, side view).",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) When a design is to be applied to a set, any doubt whether the given articles do or do not constitute a set shall be determined by the Controller.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) If the specimens are not, in the opinion of the Controller, suitable for record in the office they shall be replaced by representations.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) Where words, letters or numerals are not of the essence of the design, they shall be removed from the representations or specimens; where they are of the essence of the design, the Controller may require the insertion of a disclaimer of any right to their exclusive use.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) Each representation of a design, which consists of a repeating surface pattern, shall show the complete pattern and a sufficient portion of the repeat in length and width, and shall not be of less size than 5 by 4 inches or 13.00 centimeters by 10.00 centimeters.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(8) If the name or representations of living persons appear on a design the Controller shall, if he so requires, be furnished with consents from such persons before proceeding to register the design. In the case of deceased person, the Controller may call for consent from the legal representative before proceeding with registration of the design on which the names or representations appear.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-14-2"
+  },
+  {
+   "n": "15",
+   "heading": "Reciprocity application for the registration of a design",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Every reciprocity application for the registration of a design shall contain a statement that an application in United Kingdom or convention country or group of countries or inter-governmental organisation has been made for the protection of the design to which such reciprocity application relates and shall specify convention country or group of countries or inter-governmental organisation in which any such application has been made and the official date or dates thereof respectively. The application shall be made within six months from the date of the first application in United Kingdom or convention country or group of countries or inter-governmental organisation by the person by whom such application was made, or by the legal representative or assignee of the person either alone or jointly with any other person.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) In addition to the four copies of the representations of the design filed or left with every reciprocity application for the registration of a design, a copy of the design filed or deposited by the applicant or his predecessor in title, in respect of the first application in United Kingdom or convention country or group of countries or inter-governmental organization, duly certified by the Official Chief or Head of the organization in which it was filed, or deposited or otherwise verified to the satisfaction of the Controller, shall be filed or left at the office at the same time as the reciprocity application or within such further time not exceeding three months as the Controller may allow.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Save as aforesaid and as provided by rule 30 all proceedings in connection with a reciprocity application shall be taken within the time and in the manner required by the Act or prescribed by these rules for ordinary application.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-15-2"
+  },
+  {
+   "n": "16",
+   "heading": "Manner in which a claim under sub-section (1) of Section 8 shall be made",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) A claim under sub-section (1) of section 8 shall be made in Form-2.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The original assignment or agreement or other document affecting right, title or interest in the application or an official or notarially certified copy thereof shall also be furnished for the Controller's inspection and the Controller may call for such other proof of title or written consent as he may require.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-16-2"
+  },
+  {
+   "n": "17",
+   "heading": "Acceptance",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Upon receipt of an application for registration, the Controller may accept it, if he considers that there is no lawful objection in the report of examiner to the design being registered.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-17-2"
+  },
+  {
+   "n": "18",
+   "heading": "Objections",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) If on consideration of the report of the examiner on the application referred under sub-section (1) of section 5, any objection appear to the Controller is adverse to the applicant or requires any amendment of the application, a statement of such objections shall be sent to the applicant or his agent in writing, and unless within three months from the date of official communication of objection the applicant or his agent removes the objection or applies for hearing, the applicant shall be deemed to have withdrawn his application:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the period for removal of the objection shall not exceed the time period of six months from the date of filing of the application [or may be extended for a further period not exceeding three months on a request made in Form 18 by the applicant or his agent along with the fee specified in the First Schedule before the expiry of the stipulated period of six months.]",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) If the applicant or his agent applies for a hearing under sub-rule (1) within a period of three months from the date of communication of the statement of objections or if the Controller considers it desirable to do so, whether or not the applicant has refiled his application, fix a date for hearing having regard to the time remaining for completion of the application as provided under rule 21.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) When a hearing has been fixed under sub-rule (2) the applicant shall be given at least 10 days notice of such fixation or such shorter notice as appear to the Controller to be reasonable in the circumstances of the case and applicant shall as soon as possible notify the Controller whether he shall attend the hearing.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) Hearing, as required under sub-rules (1), (2) and (3) may be allowed whenever possible on phone followed by detailed submission on tele-fax/e-mail.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) After hearing the applicant or without a hearing if the applicant has not attended or has notified that he does not desire to be heard, the Controller may register or refuse to register the design as he thinks fit.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-18-2"
+  },
+  {
+   "n": "19",
+   "heading": "Decision of Controller",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The decision of the Controller containing the grounds and materials used by him in arriving at the decision at such hearing as aforesaid shall be communicated in writing to the applicant or his agent.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-19-2"
+  },
+  {
+   "n": "20",
+   "heading": "Date for appeal",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The date on which the decision of the Controller is dispatched shall be deemed to be the date of the Controller's decision for the purpose of appeal.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-20-2"
+  },
+  {
+   "n": "21",
+   "heading": "Non-completion within stipulated period",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application which owing to any neglect or default of the applicant, has not been completed so as to enable registration to be effected within six months from the date of application, shall be deemed to be abandoned.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-21-2"
+  },
+  {
+   "n": "22",
+   "heading": "Publication of the particulars of registered design under Section 7",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "On acceptance of the design filed in respect of an application, the Controller shall direct the registration and publication of the particulars of the application and the representation of the article to which the design has been applied, in the Official Gazette. When publishing in the Gazette, the Controller may select one or more views of the representation of the design, which, in his opinion, would depict the design best.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-22-2"
+  },
+  {
+   "n": "23",
+   "heading": "Manner of making an application under sub-section (2) of Section 11",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application under sub-section (2) of section 11 shall be made in Form-3.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-23-2"
+  },
+  {
+   "n": "24",
+   "heading": "Restoration of Designs",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) An application for the restoration of a design under section 12 shall be made in Form-4.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Upon consideration of the application and the evidence adduced by the proprietor of the design, if any, if the Controller is satisfied that a prima facie case for the restoration of the design has not been made out he shall intimate the proprietor of the design accordingly, and unless within one month from the date of such intimation the proprietor requests to be heard in the matter, the Controller shall refuse the application.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) If the registered proprietor requests for hearing within the time allowed and the Controller after giving the registered proprietor such a hearing, is prima facie satisfied that the failure to pay the fee for extension of copyright was unintentional, he shall allow the application for restoration.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-24-2"
+  },
+  {
+   "n": "25",
+   "heading": "Payment of unpaid extension fee",
+   "chapter": 2,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) If the Controller decides in favour of the registered proprietor of the design, the proprietor shall pay the unpaid fees for the extension of copyright and additional fee specified in the First Schedule, within a month from the date of the order of the Controller allowing the proprietor for restoration of the design.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The Controller shall advertise in the Official Gazette his decision on the application for restoration.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-25-2"
+  },
+  {
+   "n": "26",
+   "heading": "Marking of articles before delivery on sale",
+   "chapter": 3,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Before delivery on sale of any article to which a registered design has been applied, the proprietor of such design shall cause each such article to be marked with the word REGISTERED or with the abbreviation REGD., or with the abbreviation RD, as he may choose, and also (except in the case of articles made of soft or brittle in nature to which have been applied designs registered in different classes of articles) with the number appearing on the certificate of registration:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that the requirements of this rule and clause (b) of sub-section (1) of section 15 of the Act shall be dispensed with as regards—",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(i) textile goods in which the design is printed or woven, other than handkerchiefs; and",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) articles made of charcoal dust, which are brittle and which are not sold in single pieces.",
+     "level": 3
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-26-2"
+  },
+  {
+   "n": "27",
+   "heading": "Inspection of designs",
+   "chapter": 4,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Registered designs shall be open to public inspection after the notification of the said design in Official Gazette and the application together with representation of the design may be inspected on a request made in Form-5.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-27-2"
+  },
+  {
+   "n": "28",
+   "heading": "Search under Section 18",
+   "chapter": 4,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Request for information as specified in section 18 of the Act may be made by any person in Form 6 with the fee as specified in the Schedule of fees and shall contain the registration number of the design for which information is required.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) If the applicant is unable to furnish the registration number of the design, he shall lodge with the Controller, in Form 7 together with such information as is in his possession, and the Controller shall thereupon cause search to be made in the class indicated therein as much as may be possible on the information supplied, and shall furnish such information as may be obtainable. Where Form 7 is accompanied by a representation or specimen of the design, such representation or specimen shall be furnished in duplicate.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-28-2"
+  },
+  {
+   "n": "29",
+   "heading": "Cancellation of registration of designs under Section 19",
+   "chapter": 5,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) A petition to the Controller for the cancellation of the registration of a design shall be made in duplicate in Form-8 and shall be accompanied by a statement in duplicate setting out the nature of the applicant's interest and the facts upon which he bases his application.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) If the petition for the cancellation of the registration of a design is made by person who is not the registered proprietor, a copy of the petition along with the statement shall be transmitted by the Controller to the registered proprietor.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) If the registered proprietor intends to oppose the application he shall within a time to be specified by the Controller, leave at the office a counter statement setting out the grounds on which he intends to oppose the application and shall, within the same time, deliver to the applicant a copy of the counter-statement.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The applicant may, after delivery to him of the copy of the registered proprietor's counter-statement, leave at the office, evidence by way of affidavits in support of his case and shall also deliver to the registered proprietor a copy thereof.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) The registered proprietor may, after delivery to him of the applicant's evidence, leave at the office evidence by way of affidavits in support of his case and shall also deliver to the applicant a copy thereof.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) The applicant may, after delivery to him of a copy of the registered proprietor's evidence, leave at the Office evidence in reply by way of affidavits and shall also deliver to the registered proprietor a copy of such evidence.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) No further statement of evidence shall be left by either party except by leave of or on requisition by the Controller.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(8) Where a document is in a language other than English and is referred to in any statement or evidence filed in connection with a petition under section 19 or opposition thereto, an attested translation thereof in English shall be furnished in duplicate.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(9) The time allowed for filing the counter-statement or for leaving evidence shall ordinarily be one month which may be extended only by a special order of the Controller given on a petition made by party seeking extension of time:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the extension so granted shall in no case exceed three months in aggregate.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(10) On completion of the filing of the statement and the evidence referred to sub-rules (3) to (8) or at such other time as he may decide, the Controller shall appoint a hearing of the petition for cancellation and shall give the parties not less than ten days' notice of such hearing.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(11) If either party desires to be heard, he shall give to the Controller a notice in Form 20 of his intention to attend the hearing.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(12) If, at the hearing, either party intends to refer to any publication, he shall give to the Controller and to the other party not less than five days' notice of such intention, together with the details of the publication to which he intends to refer.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(13) After hearing the party or parties desirous of being heard or without a hearing, if neither party desires to be heard or attends the hearing, the Controller shall decide on the petition and the opposition, if any, and notify his decision to the parties.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-29-2"
+  },
+  {
+   "n": "30",
+   "heading": "Registering designs",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) When a design is accepted, there shall be entered in the Register of Design, in addition to the particulars required by the Act, the number of the design, the class in which it is registered, the date of filing the application for registration in this country, the reciprocity date, if any, claim for the registration, and such other matters as would affect the validity or proprietorship of the design.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) When such Register of Design is maintained wholly or partly on computer under floppies or diskettes, such computer floppies or diskettes shall be maintained under superintendence and control of Controller and in case of any dispute or doubt with regard to information of designs, the information as contained in the backup file or master file shall be final.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Where the accepted design is one in respect of which a reciprocity date has been allowed, the registration, the extension or the expiration of the copyright in the said design shall be reckoned from such reciprocity date.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-30-2"
+  },
+  {
+   "n": "31",
+   "heading": "Alteration of address",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "A proprietor of a registered design may make a request in Form 22 to the Controller for alteration of his name, or address, or addresses for service, in the Register of Design. The Controller may require such proof of alteration so requested as he may think fit before acting on the request and on satisfaction, the Controller shall cause the Register to be altered accordingly.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-31-2"
+  },
+  {
+   "n": "32",
+   "heading": "Registration of documents under sub-section (3) of Section 30",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application referred to in sub-section (3) of section 30 shall be made in Form-10.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-32-2"
+  },
+  {
+   "n": "33",
+   "heading": "Application for entry of subsequent proprietorship",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application referred to in sub-section (1) or (2) of section 30 shall be made to the Controller in Form 11 or 12 or 13 as the case may be.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-33-2"
+  },
+  {
+   "n": "34",
+   "heading": "Particulars in applications",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application under rule 33 shall contain the name, address and nationality of the person claiming to be entitled, together with full particulars of the instrument, if any, under which he claims.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-34-2"
+  },
+  {
+   "n": "35",
+   "heading": "Production of documents of title and other proof",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every assignment, and every other document containing, giving effect to or being evidence of the transmission of copyright in a registered design or affecting the proprietorship thereof or creating an interest therein as claimed in application under rule 33 shall, unless the Controller otherwise directs, be presented to him either in original, or notarially certified true copy together with the application and he may call for such other proof of title or written consent as he may require for his satisfaction:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that in the case of a document which is a public document, an official or certified copy thereof may be presented.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-35-2"
+  },
+  {
+   "n": "36",
+   "heading": "Form of entry",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The entry to be made in the Register on request under rule 34 shall be in the following form:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "\"In pursuance of an application received on the [……] Registered as Proprietors / Licensees / Mortgagees etc. By virtue of Assignment / Licence / Mortgage deed etc. dated __________ and made between __________ of the one part and __________ of the other part.\"",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-36-2"
+  },
+  {
+   "n": "37",
+   "heading": "Entry of notification of documents",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An application for entry in the Register of Design of notification of any document (not already provided for), purporting to affect the proprietorship of a registered design, shall be accompanied by an attested copy of the document, the accuracy of such copy being certified as the Controller may direct, and the original or notarially certified true copy of the document shall at the same time be produced and left at the Office if required for further verification.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-37-2"
+  },
+  {
+   "n": "38",
+   "heading": "Hours of inspection of Register",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Register of Designs shall be open to the inspection of the public at all times on which the Office is open to the public, except at times when they are required for actual official use.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule38"
+  },
+  {
+   "n": "39",
+   "heading": "Rectification of Register",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If an application is made for the rectification of the Register of Design under section 31 of the Act, the Controller shall notify all persons whose names, at the time of the application are entered on the Register as claiming an interest in the design, and shall advertise the application in the Official Gazette.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-39"
+  },
+  {
+   "n": "40",
+   "heading": "Opposition to rectification",
+   "chapter": 6,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Notice of opposition to any rectification of the Register of Design may be given within three months of the advertisement of the application for rectification.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The opponent shall, within fourteen days of giving notice of opposition, leave at the office his written statement in duplicate setting out the nature of his interest, the facts upon which he bases his opposition and the relief which he seeks.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The Controller shall furnish the applicant with a copy each of the notice of opposition and the written statement.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The procedure specified in sub-rules (4) to (13) of rule 29 relating to leaving evidence and hearing shall, so far as may be, apply to the hearing of the application under section 31 as they apply to the hearing of a petition under section 19.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-40"
+  },
+  {
+   "n": "41",
+   "heading": "Certified copies of documents",
+   "chapter": 7,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Certified copies of an entry in the Register of Design or certified copies of, or extracts from disclaimers, affidavits, declarations and other public documents in the Office, or from Register and other records, shall be furnished by the Controller on payment of the prescribed fee.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-41"
+  },
+  {
+   "n": "42",
+   "heading": "Form, etc., of affidavits",
+   "chapter": 7,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The affidavits required by the Act and these rules, or used in any proceedings thereunder, shall be headed in the matter or matters to which they relate, shall be drawn up in the first person, and shall be divided into paragraphs consecutively numbered; and each paragraph shall, as far as possible, be confined to one subject. Every affidavit shall state the description and true place of abode of the person making the same, shall bear the name and address of the person leaving it and shall state on whose behalf it is left.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Affidavits shall be confined to such facts as the deponent is able of his own knowledge to prove, except on interlocutory applications, on which statements of his belief may be admitted, provided that the grounds thereof are stated.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Affidavits shall be sworn to as follows:—",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) In India, before any court or person having by law authority to receive evidence, or before any officer empowered by such court or person as aforesaid to administer oaths or to take affidavits;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) In any country or place outside India,—before a diplomatic or consular office, within the meaning of the Diplomatic and Consular Officers (Oaths and Fees) Act, 1948 (41 of 1948) in such country or place or before a notary of the country or place, recognized by the Central Government under section 14 of the Notaries Act, 1952 (53 of 1952), or before a judge or magistrate of the country or place.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(4) The person before whom an affidavit is sworn shall state the date on which and the place where the same is sworn to and shall affix thereto his seal, if any, or the seal of the court if the affidavit is sworn to before the court or an officer empowered by that court and signed his name and state his designation and address at the end thereof.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) Any affidavit purporting to have affixed, impressed or subscribed thereto or thereon the seal or signature of any person authorized under sub-rule (3), in testimony of the affidavit having been sworn to before him, may be admitted by the Controller without proof of the genuineness of the seal or signature, or of the official position of that person.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) Alterations and interlineations shall, before an affidavit is sworn to or affirmed, be authenticated by the initials of the person before whom the affidavit is sworn to.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) Where the deponent is illiterate, blind or unacquainted with the language in which the affidavit is written, a certificate by the person before whom the affidavit is sworn to, to the effect that the affidavit was read, translated or explained in his presence to the deponent, and the deponent seemed perfectly to understand it and has signed the affidavit or affixed his mark in his presence, shall be attached at the end of the affidavit.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(8) Every affidavit filed before the Controller in connection with any proceeding under the Act or these rules shall be duly stamped under the provision of any law for that time being in force.",
+     "level": 1
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-42"
+  },
+  {
+   "n": "43",
+   "heading": "Scale of Costs",
+   "chapter": 8,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "In all proceedings before the Controller, the Controller may, save as otherwise expressly provided by the Act or these rules, award such costs as he considers reasonable, having regard to all circumstances of the case, provided that the amount of costs awarded in respect of any matters set forth in the Fourth Schedule to these rules shall not exceed the amount therein specified.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-43"
+  },
+  {
+   "n": "44",
+   "heading": "Exercise of discretionary power of Controller, miscellaneous power of Controller",
+   "chapter": 9,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The time within which a person entitled under section 33 of the Act, to an opportunity of being heard shall exercise his option of requiring to be heard shall be one month from the date of a notice which the Controller shall give to such person or his agent before determining the matter with reference to which such person is entitled to be heard. If within that month such person or his agent requires to be heard, the Controller shall appoint a date for the hearing and shall give ten days notice thereof:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that if the giving of ten days' notice would cause an application for the registration of design to be deemed to have been abandoned before the hearing, the Controller may curtail the period of notice.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-44"
+  },
+  {
+   "n": "45",
+   "heading": "Controller may require statement",
+   "chapter": 9,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Whether an applicant or agent desires to be heard or not, the Controller may at any time require him to submit a statement in writing within a time to be notified by the Controller, or to attend before him and make explanations with respect to such matters as the Controller may require.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-45"
+  },
+  {
+   "n": "46",
+   "heading": "General Power of amendment",
+   "chapter": 9,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Any document for the amending of which no special provision is made by the Act may be amended, and any irregularity in procedure which, in the opinion of the Controller, may be obviated without detriment to the interest of any person, may be corrected if the Controller thinks fit, and upon such terms as he may direct.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-46"
+  },
+  {
+   "n": "47",
+   "heading": "General Power to enlarge time",
+   "chapter": 9,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The time prescribed by these rules for doing any act or taking any proceeding thereunder may be enlarged by the Controller, if he thinks fit, and upon such terms as he may direct.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-47"
+  },
+  {
+   "n": "47A",
+   "heading": "Digital signature",
+   "chapter": 9,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Notwithstanding anything contained in these rules, wherever a document is required to be signed, the same may be signed using a digital signature duly issued by a certifying authority as defined in the Information Technology Act, 2000.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Inserted by Designs (Amendment) Rules, 2014",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-47-a"
+  },
+  {
+   "n": "48",
+   "heading": "Repeal",
+   "chapter": 10,
+   "part": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Designs Rules, 1933 are hereby repealed:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that any application or other matter pending under those rules on the date of the coming into force of these rules shall be disposed of under those rules.",
+     "level": 0
+    }
+   ],
+   "url": "https://ipindia.gov.in/acts/designs-rules-2001/rule-48"
+  }
+ ],
+ "annexes": []
+}

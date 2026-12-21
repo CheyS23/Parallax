@@ -1,22 +1,54 @@
 # Statute Redundancy Explorer
 
-Load two Acts and see overlapping or duplicate provisions side by side.
+Read Indian Acts and rules, and check them for overlapping or duplicate provisions side by side.
 
-The explorer splits each Act into numbered sections, scores every section of one Act against every section of the other, and labels each pair as a near-duplicate, a substantial overlap or related. Shared wording is highlighted in a side-by-side view.
+**Live site:** https://cheys23.github.io/statute-redundancy-explorer/
 
-It grew out of statutory analysis of state business, welfare fund and cess legislation, where the same boards, contributions and recovery clauses recur across Acts.
+The site opens on **Rulebook**, a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
 
-## Use
+## What it does
 
-Open `index.html` in a browser. There is no server and nothing to install; the text you load stays on your machine.
+- **Library:** 73 Acts and 6 sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name.
+- **Reader:** each text laid out section by section, with links between provisions, bookmarks and full-text search across the library.
+- **Compare:** pick two Acts or sets of rules and see matching provisions labelled as near-duplicate, substantial overlap or related, with shared wording highlighted. Pick the same text twice to look for repetition inside it.
+- **Paste or upload:** [`paste.html`](paste.html) is the original explorer. Paste text or load a `.txt`, `.pdf` or `.docx` file for Acts that are not in the library. Nothing is uploaded; reading PDF and Word files fetches a reader library from a CDN the first time.
 
-- Paste the text of each Act, or choose a `.txt`, `.pdf` or `.docx` file. Reading PDF and Word files fetches a reader library from a CDN the first time.
-- "Load sample Acts" fills in two short illustrative Acts written for the demo. They are not real legislation.
-- Adjust the minimum similarity, show only the best match per section, or export the pairs as CSV.
+The work grew out of statutory analysis of state business, welfare fund and cess legislation, where the same boards, contributions and recovery clauses recur across Acts.
 
 ## How it scores
 
-- **Similarity:** cosine similarity of TF-IDF weighted words across all sections of both Acts.
+- **Similarity:** cosine similarity of TF-IDF weighted words across all sections of both texts.
 - **Shared wording:** the share of three-word phrases in the shorter section that also appear in the other.
 
 The score is a text measure. It finds candidates for review; whether two provisions are legally redundant is a judgment for the reader.
+
+## Sources and limits
+
+- Most Acts come from [India Code](https://www.indiacode.gov.in), the Government of India's repository. Intellectual property Acts and rules come from the IP India and Copyright Office sites. Each entry links to its source.
+- The library is a selection, not the whole statute book, and State legislation is thin: India Code holds most State Acts as PDFs only.
+- The text has not been checked against later amendments. Use the official source before relying on any provision.
+- Acts imported from India Code are shown in reading pages of 25 sections because the source does not record chapters per section. Schedules are not included.
+- The Karnataka Shops and Commercial Establishments Act text comes from PRS Legislative Research, not an official site.
+
+## Run it locally
+
+Any static file server works:
+
+    python3 -m http.server 8000
+
+Then open http://127.0.0.1:8000.
+
+### AI answers (optional, local only)
+
+The live site has no AI assistant. `server.py` adds an Ask AI panel that answers from the text and cites the provision. It calls the Claude API, so it needs your own credentials:
+
+    python3 -m venv .venv
+    .venv/bin/pip install -r requirements.txt
+    export ANTHROPIC_API_KEY=your-key
+    .venv/bin/python server.py
+
+Then open http://127.0.0.1:8765.
+
+## How the text is prepared
+
+The scripts in `tools/` read each source and write one JSON file per Act or set of rules into `data/`. `tools/import_indiacode.py` imports a batch of Acts from India Code (`tools/indiacode_batch.json` lists them). `data/library.json` is the catalogue and holds each entry's source, version and status notes.

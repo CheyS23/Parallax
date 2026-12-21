@@ -1,0 +1,803 @@
+{
+ "id": "commercial-courts-act-2015",
+ "parts": [
+  {
+   "n": 1,
+   "label": "Act",
+   "title": ""
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Sections",
+   "title": "1 to 22",
+   "part": 1,
+   "rules": [
+    "1",
+    "22"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Sections",
+   "title": "23 to 23",
+   "part": 1,
+   "rules": [
+    "23",
+    "23"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "n": "1",
+   "heading": "Short title, extent and commencement",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[(1) This Act may be called the Commercial Courts Act, 2015.]",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) It extends to the whole of India ***.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) It shall be deemed to have come into force on the 23rd day of October, 2015.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "2",
+   "heading": "Definitions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) In this Act, unless the context otherwise requires,---",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "[(a) \"Commercial Appellate Courts\" means the Commercial Appellate Courts designated under section 3A;]",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "[(aa)] \"Commercial Appellate Division\" means the Commercial Appellate Division in a High Court constituted under sub-section (1) of section 5;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) \"Commercial Court\" means the Commercial Court constituted under sub-section (1) of section 3;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) \"commercial dispute\" means a dispute arising out of---",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) ordinary transactions of merchants, bankers, financiers and traders such as those relating to mercantile documents, including enforcement and interpretation of such documents;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) export or import of merchandise or services;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(iii) issues relating to admiralty and maritime law;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(iv) transactions relating to aircraft, aircraft engines, aircraft equipment and helicopters, including sales, leasing and financing of the same;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(v) carriage of goods;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(vi) construction and infrastructure contracts, including tenders;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(vii) agreements relating to immovable property used exclusively in trade or commerce;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(viii) franchising agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ix) distribution and licensing agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(x) management and consultancy agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xi) joint venture agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xii) shareholders agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xiii) subscription and investment agreements pertaining to the services industry including outsourcing services and financial services;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xiv) mercantile agency and mercantile usage;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xv) partnership agreements;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(xvi) technology development agreements;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(xvii) intellectual property rights relating to registered and unregistered trademarks, copyright, patent, design, domain names, geographical indications and semiconductor integrated circuits;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(xviii) agreements for sale of goods or provision of services;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(xix) exploitation of oil and gas reserves or other natural resources including electromagnetic spectrum;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(xx) insurance and re-insurance;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(xxi) contracts of agency relating to any of the above; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(xxii) such other commercial disputes as may be notified by the Central Government.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Explanation.--- A commercial dispute shall not cease to be a commercial dispute merely because---",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) it also involves action for recovery of immovable property or for realisation of monies out of immovable property given as security or involves any other relief pertaining to immovable property;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) one of the contracting parties is the State or any of its agencies or instrumentalities, or a private body carrying out public functions;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) \"Commercial Division\" means the Commercial Division in a High Court constituted under sub-section (1) of section 4;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) \"District Judge\" shall have the same meaning as assigned to it in clause (a) of article 236 of the Constitution of India;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) \"document\" means any matter expressed or described upon any substance by means of letters, figures or marks, or electronic means, or by more than one of those means, intended to be used, or which may be used, for the purpose of recording that matter;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) \"notification\" means a notification published in the Official Gazette and the expression \"notify\" with its cognate meanings and grammatical variations shall be construed accordingly;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) \"Schedule\" means the Schedule appended to the Act; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) \"Specified Value\", in relation to a commercial dispute, shall mean the value of the subject-matter in respect of a suit as determined in accordance with section 12 [which shall not be less than three lakh rupees] or such higher value, as may be notified by the Central Government.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(2) The words and expressions used and not defined in this Act but defined in the Code of Civil Procedure, 1908 (5 of 1908) and the Indian Evidence Act, 1872 (1 of 1872), shall have the same meanings respectively assigned to them in that Code and the Act.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "3",
+   "heading": "Constitution of Commercial Courts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "CHAPTER II",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "[COMMERCIAL COURTS, COMMERCIAL APPELLATE COURTS, COMMERCIAL DIVISIONS AND COMMERCIAL APPELLATE DIVISIONS].",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Constitution of Commercial Courts.--- (1) The State Government, may after consultation with the concerned High Court, by notification, constitute such number of Commercial Courts at District level, as it may deem necessary for the purpose of exercising the jurisdiction and powers conferred on those Courts under this Act:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "[Provided that with respect to the High Courts having ordinary original civil jurisdiction, the State Government may, after consultation with the concerned High Court, by notification, constitute Commercial Courts at the District Judge level:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided further that with respect to a territory over which the High Courts have ordinary original civil jurisdiction, the State Government may, by notification, specify such pecuniary value which shall not be less than three lakh rupees and not more than the pecuniary jurisdiction exercisable by the District Courts, as it may consider necessary.]",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "[(1A) Notwithstanding anything contained in this Act, the State Government may, after consultation with the concerned High Court, by notification, specify such pecuniary value which shall not be less than three lakh rupees or such higher value, for whole or part of the State, as it may consider necessary.]",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The State Government shall, after consultation with the concerned High Court specify, by notification, the local limits of the area to which the jurisdiction of a Commercial Court shall extend and may, from time to time, increase, reduce or alter such limits.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The [State Government may], with the concurrence of the Chief Justice of the High Court appoint one or more persons having experience in dealing with commercial disputes to be the Judge or Judges, of a [Commercial Court either at the level of District Judge or a court below the level of a District Judge].",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "3A",
+   "heading": "Designation of Commercial Appellate Courts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[3A. Designation of Commercial Appellate Courts.--- Except the territories over which the High Courts have ordinary original civil jurisdiction, the State Government may, after consultation with the concerned High Court, by notification, designate such number of Commercial Appellate Courts at District Judge level, as it may deem necessary, for the purposes of exercising the jurisdiction and powers conferred on those Courts under this Act.]",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "4",
+   "heading": "Constitution of Commercial Division of High Court",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) In all High Courts, having [ordinary original civil jurisdiction], the Chief Justice of the High Court may, by order, constitute Commercial Division having one or more Benches consisting of a single Judge for the purpose of exercising the jurisdiction and powers conferred on it under this Act.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The Chief Justice of the High Court shall nominate such Judges of the High Court who have experience in dealing with commercial disputes to be Judges of the Commercial Division.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "5",
+   "heading": "Constitution of Commercial Appellate Division",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) After issuing notification under subsection (1) of section 3 or order under sub-section (1) of section 4, the Chief Justice of the concerned High Court shall, by order, constitute Commercial Appellate Division having one or more Division Benches for the purpose of exercising the jurisdiction and powers conferred on it by the Act.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The Chief Justice of the High Court shall nominate such Judges of the High Court who have experience in dealing with commercial disputes to be Judges of the Commercial Appellate Division.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "6",
+   "heading": "Jurisdiction of Commercial Court",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Commercial Court shall have jurisdiction to try all suits and applications relating to a commercial dispute of a Specified Value arising out of the entire territory of the State over which it has been vested territorial jurisdiction.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Explanation.-- For the purposes of this section, a commercial dispute shall be considered to arise out of the entire territory of the State over which a Commercial Court has been vested jurisdiction, if the suit or application relating to such commercial dispute has been instituted as per the provisions of sections 16 to 20 of the Code of Civil Procedure, 1908 (5 of 1908).",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "7",
+   "heading": "Jurisdiction of Commercial Divisions of High Courts",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "All suits and applications relating to commercial disputes of a Specified Value filed in a High Court having ordinary original civil jurisdiction shall be heard and disposed of by the Commercial Division of that High Court:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that all suits and applications relating to commercial disputes, stipulated by an Act to lie in a court not inferior to a District Court, and filed or pending on the original side of the High Court, shall be heard and disposed of by the Commercial Division of the High Court:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided further that all suits and applications transferred to the High Court by virtue of sub-section (4) of section 22 of the Designs Act, 2000 (16 of 2000) or section 104 of the Patents Act, 1970 (39 of 1970) shall be heard and disposed of by the Commercial Division of the High Court in all the areas over which the High Court exercises ordinary original civil jurisdiction.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "8",
+   "heading": "Bar against revision application or petition against an interlocutory order",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, no civil revision application or petition shall be entertained against any interlocutory order of a Commercial Court, including an order on the issue of jurisdiction, and any such challenge, subject to the provisions of section 13, shall be raised only in an appeal against the decree of the Commercial Court.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "9",
+   "heading": "Transfer of suit if counterclaim in a commercial dispute is of Specified Value",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[Transfer of suit if counterclaim in a commercial dispute is of Specified Value].-- Omitted by the Commercial Courts, Commercial Division and Commercial Appellate Division of High Courts (Amendment) Act, 2018 (28 of 2018), s. 9 (w.e.f. 3-5-2018)",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "10",
+   "heading": "Jurisdiction in respect of arbitration matters",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Where the subject-matter of an arbitration is a commercial dispute of a Specified Value and--",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(1) If such arbitration is an international commercial arbitration, all applications or appeals arising out of such arbitration under the provisions of the Arbitration and Conciliation Act, 1996 (26 of 1996) that have been filed in a High Court, shall be heard and disposed of by the Commercial Division where such Commercial Division has been constituted in such High Court.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) If such arbitration is other than an international commercial arbitration, all applications or appeals arising out of such arbitration under the provisions of the Arbitration and Conciliation Act, 1996 (26 of 1996) that have been filed on the original side of the High Court, shall be heard and disposed of by the Commercial Division where such Commercial Division has been constituted in such High Court.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) If such arbitration is other than an international commercial arbitration, all applications or appeals arising out of such arbitration under the provisions of the Arbitration and Conciliation Act, 1996 (26 of 1996) that would ordinarily lie before any principal civil court of original jurisdiction in a district (not being a High Court) shall be filed in, and heard and disposed of by the Commercial Court exercising territorial jurisdiction over such arbitration where such Commercial Court has been constituted.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "11",
+   "heading": "Bar of jurisdiction of Commercial Courts and Commercial Divisions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Notwithstanding anything contained in this Act, a Commercial Court or a Commercial Division shall not entertain or decide any suit, application or proceedings relating to any commercial dispute in respect of which the jurisdiction of the civil court is either expressly or impliedly barred under any other law for the time being in force.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "12",
+   "heading": "Determination of Specified Value",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The Specified Value of the subject-matter of the commercial dispute in a suit, appeal or application shall be determined in the following manner:---",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) where the relief sought in a suit or application is for recovery of money, the money sought to be recovered in the suit or application inclusive of interest, if any, computed up to the date of filing of the suit or application, as the case may be, shall be taken into account for determining such Specified Value;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) where the relief sought in a suit, appeal or application relates to movable property or to a right therein, the market value of the movable property as on the date of filing of the suit, appeal or application, as the case may be, shall be taken into account for determining such Specified Value;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) where the relief sought in a suit, appeal or application relates to immovable property or to a right therein, the market value of the immovable property, as on the date of filing of the suit, appeal or application, as the case may be, shall be taken into account for determining Specified Value; [and]",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) where the relief sought in a suit, appeal or application relates to any other intangible right, the market value of the said rights as estimated by the plaintiff shall be taken into account for determining Specified Value; ***",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "* * * * *",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) The aggregate value of the claim and counterclaim, if any as set out in the statement of claim and the counterclaim, if any, in an arbitration of a commercial dispute shall be the basis for determining whether such arbitration is subject to the jurisdiction of a Commercial Division, Commercial Appellate Division or Commercial Court, as the case may be.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) No appeal or civil revision application under section 115 of the Code of Civil Procedure, 1908 (5 of 1908), as the case may be, shall lie from an order of a Commercial Division or Commercial Court finding that it has jurisdiction to hear a commercial dispute under this Act.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "12A",
+   "heading": "Pre-Institution Mediation and Settlement",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[CHAPTER IIIA",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "PRE-INSTITUTION MEDIATION AND SETTLEMENT",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "12A. Pre-Institution Mediation and Settlement.--- (1) A suit, which does not contemplate any urgent interim relief under this Act, shall not be instituted unless the plaintiff exhausts the remedy of preinstitution mediation in accordance with such manner and procedure as may be prescribed by rules made by the Central Government.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) The Central Government may, by notification, authorise the Authorities constituted under the Legal Services Authorities Act, 1987 (39 of 1987), for the purposes of pre-institution mediation.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Notwithstanding anything contained in the Legal Services Authorities Act, 1987 (39 of 1987), the Authority authorised by the Central Government under sub-section (2) shall complete the process of mediation within a period of three months from the date of application made by the plaintiff under sub-section (1):",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the period of mediation may be extended for a further period of two months with the consent of the parties:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided further that, the period during which the parties remained occupied with the pre-institution mediation, such period shall not be computed for the purpose of limitation under the Limitation Act, 1963 (36 of 1963).",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(4) If the parties to the commercial dispute arrive at a settlement, the same shall be reduced into writing and shall be signed by the parties to the dispute and the mediator.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) The settlement arrived at under this section shall have the same status and effect as if it is an arbitral award on agreed terms under sub-section (4) of section 30 of the Arbitration and Conciliation Act, 1996 (26 of 1996).]",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "13",
+   "heading": "Appeals from decrees of Commercial Courts and Commercial Divisions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) [Any person aggrieved by the judgment or order of a Commercial Court below the level of a District Judge may appeal to the Commercial Appellate Court within a period of sixty days from the date of judgment or order.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(1A) Any person aggrieved by the judgment or order of a Commercial Court at the level of District Judge exercising original civil jurisdiction or, as the case may be, Commercial Division of a High Court may appeal to the Commercial Appellate Division of that High Court within a period of sixty days from the date of the judgment or order:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that an appeal shall lie from such orders passed by a Commercial Division or a Commercial Court that are specifically enumerated under Order XLIII of the Code of Civil Procedure, 1908 (5 of 1908) as amended by this Act and section 37 of the Arbitration and Conciliation Act, 1996 (26 of 1996).]",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) Notwithstanding anything contained in any other law for the time being in force or Letters Patent of a High Court, no appeal shall lie from any order or decree of a Commercial Division or Commercial Court otherwise than in accordance with the provisions of this Act.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "14",
+   "heading": "Expeditious disposal of appeals",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The [Commercial Appellate Court and the Commercial Appellate Division] shall endeavour to dispose of appeals filed before it within a period of six months from the date of filing of such appeal.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "15",
+   "heading": "Transfer of pending cases",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) All suits and applications, including applications under the Arbitration and Conciliation Act, 1996 (26 of 1996), relating to a commercial dispute of a Specified Value pending in a High Court where a Commercial Division has been constituted, shall be transferred to the Commercial Division.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) All suits and applications, including applications under the Arbitration and Conciliation Act, 1996 (26 of 1996), relating to a commercial dispute of a Specified Value pending in any civil court in any district or area in respect of which a Commercial Court has been constituted, shall be transferred to such Commercial Court:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that no suit or application where the final judgment has been reserved by the Court prior to the constitution of the Commercial Division or the Commercial Court shall be transferred either under sub-section (1) or sub-section (2).",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(3) Where any suit or application, including an application under the Arbitration and Conciliation Act, 1996 (26 of 1996), relating to a commercial dispute of Specified Value shall stand transferred to the Commercial Division or Commercial Court under sub-section (1) or sub-section (2), the provisions of this Act shall apply to those procedures that were not complete at the time of transfer.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The Commercial Division or Commercial Court, as the case may be, may hold case management hearings in respect of such transferred suit or application in order to prescribe new timelines or issue such further directions as may be necessary for a speedy and efficacious disposal of such suit or application in accordance [with Order XV-A] of the Code of Civil Procedure, 1908 (5 of 1908):",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the proviso to sub-rule (1) of Rule 1 of Order V of the Code of Civil Procedure, 1908 (5 of 1908) shall not apply to such transferred suit or application and the court may, in its discretion, prescribe a new time period within which the written statement shall be filed.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(5) In the event that such suit or application is not transferred in the manner specified in sub-section (1), sub-section (2) or sub-section (3), the Commercial Appellate Division of the High Court may, on the application of any of the parties to the suit, withdraw such suit or application from the court before which it is pending and transfer the same for trial or disposal to the Commercial Division or Commercial Court, as the case may be, having territorial jurisdiction over such suit, and such order of transfer shall be final and binding.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "16",
+   "heading": "Amendments to the Code of Civil Procedure, 1908 in its application to commercial disputes",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The provisions of the Code of Civil Procedure, 1908 (5 of 1908) shall, in their application to any suit in respect of a commercial dispute of a Specified Value, stand amended in the manner as specified in the Schedule.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The Commercial Division and Commercial Court shall follow the provisions of the Code of Civil Procedure, 1908 (5 of 1908), as amended by this Act, in the trial of a suit in respect of a commercial dispute of a Specified Value.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Where any provision of any Rule of the jurisdictional High Court or any amendment to the Code of Civil Procedure, 1908 (5 of 1908), by the State Government is in conflict with the provisions of the Code of Civil Procedure, 1908 (5 of 1908), as amended by this Act, the provisions of the Code of Civil Procedure as amended by this Act shall prevail.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "17",
+   "heading": "Collection and disclosure of data by Commercial Courts, Commercial Divisions and Commercial Appellate Divisions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "17. Collection and disclosure of data by [Commercial Courts, Commercial Appellate Courts], Commercial Divisions and Commercial Appellate Divisions.--The statistical data regarding the number of suits, applications, appeals or writ petitions filed before the [Commercial Courts, Commercial Appellate Courts], Commercial Division, or Commercial Appellate Division, as the case may be, the pendency of such cases, the status of each case, and the number of cases disposed of, shall be maintained and updated every month by each [Commercial Courts, Commercial Appellate Courts], Commercial Division, Commercial Appellate Division and shall be published on the website of the relevant High Court.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "18",
+   "heading": "Power of High Court to issue directions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The High Court may, by notification, issue practice directions to supplement the provisions of Chapter II of this Act or the Code of Civil Procedure, 1908 (5 of 1908) insofar as such provisions apply to the hearing of commercial disputes of a Specified Value.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "19",
+   "heading": "Infrastructure facilities",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The State Government shall provide necessary infrastructure to facilitate the working of a Commercial Court or a Commercial Division of a High Court.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "20",
+   "heading": "Training and continuous education",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The State Government may, in consultation with the High Court, establish necessary facilities providing for training of Judges who may be appointed to the [Commercial Courts, Commercial Appellate Courts], Commercial Division or the Commercial Appellate Division in a High Court.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "21",
+   "heading": "Act to have overriding effect",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Save as otherwise provided, the provisions of this Act shall have effect, notwithstanding anything inconsistent therewith contained in any other law for the time being in force or in any instrument having effect by virtue of any law for the time being in force other than this Act.",
+     "level": 0
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "21A",
+   "heading": "Power of Central Government to make rules",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[21A. Power of Central Government to make rules.--- (1) The Central Government may, by notification, make rules for carrying out the provisions of this Act.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) In particular, and without prejudice to the generality of the foregoing power, such rules may provide for or any of the following matters, namely:---",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) the manner and procedure of pre-institution mediation under sub-section (1) of section 12A;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) any other matter which is required to be, or may be, prescribed or in respect of which provision is to be made by rules made by the Central Government.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(3) Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session, or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule, or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.]",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "22",
+   "heading": "Power to remove difficulties",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removing the difficulty:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that no such order shall be made under this section after the expiry of a period of two years from the date of commencement of this Act.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) Every order made under this section shall be laid, as soon as may be, after it is made, before each House of Parliament",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 1
+  },
+  {
+   "n": "23",
+   "heading": "Repeal and savings",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The Commercial Courts, Commercial Division and Commercial Appellate Division of High Courts Ordinance, 2015 (Ord. 8 of 2015) is hereby repealed.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance, shall be deemed to have been done or taken under the corresponding provisions of this Act.",
+     "level": 1
+    }
+   ],
+   "part": 1,
+   "chapter": 2
+  }
+ ],
+ "annexes": []
+}

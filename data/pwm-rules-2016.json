@@ -1,0 +1,839 @@
+{
+ "id": "pwm-rules-2016",
+ "parts": [
+  {
+   "n": 1,
+   "label": "Rules",
+   "title": ""
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Rules",
+   "title": "Plastic Waste Management Rules, 2016",
+   "part": 1,
+   "rules": [
+    1,
+    17
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "n": 1,
+   "chapter": 1,
+   "part": 1,
+   "page": 1,
+   "heading": "Short title and commencement",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1)These rules shall be called the Plastic Waste Management Rules, 2016.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(1) Save as otherwise provided in these rules, they shall come into force on the date of their publication in the Official Gazette.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": 1,
+   "part": 1,
+   "page": 2,
+   "heading": "Application",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) These rules shall apply to every waste generator, local body, Gram Panchayat, manufacturer, Importers and producer.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The rule 4 shall not apply to the export oriented units or units in special economic zones, notified by the Central Government, manufacturing their products against an order for export: Provide this exemption shall not apply to units engaged in packaging of gutkha, tobacco and pan masala and also to any surplus or rejects, left over products and the like.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": 1,
+   "part": 1,
+   "page": 2,
+   "heading": "Definitions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "In these rules, unless the context otherwise requires.-",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) “Act” means the Environment (Protection) Act, 1986 (29 of 1986);",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) “brand owner” means a person or company who sells any commodity under a registered brand label.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) “carry bags” mean bags made from plastic material or compostable plastic material, used for the purpose of carrying or dispensing commodities which have a self carrying feature but do not include bags that constitute or form an integral part of the packaging in which goods are sealed prior to use.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) \"commodity\" means tangible item that may be bought or sold and includes all marketable goods or wares;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) “compostable plastics” mean plastic that undergoes degradation by biological processes during composting to yield CO2, water, inorganic compounds and biomass at a rate consistent with other known compostable materials, excluding conventional petro-based plastics, and does not leave visible, distinguishable or toxic residue;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) “consent\" means the consent to establish and operate from the concerned State Pollution Control Board or Pollution Control Committee granted under the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974), and the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981);",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) “disintegration” means the physical breakdown of a material into very small fragments;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) “extended producer’s responsibility ” means the responsibility of a producer for the environmentally sound management of the product until the end of its life;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) “food-stuffs” mean ready to eat food products, fast food, processed or cooked food in liquid, powder, solid or semi-solid form;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(j) “facility” means the premises used for collection, Storage, recycling, processing and disposal of plastic waste;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(k) “importer” means a person who imports or intends to import and holds an Importer - Exporter Code number, unless otherwise specifically exempted.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(l) “institutional waste generator” means and includes occupier of the institutional buildings such as building occupied by Central Government Departments, State Government Departments, public or private sector companies, hospitals, schools, colleges, universities or other places of education, organisation, academy, hotels, restaurants, malls and shopping complexes;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(m) “manufacturer” means and include a person or unit or agency engaged in production of plastic raw material to be used as raw material by the producer.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(n) “multilayered packaging” means any material used or to be used for packaging and having at least one layer of plastic as the main ingredients in combination with one or more layers of materials such aspaper, paper board, polymeric materials, metalised layers or aluminium foil, either in the form of a laminate or co-extruded structure;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(o) “plastic” means material which contains as an essential ingredient a high polymer such as polyethylene terephthalate, high density polyethylene, Vinyl, low density polyethylene, polypropylene, polystyrene resins, multi-materials like acrylonitrile butadiene styrene, polyphenylene oxide, polycarbonate, Polybutylene terephthalate;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(p) “plastic sheet” means Plastic sheet is the sheet made of plastic;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(q) “plastic waste”means any plastic discardedafter use or after their intended use is over;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(r) “prescribed authority” means the authorities specified in rule 12;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(s) “producer” means persons engaged in manufacture or import of carry bags or multilayered packaging or plastic sheets or like, and includes industries or individuals using plastic sheets or like or covers made of plastic sheets or multilayered packaging for packaging or wrapping the commodity;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) \"recycling\" means the process of transforming segregated plastic waste into a new product or raw material for producing new products;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(t) \"registration” means registration with the State Pollution Control Board or Pollution Control Committee concerned, as the case may be;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(u) “street vendor” shall have the same meaning as assigned to it in clause (l) of sub- section (1) of Section 2 of the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014 (7 of 2014);",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(v) “local body” means urban local body with different nomenclature such as municipal corporation, municipality, nagarpalika, nagarnigam, nagarpanchayat, municipal council including notified area committee (NAC) and not limited to or any other local body constituted under the relevant statutes such as gram panchayat, where the management of plastic waste is entrusted to such agency;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(w) “virgin plastic” means plastic material which has not been subjected to use earlier and has also not been blended with scrap or waste;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(x) “waste generator” means and includes every person or group of persons or institution, residential and commercial establishments including Indian Railways, Airport, Port and Harbour and Defense establishments which generate plastic waste;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(y) “waste management” means the collection, storage, transportation reduction, re-use, recovery, recycling, composting or disposal of plastic waste in an environmentally safe manner;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(z) “waste pickers” mean individuals or agencies, groups of individuals voluntarily engaged or authorised for picking of recyclable plastic waste.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": 1,
+   "part": 1,
+   "page": 4,
+   "heading": "Conditions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The manufacture,importer stocking, distribution, sale and use of carry bags, plastic sheets or like, or cover made of plastic sheet and multilayered packaging, shall be subject to the following conditions, namely:-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "a) carry bags and plastic packaging shall either be in natural shade which is without any added pigments or made using only those pigments and colourants which are in conformity with Indian Standard : IS 9833:1981 titled as “List of pigments and colourants for use in plastics in contact with foodstuffs, pharmaceuticals and drinking water”, as amended from time to time;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "b) Carry bags made of recycled plastic or products made of recycled plastic shall not be used for storing, carrying, dispensing or packaging ready to eat or drink food stuff’;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "c) carry bag made of virgin or recycled plastic, shall not be less than fifty microns in thickness;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "d) plastic sheet or like, which is not an integral part of multilayered packaging and cover made of plastic sheet used for packaging, wrapping the commodity shall not be less than fifty microns in thickness except where the thickness of such plastic sheets impair the functionality of the product;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "e) the manufacturer shall not sell or provide or arrange plastic to be used as raw material to a producer, not having valid registration from the concerned State Pollution Control Boards or Pollution Control Committee;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "f) sachets using plastic material shall not be used for storing, packing or selling gutkha, tobacco and pan masala;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "g) recycling of plastic waste shall conform to the Indian Standard: IS 14534:1998 titled as Guidelines for Recycling of Plastics, as amended from time to time;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "h) The provision of thickness shall not be applicable to carry bags made up of compostable plastic. Carry bags made from compostable plastics shall conform to the Indian Standard: IS 17088:2008 titled as Specifications for Compostable Plastics, as amended from time to time. The manufacturers or seller of compostable plastic carry bags shall obtain a certificate from the Central Pollution Control Board before marketing or selling; and i) plastic material, in any form including Vinyl Acetate - Maleic Acid - Vinyl Chloride Copolymer, shall not be used in any package for packaging gutkha, pan masala and tobacco in all forms.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": 1,
+   "part": 1,
+   "page": 5,
+   "heading": "Plastic waste management",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The plastic waste management by the urban local bodies in their respective jurisdiction shall be as under:-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) plastic waste, which can be recycled, shall be channelized to registered plastic waste recycler and recycling of plastic shall conform to the Indian Standard: IS 14534:1998 titled as Guidelines for Recycling of Plastics, as amended from time to time.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) local bodies shall encourage the use of plastic waste (preferably the plastic waste which cannot be further recycled) for road construction as per Indian Road Congress guidelines or energy recovery or waste to oil etc. The standards and pollution control norms specified by the prescribed authority for these technologies shall be complied with.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) Thermo set plastic waste shall be processed and disposed off as per the guidelines issued from time to time by the Central Pollution Control Board.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) The inert from recycling or processing facilities of plastic waste shall be disposed of in compliance with the Solid Waste Management Rules, 2000 or as amended from time to time.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": 1,
+   "part": 1,
+   "page": 6,
+   "heading": "Responsibility of local body",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Every local body shall be responsible for development and setting up of infrastructure for segregation, collection, storage, transportation, processing and disposal of the plastic waste either on its own or by engaging agencies or producers.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The local body shall be responsible for setting up, operationalisation and co- ordination of the waste management system and for performing the associated functions, namely:-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) Ensuring segregation, collection, storage, transportation, processing and disposal of plastic waste;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) ensuring that no damage is caused to the environment during this process;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) ensuring channelization of recyclable plastic waste fraction to recyclers;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) ensuring processing and disposal on non-recyclable fraction of plastic waste in accordance with the guidelines issued by the Central Pollution Control Board;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) creating awareness among all stakeholders about their responsibilities;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) engaging civil societies or groups working with waste pickers; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) ensuring that open burning of plastic waste does not take place.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(3) The local body for setting up of system for plastic waste management shall seek assistance of producers and such system shall be set up within one year from the date of final publication of these rules in the Official Gazaette of India.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The local body to frame bye-laws incorporating the provisions of these rules.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": 1,
+   "part": 1,
+   "page": 6,
+   "heading": "Responsibility of Gram Panchayat",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Every gram panchayat either on its own or by engaging an agency shall set up, operationalise and co-ordinate for waste management in the rural area under their control and for performing the associated functions, namely,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) ensuring segregation, collection, storage, transportation, plastic waste and channelization of recyclable plastic waste fraction to recyclers having valid registration; ensuring that no damage is caused to the environment during this process;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) creating awareness among all stakeholders about their responsibilities; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) ensuring that open burning of plastic waste does not take place",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": 1,
+   "part": 1,
+   "page": 6,
+   "heading": "Responsibility of waste generator",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The waste generator shall.-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) take steps to minimize generation of plastic waste and segregate plastic waste at source in accordance with the Solid Waste Management Rules, 2000 or as amended from time to time.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) not litter the plastic waste and ensure segregated storage of waste at source and handover segregated waste to urban local body or gram panchayat or agencies appointed by them or registered waste pickers’, registered recyclers or waste collection agencies;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(2) All institutional generators of plastic waste, shall segregate and store the waste generated by them in accordance with the Municipal Solid Waste (Management and Handling) Rules, 2000 notified vide S.O 908(E) dated the 25th September, 2000 under the Act or amendment from time to time and handover segregated wastes to authorized waste processing or disposal facilities or deposition centers either on its own or through the authorized waste collection agency.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) All waste generators shall pay such user fee or charge as may be specified in the bye- laws of the local bodies for plastic waste management such as waste collection or operation of the facility thereof, etc.;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) Every person responsible for organising an event in open space, which involves service of food stuff in plastic or multilayered packaging shall segregate and manage the waste generated during such events in accordance with the Municipal Solid Waste (Management and Handling) Rules, 2000 notified vide S.O 908(E) dated the 25th September, 2000 under the Act or amendment from time to time.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": 1,
+   "part": 1,
+   "page": 7,
+   "heading": "Responsibility of producers, Importers and Brand Owners",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The producers, within a period of six months from the date of publication of these rules, shall work out modalities for waste collection system based on Extended Producers Responsibility and involving State Urban Development Departments, either individually or collectively, through their own distribution channel or through the local body concerned.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Primary responsibility for collection of used multi-layered plastic sachet or pouches or packaging is of Producers, Importers and Brand Owners who introduce the products in the market. They need to establish a system for collecting back the plastic waste generated due to their products. This plan of collection to be submitted to the State Pollution Control Boards while applying for Consent to Establish or Operate or Renewal. The Brand Owners whose consent has been renewed before the notification of these rules shall submit such plan within one year from the date of notification of these rules and implement with two years thereafter.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) manufacture and use of non- recyclable multilayered plastic if any should be phased out in Two years time.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The producer, within a period of three months from the date of final publication of these rules in the Official Gazette shall apply to the Pollution Control Board or the Pollution Control Committee, as the case may be, of the States or the Union Territories administration concerned, for grant of registration.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) No producer shall on and after the expiry of a period of Six Months from the date of final publication of these rules in the Official Gazette manufacture or use any plastic or multilayered packaging for packaging of commodities without registration from the concerned State Pollution Control Board or the Pollution Control Committees.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) Every producer shall maintain a record of details of the person engaged in supply of plastic used as raw material to manufacture carry bags or plastic sheet or like or cover made of plastic sheet or multilayered packaging.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "chapter": 1,
+   "part": 1,
+   "page": 8,
+   "heading": "Protocols for compostable plastic materials",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Determination of the degree of degradability and degree of disintegration of plastic material shall be as per the protocols of the Indian Standards listed in Schedule-I to these rules.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "chapter": 1,
+   "part": 1,
+   "page": 8,
+   "heading": "Marking or labelling",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Each plastic carry bag and multilayered packaging shall have the following information printed in English namely,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) name, registration number of the manufacturer and thickness in case of carry bag;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) name and registration number of the manufacturer in case of multilayered packaging; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) name and certificate number [Rule 4(h)] in case of carry bags made from compostable plastic",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(2) Each recycled carry bag shall bear a label or a mark “recycled” as shown below and shall conform to the Indian Standard: IS 14534: 1998 titled as “Guidelines for Recycling of Plastics”, as amended from time to time;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "NOTE: PET-Polyethylene terephthalate, HDPE-High density polyethylene, V-Vinyl (PVC), LDPE- Low density polyethylene, PP-Polypropylene, PS-Polystyrene and Other means all other resins and multi-materials like ABS (Acrylonitrile butadiene styrene), PPO (Polyphenylene oxide), PC (Polycarbonate), PBT (Polybutylene terephalate) etc.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Each carry bag made from compostable plastics shall bear a label “compostable” and shall conform to the Indian Standard : IS or ISO 17088:2008 titled as Specifications for “Compostable Plastics”.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "chapter": 1,
+   "part": 1,
+   "page": 8,
+   "heading": "Prescribed authority",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The State Pollution Control Board and Pollution Control Committee in respect of a Union territory shall be the authority for enforcement of the provisions of these rules relating to registration, manufacture of plastic products and multilayered packaging, processing and disposal of plastic wastes.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The concerned Secretary-in-charge of Urban Development of the State or a Union Territory shall be the authority for enforcement of the provisions of these rules relating to waste management by waste generator, use of plastic carry bags, plastic sheets or like, covers made of plastic sheets and multilayered packaging.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The concerned Gram Panchayat shall be the authority for enforcement of the provisions of these rules relating to waste management by the waste generator, use of plastic carry bags, plastic sheets or like, covers made of plastic sheets and multilayered packaging in the rural area of the State or a Union Territory.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The authorities referred to in sub-rules (1) to (3) shall take the assistance of the District Magistrate or the Deputy Commissioner within the territorial limits of the jurisdiction of the concerned district in the enforcement of the provisions of these rules.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "chapter": 1,
+   "part": 1,
+   "page": 9,
+   "heading": "Registration of producer, recyclers and manufacturer",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) No person shall manufacture carry bags or recycle plastic bags or multilayered packaging unless the person has obtained a registration from the State Pollution Control Board or the Pollution Control Committee of the Union Territory concerned, as the case may be, prior to the commencement of production;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Every producer shall, for the purpose of registration or for renewal of registration, make an application to the State Pollution Control Board or the Pollution Control Committee of the Union territory concerned, in Form I",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Every person recycling or processing waste or proposing to recycle or process plastic waste shall make an application to the State Pollution Control Board or the Pollution Control Committee, for grant of registration or renewal of registration for the recycling unit, in Form II.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) Every manufacturer engaged in manufacturer of plastic to be used as raw material by the producer shall make an application to the State Pollution Control Board or the Pollution Control Committee of the Union territory concerned, for the grant of registration or for the renewal of registration, in Form III.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) The State Pollution Control Board or the Pollution Control Committee shall not issue or renew registration to plastic waste recycling or processing units unless the unit possesses a valid consent under the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974) and the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981) along with a certificate of registration issued by the District Industries Centre or any other Government agency authorised in this regard.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) The State Pollution Control Board or the Pollution Control Committee shall not renew registration of producer unless the producer possesses and action plan endorsed by the Secretary in charge of Urban Development of the concerned State or Union Territory for setting of plastic waste management system.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) On receipt of the application complete in all respects for the registration for recycling or processing of plastic waste under sub-rule (3), the State Pollution Control Board may, after such inquiry as it considers necessary and on being satisfied that the applicant possesses appropriate facilities, technical capabilities and equipment to handle plastic waste safely, may grant registration to the applicant on fulfilment of the conditions as may be laid down in terms of registration.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(8) Every State Pollution Control Board or Pollution Control Committee shall take a decision on the grant of registration within ninety days of receipt of an application which is complete in all respects.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(9) The registration granted under this rule shall initially be valid for a period of one year, unless revoked, suspended or cancelled and shall subsequently be granted for three years.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(10) State Pollution Control Board or the Pollution Control Committees shall not revoke, suspend or cancel registration without providing the opportunity of a hearing to the producer or person engaged in recycling or processing of plastic wastes.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(11) Every application for renewal of registration shall be made at least one hundred twenty days before the expiry of the validity of the registration certificate.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "chapter": 1,
+   "part": 1,
+   "page": 10,
+   "heading": "Responsibility of retailers and street vendors",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Retailers or street vendors shall not sell or provide commodities to consumer in carry bags or plastic sheet or multilayered packaging, which are not manufactured and labelled or marked, as per prescribed under these rules.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Every retailers or street vendors selling or providing commodities in, plastic carry bags or multilayered packaging or plastic sheets or like or covers made of plastic sheets which are not manufactured or labelled or marked in accordance with these rules shall be liable to pay such fines as specified under the bye-laws of the local bodies.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "chapter": 1,
+   "part": 1,
+   "page": 10,
+   "heading": "Explicit pricing of carry bags",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The shopkeepers and street vendors willing to provide plastic carry bags for dispensing any commodity shall register with local body. The local body shall, within a period of six months from the date of final publication of these rules ion the Official Gazette of India notification of these rules, by notification or an order under their appropriate state statute or byelaws shall make provisions for such registration on payment of plastic waste management fee of minimum rupees forty eight thousand @ rupees four thousand per month. The concerned local body may prescribe higher plastic waste management fee, depending upon the sale capacity. The registered shop keepers shall display at prominent place that plastic carry bags are given on payment.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Only the registered shopkeepers or street vendors shall be eligible to provide plastic carry bags for dispensing the commodities.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The local body shall utilize the amount paid by the customers for the carry bags exclusively for the sustainability of the waste management system within their jurisdictions.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "chapter": 1,
+   "part": 1,
+   "page": 11,
+   "heading": "State Level Monitoring Committee",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The State government or the union Territory shall, for the purpose of effective monitoring of implementation of these rules, constitute a State Level Advisory Committee consisting of the following persons, namely;-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) the Secretary, Department of Urban Development - Chairman",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) Director from State Department of Environment - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) Member Secretary from State Pollution Control Board or Pollution Control Committee - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) Municipal Commissioner - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) one expert from Local Body - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) one expert from Non-Governmental involved in Waste Management - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) Commissioner, Value Added Tax or his nominee, - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) Sales Tax Commissioner or Officer - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) representative of Plastic Association, Drug Manufacturers Association, Chemical Manufacturers Association - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(j) one expert from the field of Industry - Member and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(k) one expert from the field of academic institution - Member",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(l) Director , Municipal Administration- Convener The State Level Advisory Body shall meet at least once in Six Month and may invite experts, if it considers necessary.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "chapter": 1,
+   "part": 1,
+   "page": 11,
+   "heading": "Annual reports",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Every person engaged in recycling or processing of plastic waste shall prepare and submit an annual report in Form-IV to the local body concerned under intimation to the concerned State Pollution Control Board or Pollution Control Committee by the 30th April, of every year.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Every local body shall prepare and submit an annual report in Form –V to the concerned Secretary-in-charge of the Urban Development Department under intimation to the concerned State Pollution Control Board or Pollution Control Committee by the 30th June, everyyear.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Each State Pollution Control Board or Pollution Control Committee shall prepare and submit an annual report in Form VI to the CPCB on the implementation of these rules by the 31st July, of every year.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The CPCB shall prepare a consolidated annual report on the use and management of plastic waste and forward it to the Central Government along with its recommendations before the 31st August of every year.",
+     "level": 1
+    }
+   ]
+  }
+ ],
+ "annexes": [
+  {
+   "kind": "schedule",
+   "n": 1,
+   "label": "Schedule I",
+   "id": "schedule-1",
+   "page": 12,
+   "see": "[See rule 10]",
+   "title": "Schedule I",
+   "text": "                                                    [See rule 10]\n\n1.         IS / ISO 14851: 1999 Determination of the ultimate aerobic biodegradability of\n           plastic  materials  in  an  aqueous  medium           -Method  by  measuring  the  oxygen\n           demand in a closed Respirometer\n\n2.         IS / ISO 14852: 1999 Determination of the ultimate aerobic biodegradability of\n           plastic materials in an aqueous medium             -Method by analysis of evolved carbon\n           dioxide\n\n3.         IS  /  ISO  14853:  2005  Plastics         -  Determination  of  the  ultimate  anaerobic\n           biodegradation   of   plastic   materials   in   an   aqueous   system               -Method   by\n           measurement of biogas production\n\n4.         IS /ISO 14855-1: 2005 Determination of the ultimate aerobic biodegradability\n           of   plastic   materials   under   controlled   composting   conditions              -Method   by\n           analysis of evolved carbon dioxide (Part            -1 General method)\n\n5.         IS / ISO 14855     -2: 2007 Determination of the u           ltimate aerobic biodegradability\n           of   plastic   materials   under   controlled   composting   conditions              -Method   by\n           analysis  of  evolved  carbon  dioxide  (Part            -2:  Gravimetric  measurement  of\n           carbon dioxide evolved in a laboratory           - scale test )\n\n6.         IS  /  ISO  15985:  2004         Plastics-    Determination  of  the  ultimate  anaerobic\n           biodegradation   and   disintegration   under   high            -solids   anaerobic   digestion\n           conditions   - Methods by analysis of released biogas\n\n7.         IS  /ISO  16929:  2002  Plastics       -  Determination  of  degree  of  disintegration  of\n           plastic materials under defined composting conditions in a pilot                   - scale test\n8.         IS   /   ISO    17556:    2003    Plastics      -   Determination    of    ultimate    aerobic\n           biodegradability in soil by measuring the oxygen demand in a Respirometer or\n           the amount of carbon dioxide evolved\n\n9.         IS  / ISO  20200:2004  Plastics        -  Determination  of  degree  of  disintegration  of\n           plastic materials under simulated composting conditions in a laboratory                       - scale\n           test"
+  },
+  {
+   "kind": "form",
+   "n": 1,
+   "label": "Form I",
+   "id": "form-1",
+   "page": 13,
+   "see": "[See rules 13 (2)]",
+   "title": "APPLICATION FOR REGISTRATION FOR PRODUCERS or Brand Owners",
+   "text": "                                              [See rules 13 (2)]\n\n      APPLICATION FOR REGISTRATION FOR PRODUCERS  or Brand Owners\n\n From: ..........................................\n          ……………………………\n          …………………………….(Name and full address of the occupier)\n To\n          The Member Secretary,\n          .............………. Pollution Control Board or Pollution Control Committee\n          …………………………………….\n          …………………………………….\n          Sir,\n\n I /We  hereby  apply  for  registration  under  rule  9  of  the  Plastic Waste Management    Rules,\n 2015\n          1. Producers\n                                             PART – A\n                                             GENERAL\n1.(a)           Name and location of the unit\n   (b)          Address of the unit\n   (c)          Registration required for manufacturing of:\n                (i)      Carry bags;\n                         (a)  petro- based,\n                         (b) Compostable\n                (ii)     Multilayered plastics\n\n   (d)          Manufacturing capacity\n   (e)          In case of renewal, previous registration number\n                and date of registration\n2.              Is  the  unit  registered  with  the  District  Industries\n                Centre     of   the   State   Government        or   Union\n                territory? If yes, attach a copy.\n3.(a)           Total capital invested on the project\n   (b)          Year of commencement of production\n4. (a)          List and quantum of products and by-products\n   (b)          List and quantum of raw materials used\n5.              Furnish a flow diagram of manufacturing process\n                showing input and output in terms of products and\n                waste   generated   including   for   captive   power\n                 generation and water.\n\n6.               Status of compliance with these rules- Thickness –\n                 fifty micron   (Yes/No)\n                                                 PART – B\n         PERTAINING TO LIQUID EFFLUENT  AND GASEOUS EMISSIONS\n7.               (a)  Does the unit have a valid consent under the\n                      Water  (Prevention  and  control  of  Pollution)\n                      Act, 1974 (6 of 1974)?\n                      If yes, attach a copy\n                 (b) Does  the  unit  have  a  valid  consent  under  the\n                      Air (Prevention and Control of Pollution) Act,\n                      1981 (14 of 1981)?\n                      If yes, attach a copy\n                                                 PART – C\n                                      PERTAINING TO  WASTE\n8.                Solid Wastes or rejects:\n                  (a)  Total quantum of waste generated\n                  (b)  Mode of storage within the plant\n                  (c) Provision made for disposal of wastes\n9.                Attach or Provide  list of person supplying plastic\n                  to  be  used  as  raw  material  to  manufacture  carry\n                  bags   or   plastic    sheet    of   like   or  multilayered\n                  packaging\n10.               Attach     or   provide  list  of    personnel       or  brand\n                  Owners  to whom the products will be supplied\n11.               Action plan on collecting back the plastic wastes\n                                                                                      Name and Signature\n\n                                                                                                 Designation\nDate :\nPlace :\n\n II Brand Owners:\n                                                 PART – A\n                                                 GENERAL\n1.               Name, address and Contact number\n2                In case of renewal, previous registration number\n                 and date of registration\n3                Is  the  unit  registered  with  the     District  Industries\n                 Centre      of   the   State   Government           or   Union\n                 territory? If yes, attach a copy.\n4.(a)            Total capital invested on the project\n   (b)           Year of commencement of production\n5. (a)           List and quantum of products and by-products\n   (b)           List and quantum of raw materials used\n                                                 PART – B\n         PERTAINING TO LIQUID EFFLUENT  AND GASEOUS EMISSIONS\n5                     Does  the  unit  have  a  valid  consent  under  the\n                      Water  (Prevention  and  control  of  Pollution)\n                      Act, 1974 (6 of 1974)?\n                      If yes, attach a copy\n6                     Does  the  unit  have  a  valid  consent  under  the\n                      Air (Prevention and Control of Pollution) Act,\n                      1981 (14 of 1981)?\n                      If yes, attach a copy\n                                                 PART – C\n                                      PERTAINING TO  WASTE\n7.                Solid Wastes or rejects:\n                  (c)  Total quantum of waste generated\n                  (d)  Mode of storage within the plant\n                  (d) Provision made for disposal of wastes\n8.                Attach or Provide  list of person supplying plastic\n                  material\n9                 Action plan on collecting back the plastic wastes\n\n                                                                                       Name and Signature\n\n                                                                                                  Designation\n\nDate :\n\nPlace :"
+  },
+  {
+   "kind": "form",
+   "n": 2,
+   "label": "Form II",
+   "id": "form-2",
+   "page": 16,
+   "see": "[see rule 13 (3)]",
+   "title": "Certificate of Registration",
+   "text": "                                                    [see rule 13 (3)]\n\n             APPLICATION FORM FOR REGISTRATION OF UNITS ENGAGED IN\n                         PROCESSING OR RECYCLING OF PLASTIC WASTE\n\n1.     Name  and  Address  of  the\n       unit\n\n2.     Contact      person      with\n       designation,          Tel./Fax\n       /email\n\n3.     Date  of commencement\n\n4.     No. of workers (including\n       contract labour)\n5.     Consents Validity                  a. Water (Prevention & Control of Pollution) Act, 1974;\n                                              Valid up to _________________\n\n                                          b. Air (Prevention & Control of Pollution) Act, 1981;\n                                              Valid up to_________________\n                                          c. Authorization ; valid up to ….\n6.     Manufacturing Process              Please attach a flow diagram of the manufacturing process\n                                          flow diagram for each product.\n\n7.     Products     and     installed                    Products                        Installed capacity\n       capacity    of    production\n       (MTA)\n8.     Waste Management:                                   S           Type          Category            Qty.\n                                                           No\n       a.    Waste    generation    in    processing       (i)\n       plastic-waste                                       (ii)\n\n                                                           (iii)\n\n       b.  Waste  Collection  and  transportation\n       (attach details)\n       c. Waste Disposal details                           S          Type           Category            Qty\n                                                           No\n                                                           (i)\n                                                                 (ii)\n\n        d.    Provide    details    of    the    disposal\n        facility,     whether     the     facility     is\n        authorized by SPCB or PCC\n        e.   Please   attach   analysis   report   of\n        characterization    of    waste    generated\n        (including leachate test if applicable)\n9.      Details  of  plastic  waste  proposed  to  be            (i) Name\n        acquired  through  sale,  auction,  contract             (ii) Quantity required /year\n        or import, as the case may be, for use as\n        raw material\n10.     Occupational safety and health aspects                   Please provide details of facilities\n\n11.     Pollution Control Measures\n         Whether the unit has adequate pollution                 If Yes, please furnish details\n        control  systems        or  equipment  to  meet\n        the standards of emission  or effluent.\n        Whether   unit   is   in   compliance   with                                      Yes/No\n        conditions laid down in the said rules.\n        Whether conditions exist or are likely to                                         Yes/No\n        exist  of  the  material  being  handled           or\n        processed  posing  adverse  immediate  or\n        delayed impacts on the environment.\n        Whether  conditions  exist  (or  are  likely                                      Yes/No\n        to  exist)  of  the  material  being  handled\n        or  processed  by  any  means  capable  of\n        yielding another material (e.g. leachate)\n        which may possess eco-toxicity.\n12.     Any      other      relevant      information\n        including   fire      or   accident   mitigative\n        measures\n13.     List of enclosures as per rule\n\n                                                                                                        Name and Signature\n\n                                                                                                                   Designation\n       Date :\n       Place :"
+  },
+  {
+   "kind": "form",
+   "n": 3,
+   "label": "Form III",
+   "id": "form-3",
+   "page": 18,
+   "see": "[See rules 13(4)]",
+   "title": "APPLICATION FOR REGISTRATION FOR MANUFACTURERS of plastic raw materials",
+   "text": "                                                [See rules 13(4)]\n\n    APPLICATION FOR REGISTRATION FOR MANUFACTURERS  of plastic raw\n                                                    materials\n\n From: ..........................................\n          ……………………………\n          …………………………….(Name and full address of the occupier)\n To\n          The Member Secretary,\n          .............………. Pollution Control Board or Pollution Control Committee\n          …………………………………….\n          …………………………………….\n          Sir,\n\n I/We hereby apply for registration under the Plastic Waste Management Rules, 2011\n\n                                               PART – A\n                                              GENERAL\n1.(a)           Name and location of the unit\n   (b)          Address of the unit\n   (c)          In case of renewal, previous registration number\n                and date of registration\n2.              Is  the  unit  registered  with  the  DIC     or DCSSI  of\n                the  State  Government or        Union  territory?  If  yes,\n                attach a copy.\n3.(a)           Total capital invested on the project\n   (b)          Year of commencement of production\n   (c)          List  of  producers  and  quantum  of  raw  materials\n                supplied to producers\n                                                                                  Name and Signature\n\n                                                                                            Designation\nDate :\n\nPlace :"
+  },
+  {
+   "kind": "form",
+   "n": 4,
+   "label": "Form IV",
+   "id": "form-4",
+   "page": 19,
+   "see": "[See rules 17 (1)]",
+   "title": "Format of Annual Report by Operator of plastic waste processing or recycling Facility to the Local Body",
+   "text": "                                                 [See rules 17 (1)]\n\n Format of Annual Report by Operator of plastic waste processing or recycling Facility\n                                                 to the Local Body\nPeriod of Reporting:\n\n(1)      Name and Address of operator of the\n         facility\n\n(2)      Name   of   officer   in-charge   of   the\n         facility\n         (Telephone/Fax/Mobile/ E-mail)\n(3)      Capacity:\n\n(4)      Technologies  used  for  management\n         of plastic waste:\n\n(5)      Quantity  of  plastic  waste  received\n         during  the  year  being  reported  upon\n         along with the source\n(6)      Quantity  of  plastic  waste  processed\n         (in tons):\n         - Plastic waste recycled(in tons)\n         - Plastic waste processed (in tons)\n         - Used (in tons)\n(7)      Quantity  of     inert  or  rejects  sent  for\n         final disposal to landfill sites:\n\n(8)      Details of land fill facility  to which\n         inert  or   rejects  were  sent  for  final\n         disposal:\n         - Address\n         -Telephone\n(9)      Attach    status    of    compliance    to\n         environmental    conditions,    if    any\n         specified during grant  of Consent or\n         registration\n\n                                                                                              Signature of Operator\nDated :\nPlace:"
+  },
+  {
+   "kind": "form",
+   "n": 5,
+   "label": "Form V",
+   "id": "form-5",
+   "page": 20,
+   "see": "[See rules 17(2)]",
+   "title": "FORMAT FOR ANNUAL REPORT ON PLASTIC WASTE MANAGEMENT TO BE",
+   "text": "                                                [See rules 17(2)]\n\nFORMAT FOR ANNUAL REPORT ON PLASTIC WASTE MANAGEMENT TO BE\n                                SUBMITTED BY THE LOCAL BODY\nPeriod of Reporting:\n(1)     Name of the City or Town and State:\n\n(2)     Population\n(3)     Area in sq. kilometers\n(4)     Name & Address of Local body\n        Telephone No.\n        Fax No.\n        E-mail:\n(5)     Total   Numbers   of   the   wards   in   the   area   under\n        jurisdiction\n(6)     Total   Numbers   of   Households   in   the   area   under\n        jurisdiction\n(7)     Number   of       households   covered   by   door   to   door\n        collection\n(8)     Total   number        of   commercial   establishments   and\n        Institutions in the area under jurisdiction\n        -Commercial establishments\n        - Institutions\n(9)     Number      of      commercial      establishments      and\n        Institutions covered by door to door collection\n        -Commercial establishments\n        - Institutions\n(10)    Summary   of   the   mechanisms   put   in   place   for\n        management   of   plastic   waste   in   the   area   under\n        jurisdiction   along   with   the   details   of      agencies\n        involved in door  to door collection\n(11)    Attach   details   of   infrastructure   put   in   place   for\n        management  of  plastic  waste  generated  in  the  area\n        under jurisdiction\n(12)    Attach details of infrastructure required, if any along\n        with justification\n(13)    Quantity  of  Plastic  Waste  generated  during  the  year\n        from area under jurisdiction (in tons)\n(14)    Quantity  of  Plastic  Waste  collected  during  the  year\n        from area under jurisdiction (in tons)\n(15)    Quantity  of  plastic  waste  channelized  for  recycling\n        during the year (in tons)\n(16)    Quantity  of  plastic  waste  channelized          for  use  during\n        the year (in tons)\n(17)    Quantity of inert      or rejects sent to landfill sites during\n        the year (in tons)\n(18)    Details  of  each  of  facilities  used  for  processing  and\n        disposal of plastic waste\n         Facility-I\n        i)   Name of operator\n        ii)  Address with Telephone Number or Mobile\n        iii) Capacity\n        iv) Technology Used\n        v)   Registration Number\n        vi) Validity of Registration (up to)\n\n        Facility-II\n        i)   Name of operator\n        ii)  Address with Telephone Number or Mobile\n        iii) Capacity\n        iv) Technology Used\n        v)   Registration Number\n        Validity of Registration (up to)\n(19)    Give details of:\n        Local    body’s own manpower deployed for collection\n        including     street     sweeping,     secondary     storage,\n        transportation, processing and disposal of waste.\n(20)    Give details of:\n        Contractor      or  concessionaire’s  manpower  deployed\n        for  collection  including  street  sweeping,  secondary\n        storage,  transportation,   processing  and  disposal  of\n        waste.\n(21)    Mention briefly, the difficulties being experienced by\n        the local    body in complying with provisions of these\n        rules including the financial constrains, if any\n(22)    Whether   an   Action   Plan   has   been   prepared   for\n        improving  solid  waste  management  practices  in  the\n        city?  If yes (attach copy)\n        Date of revision:\n\n                                                        Signature of CEO or Municipal Commissioner or\n                                                                           Executive Officer or Chief Officer\nDate:\nPlace:"
+  },
+  {
+   "kind": "form",
+   "n": 6,
+   "label": "Form VI",
+   "id": "form-6",
+   "page": 22,
+   "see": "",
+   "title": "STATE-WISE STATUS OF IMPLEMENTATION OF PLASTIC WASTE MANAGEMENT RULES, 2016 FOR THE YEAR … ANNUAL REPORT Format",
+   "text": "     STATE-WISE STATUS OF IMPLEMENTATION OF PLASTIC WASTE MANAGEMENT RULES, 2016 FOR THE YEAR …  ANNUAL\n                                                                                    REPORT Format\n\nName       Estimated       No. Of registered Plastic           No. of            Details of           Partial or       Status of          Explici    Details of        No. of       Number of\nof the     Plastic         Manufacturing or                    Unregistere       Plastic Waste        complete         Marking            t          the meeting       violation    Municipal\nSPCB       Waste           Recycling (including                d plastic         Management           ban on           Labelling on       Pricin     of State          s and        Authority  or\nor         generation      multilayer, compostable)            manufactur        (PWM) e.g.           usages of        carry bags         g of       Level             action       Gram\nPCC        Tons Per        units. (Rule 9)                     ing               Collection,          Plastic          (Rule 8)           carry      Advisory          taken on     Panchayatun\n           Annum                                               Recycling         Segregation,         Carry Bags       [Specify the       bags       Body (SLA)        non-         der\n           (TPA)                                               units. (in        Disposal             (through         number of          (Rule      along with        complia      jurisdiction\n                                                               residential       (Co-processing       Executive        units  or not      10)        its               nce of       and\n                           Plasti    Compo        Multilay     or                road                 Order) (         complied)co                   recommend         provisio     Submission of\n                           c         stable       er           unapproved        construction         Attach copy      mplied                        ations on         ns of        Annual\n                           units     Plastic      Plastic      areas)            etc.) (Rules 6)      of                                             Implementa        these        Report to\n                                     Units        units                          (Attach              notification                                   tion (Rule        Rules        CPCB\n                                                                                 separate sheet)      or executive                                   11)                            (Rule 12)\n                                                                                                      order )\n  (1)           (2)                       (3)                        (4)                (5)                 (6)              (7)            (8)            (9)            (10)            (11)\n\n                                                                                                                                                                      [F.No. 17-2/2001-HSMD]\n\n                                                                                                                                                                                 Bishwanath Sinha\n                                                                                                                                                     Joint Secretary to Government of India"
+  }
+ ]
+}

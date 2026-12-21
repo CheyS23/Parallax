@@ -3,362 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Statute Redundancy Explorer</title>
-<style>
-:root{
-  --bg:#f7f5f0;--panel:#fff;--ink:#1d1b18;--muted:#6b665e;--line:#ddd8cd;--accent:#7a2e2e;
-  --dup:#b3261e;--dup-bg:#fbe4e1;--ov:#a15c00;--ov-bg:#fdeed3;--rel:#3d5a80;--rel-bg:#e3ebf5;--mark:#ffe08a;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#17161a;--panel:#201f24;--ink:#ece9e2;--muted:#a09a8f;--line:#38363d;--accent:#e39a8f;
-  --dup:#ff8a80;--dup-bg:#4a1f1c;--ov:#ffc266;--ov-bg:#47330f;--rel:#9dbbe3;--rel-bg:#1f2d40;--mark:#6b5410;
-}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-header{padding:28px 24px 8px;max-width:1280px;margin:auto}
-h1{font:600 28px/1.2 Georgia,"Times New Roman",serif;margin:0 0 6px}
-header p{margin:0;color:var(--muted);max-width:70ch}
-main{max-width:1280px;margin:auto;padding:16px 24px 60px}
-.inputs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
-.card label{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-input[type=text]{width:100%;padding:8px 10px;margin:4px 0 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
-textarea{width:100%;height:170px;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:13px/1.45 ui-monospace,Menlo,monospace;resize:vertical}
-.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
-.hint{font-size:12px;color:var(--muted)}
-button{font:inherit;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--muted)}
-button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
-@media (prefers-color-scheme:dark){button.primary{color:#17161a}}
-.actions{display:flex;gap:10px;align-items:center;margin:16px 0;flex-wrap:wrap}
-#msg{color:var(--dup);font-size:14px}
-#results{display:none}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-.stat b{display:block;font:600 22px Georgia,serif}
-.stat span{font-size:12px;color:var(--muted)}
-.maps{margin-bottom:14px}
-.map{display:flex;gap:10px;align-items:flex-start;margin:6px 0}
-.map .name{width:150px;flex:none;font-size:12px;color:var(--muted);padding-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:4px}
-.chip{min-width:30px;padding:2px 6px;text-align:center;font-size:12px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:default}
-.chip.dup,.chip.ov,.chip.rel{cursor:pointer;border-color:transparent;font-weight:600}
-.dup{background:var(--dup-bg);color:var(--dup)}.ov{background:var(--ov-bg);color:var(--ov)}.rel{background:var(--rel-bg);color:var(--rel)}
-.controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:10px;font-size:14px}
-.controls input[type=range]{width:180px;vertical-align:middle}
-.grid{display:grid;grid-template-columns:340px 1fr;gap:16px;align-items:start}
-#list{max-height:70vh;overflow:auto;padding:0}
-.pair{padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer}
-.pair:last-child{border-bottom:0}
-.pair:hover{background:var(--bg)}
-.pair.sel{background:var(--bg);box-shadow:inset 3px 0 0 var(--accent)}
-.pair .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
-.badge{font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;text-transform:uppercase;letter-spacing:.04em}
-.pair .pct{font-variant-numeric:tabular-nums;font-weight:600}
-.pair .t{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pair .t i{font-style:normal;color:var(--muted)}
-#detail .head{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
-#detail .note{color:var(--muted);font-size:14px;margin:0 0 12px}
-.side{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.side h3{font:600 16px Georgia,serif;margin:2px 0 8px}
-.side .act{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.side .body{white-space:pre-wrap;font:15px/1.6 Georgia,"Times New Roman",serif}
-mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
-.empty{color:var(--muted);padding:20px}
-footer{font-size:12px;color:var(--muted);margin-top:24px}
-@media (max-width:820px){.inputs,.grid,.side{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
-</style>
+<title>Rulebook</title>
+<meta name="claude:search" content="Rulebook is a reader for Indian Acts and the rules made under them, arranged by State, with Acts and Rules in separate areas. It shows the full text section by section and rule by rule, with keyword search, cross-reference links, saved provisions, and an AI assistant that answers from the text and cites it.">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-  <h1>Statute Redundancy Explorer</h1>
-  <p>Load two Acts. The explorer splits each into sections, compares every section of one against every section of the other, and shows overlapping or duplicate provisions side by side. Everything runs in your browser; nothing is uploaded.</p>
+<header class="top">
+  <a class="brand" href="#library"><span class="mark" aria-hidden="true">§</span>Rulebook</a>
+  <form id="searchForm" role="search">
+    <input id="q" type="search" placeholder="Search Acts and rules, or type a number" autocomplete="off" aria-label="Search">
+  </form>
+  <nav class="topnav">
+    <a href="#library">Home</a>
+    <a href="#acts">Acts</a>
+    <a href="#rules">Rules</a>
+    <a href="#compare">Compare</a>
+    <a href="#saved" id="savedLink">Saved</a>
+    <button id="askBtn" class="primary" type="button">Ask AI</button>
+  </nav>
 </header>
-<main>
-  <div class="inputs">
-    <div class="card">
-      <label for="titleA">Act A</label>
-      <input type="text" id="titleA" placeholder="Title of the first Act">
-      <textarea id="textA" placeholder="Paste the text of the Act here, or choose a file below."></textarea>
-      <div class="row"><input type="file" id="fileA" accept=".txt,.pdf,.docx"><span class="hint">.txt, .pdf or .docx</span></div>
+
+<div class="shell">
+  <aside id="toc" class="toc" aria-label="Contents"></aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<aside id="ask" class="ask" aria-label="Ask AI" hidden>
+  <div class="ask-head">
+    <div>
+      <h2>Ask AI</h2>
+      <label class="ask-pick">Answering from <select id="askPick" aria-label="Act or rules to answer from"></select></label>
     </div>
-    <div class="card">
-      <label for="titleB">Act B</label>
-      <input type="text" id="titleB" placeholder="Title of the second Act">
-      <textarea id="textB" placeholder="Paste the text of the Act here, or choose a file below."></textarea>
-      <div class="row"><input type="file" id="fileB" accept=".txt,.pdf,.docx"><span class="hint">.txt, .pdf or .docx</span></div>
-    </div>
+    <button id="askClose" type="button" class="icon" aria-label="Close">×</button>
   </div>
-  <div class="actions">
-    <button class="primary" id="go">Compare Acts</button>
-    <button id="sample">Load sample Acts</button>
-    <span id="msg"></span>
-  </div>
-
-  <section id="results">
-    <div class="stats" id="stats"></div>
-    <div class="card maps" id="maps"></div>
-    <div class="controls">
-      <label>Minimum similarity <input type="range" id="thr" min="20" max="90" value="35"> <b id="thrv">35%</b></label>
-      <label><input type="checkbox" id="best"> Best match per section only</label>
-      <button id="csv">Export CSV</button>
+  <div id="askLog" class="ask-log" aria-live="polite"></div>
+  <form id="askForm" class="ask-form">
+    <textarea id="askInput" rows="2" placeholder="Ask a question about this text" aria-label="Your question"></textarea>
+    <div class="ask-actions">
+      <button id="askClear" type="button" class="link">Clear conversation</button>
+      <button id="askSend" type="submit" class="primary">Ask</button>
     </div>
-    <div class="grid">
-      <div class="card" id="list"></div>
-      <div class="card" id="detail"></div>
-    </div>
-    <footer>Similarity is a text measure (weighted word overlap and shared three-word phrases). It finds candidates for review; whether two provisions are legally redundant is a judgment for the reader.</footer>
-  </section>
-</main>
+  </form>
+  <p class="ask-note">Answers are generated from the text shown here and can be wrong. Open each cited provision to check. Not legal advice.</p>
+</aside>
 
-<script>
-const $ = id => document.getElementById(id);
-const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const STOP = new Set("a an and are as at be been being but by for from had has have if in into is it its no nor not of on or other so such than that the their them then there thereof thereto these they this those to under upon was were which who whom will with within without any all may shall".split(" "));
-const CLASS = {
-  dup:{label:"Near-duplicate", note:"Near-identical wording. Candidate for consolidation or a cross-reference."},
-  ov:{label:"Substantial overlap", note:"Same subject with partly shared wording. Check for inconsistent duties, rates or definitions."},
-  rel:{label:"Related", note:"Similar subject matter in different words. Review manually."}
-};
-let state = null;
-
-/* ---------- parsing ---------- */
-function parseAct(text){
-  const lines = text.replace(/\r/g,"").split("\n");
-  const secs = []; let cur = null, last = 0;
-  for (const raw of lines){
-    const line = raw.trim();
-    if (!line) continue;
-    const m = line.match(/^(\d{1,3})([A-Z]{0,2})\.\s+(\S.*)$/);
-    if (m){
-      const n = +m[1];
-      const ok = last === 0 ? n <= 2 : (n === last && m[2]) || (n > last && n <= last + 3);
-      if (ok && /^["“(]?[A-Z]/.test(m[3])){
-        last = n;
-        const h = m[3].match(/^([^—–]{3,140}?)\.?\s*(?:—|–|\.-|:-)+\s*(.*)$/);
-        cur = {num:m[1]+m[2], heading:h ? h[1].trim() : "", lines:[h ? h[2] : m[3]]};
-        secs.push(cur); continue;
-      }
-    }
-    if (/^(CHAPTER|PART)\s+[IVXLC\d]+/i.test(line)) continue;
-    if (cur) cur.lines.push(line);
-  }
-  let out = secs;
-  if (secs.length < 2){ // no numbered sections found: fall back to paragraphs
-    out = text.split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 40)
-      .map((p,i) => ({num:"¶"+(i+1), heading:"", lines:[p]}));
-  }
-  return out.map(s => {
-    const body = s.lines.join("\n").replace(/\n(?!\s*\([0-9a-zA-Z]{1,4}\))/g," ").replace(/[ \t]+/g," ").trim();
-    return {num:s.num, heading:s.heading || body.slice(0,60).replace(/\s+\S*$/,"")+"…", body};
-  }).filter(s => s.body.length > 0);
-}
-
-/* ---------- similarity ---------- */
-const words = t => (t.toLowerCase().match(/[a-z0-9]+/g) || []);
-function analyse(A, B){
-  const docs = [...A, ...B], df = new Map();
-  for (const d of docs){
-    const all = words(d.heading + " " + d.body);
-    d.tri = new Set(); const w = words(d.body);
-    for (let i = 0; i + 2 < w.length; i++) d.tri.add(w[i]+" "+w[i+1]+" "+w[i+2]);
-    d.tf = new Map();
-    for (const x of all) if (!STOP.has(x) && x.length > 1 && !/^\d+$/.test(x)) d.tf.set(x,(d.tf.get(x)||0)+1);
-    for (const x of d.tf.keys()) df.set(x,(df.get(x)||0)+1);
-  }
-  for (const d of docs){
-    let n = 0;
-    for (const [x,c] of d.tf){ const v = (1+Math.log(c))*(Math.log((docs.length+1)/(df.get(x)+1))+1); d.tf.set(x,v); n += v*v; }
-    d.norm = Math.sqrt(n) || 1;
-  }
-  const pairs = [];
-  A.forEach((a,i) => B.forEach((b,j) => {
-    if (a.tf.size < 3 || b.tf.size < 3) return;
-    let dot = 0; const [s,l] = a.tf.size < b.tf.size ? [a,b] : [b,a];
-    for (const [x,v] of s.tf){ const u = l.tf.get(x); if (u) dot += v*u; }
-    const cos = dot/(a.norm*b.norm);
-    if (cos < 0.2) return;
-    let sh = 0; const [ts,tl] = a.tri.size < b.tri.size ? [a.tri,b.tri] : [b.tri,a.tri];
-    for (const t of ts) if (tl.has(t)) sh++;
-    const cont = ts.size ? sh/ts.size : 0;
-    const cls = (cont >= 0.7 || cos >= 0.85) ? "dup" : (cos >= 0.55 || cont >= 0.3) ? "ov" : "rel";
-    pairs.push({i,j,cos,cont,cls});
-  }));
-  pairs.sort((p,q) => q.cos - p.cos);
-  return pairs;
-}
-
-function highlight(text, otherTri){
-  const toks = [...text.matchAll(/[A-Za-z0-9]+/g)], on = new Array(toks.length).fill(false);
-  for (let i = 0; i + 2 < toks.length; i++)
-    if (otherTri.has((toks[i][0]+" "+toks[i+1][0]+" "+toks[i+2][0]).toLowerCase())) on[i] = on[i+1] = on[i+2] = true;
-  let out = "", pos = 0, i = 0;
-  while (i < toks.length){
-    if (!on[i]){ i++; continue; }
-    let j = i; while (j + 1 < toks.length && on[j+1]) j++;
-    const s = toks[i].index, e = toks[j].index + toks[j][0].length;
-    out += esc(text.slice(pos,s)) + "<mark>" + esc(text.slice(s,e)) + "</mark>"; pos = e; i = j + 1;
-  }
-  return out + esc(text.slice(pos));
-}
-
-/* ---------- rendering ---------- */
-function visiblePairs(){
-  const thr = +$("thr").value/100;
-  let ps = state.pairs.filter(p => p.cos >= thr);
-  if ($("best").checked){ const seen = new Set(); ps = ps.filter(p => !seen.has(p.i) && seen.add(p.i)); }
-  return ps;
-}
-function render(){
-  const {A,B,tA,tB} = state, ps = visiblePairs();
-  $("thrv").textContent = $("thr").value + "%";
-  const count = c => ps.filter(p => p.cls === c).length;
-  const covered = new Set(ps.map(p => p.i)).size;
-  $("stats").innerHTML = [
-    [A.length+" / "+B.length, "Sections in A / B"],
-    [count("dup"), "Near-duplicate pairs"],
-    [count("ov"), "Substantial overlaps"],
-    [count("rel"), "Related pairs"],
-    [Math.round(100*covered/A.length)+"%", "of Act A's sections have a match in B"]
-  ].map(([v,l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
-
-  const rank = {dup:3, ov:2, rel:1};
-  const map = (secs, key, name) => {
-    const best = {};
-    ps.forEach((p,idx) => { const c = best[p[key]]; if (!c || rank[p.cls] > rank[ps[c.idx].cls]) best[p[key]] = {idx}; });
-    return `<div class="map"><div class="name" title="${esc(name)}">${esc(name)}</div><div class="chips">` +
-      secs.map((s,k) => best[k] ? `<span class="chip ${ps[best[k].idx].cls}" data-p="${best[k].idx}" title="${esc(s.heading)}">${esc(s.num)}</span>`
-                                : `<span class="chip" title="${esc(s.heading)} (no match)">${esc(s.num)}</span>`).join("") + `</div></div>`;
-  };
-  $("maps").innerHTML = map(A,"i",tA) + map(B,"j",tB);
-
-  if (!ps.length){ $("list").innerHTML = '<div class="empty">No pairs at this similarity level. Lower the minimum.</div>'; $("detail").innerHTML = ""; return; }
-  if (state.sel >= ps.length) state.sel = 0;
-  $("list").innerHTML = ps.map((p,idx) => `<div class="pair${idx === state.sel ? " sel" : ""}" data-p="${idx}">
-    <div class="top"><span class="badge ${p.cls}">${CLASS[p.cls].label}</span><span class="pct">${Math.round(p.cos*100)}%</span></div>
-    <div class="t"><i>A §${esc(A[p.i].num)}</i> ${esc(A[p.i].heading)}</div>
-    <div class="t"><i>B §${esc(B[p.j].num)}</i> ${esc(B[p.j].heading)}</div></div>`).join("");
-  const p = ps[state.sel], a = A[p.i], b = B[p.j];
-  $("detail").innerHTML = `<div class="head"><span class="badge ${p.cls}">${CLASS[p.cls].label}</span>
-    <span><b>${Math.round(p.cos*100)}%</b> similarity</span><span><b>${Math.round(p.cont*100)}%</b> shared wording</span></div>
-    <p class="note">${CLASS[p.cls].note} Highlighted text appears in both sections.</p>
-    <div class="side">
-      <div><div class="act">${esc(tA)}</div><h3>Section ${esc(a.num)}. ${esc(a.heading)}</h3><div class="body">${highlight(a.body,b.tri)}</div></div>
-      <div><div class="act">${esc(tB)}</div><h3>Section ${esc(b.num)}. ${esc(b.heading)}</h3><div class="body">${highlight(b.body,a.tri)}</div></div>
-    </div>`;
-}
-
-function compare(){
-  $("msg").textContent = "";
-  const A = parseAct($("textA").value), B = parseAct($("textB").value);
-  if (!A.length || !B.length){ $("msg").textContent = "Add text for both Acts first."; return; }
-  state = {A, B, tA:$("titleA").value.trim() || "Act A", tB:$("titleB").value.trim() || "Act B", pairs:analyse(A,B), sel:0};
-  $("results").style.display = "block";
-  render();
-  $("results").scrollIntoView({behavior:"smooth"});
-}
-
-/* ---------- files ---------- */
-const loadScript = src => new Promise((ok,no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => no(new Error("Could not load "+src)); document.head.append(s); });
-async function readFile(f){
-  const ext = f.name.split(".").pop().toLowerCase();
-  if (ext === "pdf"){
-    const base = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
-    if (!window.pdfjsLib){ await loadScript(base+"pdf.min.js"); pdfjsLib.GlobalWorkerOptions.workerSrc = base+"pdf.worker.min.js"; }
-    const pdf = await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise; let out = "";
-    for (let n = 1; n <= pdf.numPages; n++){
-      const tc = await (await pdf.getPage(n)).getTextContent(); let y = null;
-      for (const it of tc.items){ const iy = Math.round(it.transform[5]); if (y !== null && Math.abs(iy-y) > 2) out += "\n"; out += it.str; y = iy; }
-      out += "\n";
-    }
-    return out;
-  }
-  if (ext === "docx"){
-    if (!window.mammoth) await loadScript("https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js");
-    return (await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value;
-  }
-  return f.text();
-}
-for (const k of ["A","B"]) $("file"+k).addEventListener("change", async e => {
-  const f = e.target.files[0]; if (!f) return;
-  $("msg").textContent = "Reading "+f.name+"…";
-  try {
-    $("text"+k).value = await readFile(f);
-    if (!$("title"+k).value) $("title"+k).value = f.name.replace(/\.[^.]+$/,"");
-    $("msg").textContent = "";
-  } catch(err){ $("msg").textContent = "Could not read "+f.name+": "+err.message; }
-});
-
-/* ---------- events ---------- */
-$("go").onclick = compare;
-$("thr").oninput = () => { state.sel = 0; render(); };
-$("best").onchange = () => { state.sel = 0; render(); };
-document.addEventListener("click", e => {
-  const el = e.target.closest("[data-p]"); if (!el || !state) return;
-  state.sel = +el.dataset.p; render();
-  if (el.classList.contains("chip")) document.querySelector(".pair.sel")?.scrollIntoView({block:"nearest"});
-});
-$("csv").onclick = () => {
-  const {A,B} = state, q = s => '"'+String(s).replace(/"/g,'""')+'"';
-  const rows = [["Class","Similarity %","Shared wording %","Act A section","Act A heading","Act B section","Act B heading"],
-    ...visiblePairs().map(p => [CLASS[p.cls].label, Math.round(p.cos*100), Math.round(p.cont*100), A[p.i].num, A[p.i].heading, B[p.j].num, B[p.j].heading])];
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([rows.map(r => r.map(q).join(",")).join("\n")],{type:"text/csv"}));
-  a.download = "statute-overlaps.csv"; a.click();
-};
-
-/* ---------- sample (illustrative text written for this demo, not real legislation) ---------- */
-const SAMPLE_A = `CHAPTER I
-1. Short title, extent and commencement.—(1) This Act may be called the Labour Welfare Fund Act.
-(2) It extends to the whole of the State.
-(3) It shall come into force on such date as the Government may, by notification in the Gazette, appoint.
-2. Definitions.—In this Act, unless the context otherwise requires,—
-(a) "Board" means the Labour Welfare Fund Board constituted under section 4;
-(b) "employee" means any person who is employed for hire or reward to do any work, skilled or unskilled, manual, clerical, supervisory or technical, in an establishment;
-(c) "employer" means any person who employs, whether directly or through another person, one or more employees in an establishment;
-(d) "Fund" means the Labour Welfare Fund established under section 3.
-CHAPTER II
-3. Establishment of the Fund.—(1) The Government shall establish a fund to be called the Labour Welfare Fund.
-(2) There shall be credited to the Fund—
-(a) the contributions paid under section 5;
-(b) all fines realised from employees;
-(c) any grants or loans made by the Government;
-(d) any voluntary donations.
-4. Constitution of the Board.—(1) The Government shall, by notification in the Gazette, constitute a Board to be called the Labour Welfare Fund Board for the purpose of administering the Fund.
-(2) The Board shall be a body corporate having perpetual succession and a common seal and shall by the said name sue and be sued.
-(3) The Board shall consist of such number of members, not exceeding fifteen, as the Government may appoint, representing employers, employees and the Government in equal numbers.
-5. Contribution to the Fund.—(1) Every employee shall contribute to the Fund a sum of twenty rupees per half-year, and every employer shall, in respect of each such employee, contribute a sum of forty rupees per half-year.
-(2) The employer shall pay to the Board both contributions before the 15th day of July and the 15th day of January in every year.
-6. Unpaid accumulations.—All wages, bonus and gratuity remaining unclaimed for three years from the date on which they became due shall be deemed to be abandoned property and shall be paid to the Board at such intervals as may be prescribed.
-7. Recovery of arrears.—Any sum payable to the Fund under this Act shall, without prejudice to any other mode of recovery, be recoverable as an arrear of land revenue.
-8. Penalty.—Whoever contravenes any provision of this Act or of any rule made thereunder shall be punishable with fine which may extend to five thousand rupees.
-9. Power to make rules.—(1) The Government may, by notification in the Gazette, make rules for carrying out the purposes of this Act.
-(2) Every rule made under this Act shall be laid, as soon as may be after it is made, before the Legislative Assembly.`;
-const SAMPLE_B = `1. Short title and commencement.—(1) This Act may be called the Shops and Commercial Establishments Workers' Welfare Fund Act.
-(2) It shall come into force on such date as the Government may, by notification in the Gazette, appoint.
-2. Definitions.—In this Act, unless the context otherwise requires,—
-(a) "Board" means the Shops and Commercial Establishments Workers' Welfare Fund Board constituted under section 3;
-(b) "employer" means any person who employs, whether directly or through another person, one or more workers in an establishment;
-(c) "establishment" means a shop or a commercial establishment;
-(d) "worker" means any person who is employed for hire or reward to do any work, skilled or unskilled, manual or clerical, in an establishment.
-3. Constitution of the Board.—(1) The Government shall, by notification in the Gazette, constitute a Board to be called the Shops and Commercial Establishments Workers' Welfare Fund Board for the purpose of administering the Fund.
-(2) The Board shall be a body corporate having perpetual succession and a common seal and shall by the said name sue and be sued.
-(3) The Board shall consist of such number of members, not exceeding twelve, as the Government may appoint.
-4. Workers' Welfare Fund.—(1) There shall be constituted a fund to be called the Shops and Commercial Establishments Workers' Welfare Fund.
-(2) The Fund shall consist of the contributions paid under section 6, any grants or loans made by the Government, and any voluntary donations.
-5. Registration of establishments.—Every employer shall, within three months of the commencement of this Act, apply to the Board in the prescribed form for the registration of the establishment, and the Board shall issue a certificate of registration.
-6. Contribution to the Fund.—(1) Every worker shall contribute to the Fund a sum of twenty rupees per month, and every employer shall, in respect of each such worker, contribute a sum of twenty rupees per month.
-(2) The employer shall pay to the Board both contributions before the fifth day of the succeeding month.
-7. Benefits.—The Fund shall be utilised for the payment of pension to workers who have completed sixty years of age, for maternity benefit, for educational assistance to the children of workers, and for such other purposes as may be prescribed.
-8. Recovery of amounts due.—Any sum payable to the Fund under this Act shall, without prejudice to any other mode of recovery, be recoverable as an arrear of land revenue.
-9. Offences.—Any employer who fails to register an establishment or to pay the contribution due under this Act shall be punishable with fine which may extend to ten thousand rupees.
-10. Power to make rules.—(1) The Government may, by notification in the Gazette, make rules for carrying out the purposes of this Act.
-(2) Every rule made under this Act shall be laid, as soon as may be after it is made, before the Legislative Assembly.`;
-$("sample").onclick = () => {
-  $("titleA").value = "Sample: Labour Welfare Fund Act"; $("textA").value = SAMPLE_A;
-  $("titleB").value = "Sample: Shops Workers' Welfare Fund Act"; $("textB").value = SAMPLE_B;
-  compare();
-};
-</script>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="compare.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

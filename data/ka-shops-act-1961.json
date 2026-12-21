@@ -1,0 +1,1500 @@
+{
+ "id": "ka-shops-act-1961",
+ "parts": [
+  {
+   "n": 1,
+   "label": "Act",
+   "title": ""
+  }
+ ],
+ "chapters": [
+  {
+   "n": 1,
+   "label": "Chapter I",
+   "title": "Preliminary",
+   "part": 1,
+   "rules": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "n": 2,
+   "label": "Chapter II",
+   "title": "Registration Of Establishments",
+   "part": 1,
+   "rules": [
+    "4",
+    "6A"
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Chapter III",
+   "title": "Hours Of Work",
+   "part": 1,
+   "rules": [
+    "7",
+    "13"
+   ]
+  },
+  {
+   "n": 4,
+   "label": "Chapter IV",
+   "title": "Annual Leave With Wages",
+   "part": 1,
+   "rules": [
+    "14",
+    "20"
+   ]
+  },
+  {
+   "n": 5,
+   "label": "Chapter V",
+   "title": "Wages And Compensation",
+   "part": 1,
+   "rules": [
+    "21",
+    "23"
+   ]
+  },
+  {
+   "n": 6,
+   "label": "Chapter VI",
+   "title": "Employment Of Children And Women",
+   "part": 1,
+   "rules": [
+    "24",
+    "25"
+   ]
+  },
+  {
+   "n": 7,
+   "label": "Chapter VII",
+   "title": "Enforcement And Inspection",
+   "part": 1,
+   "rules": [
+    "26",
+    "29"
+   ]
+  },
+  {
+   "n": 8,
+   "label": "Chapter VIII",
+   "title": "Offences, Penalties And Procedure",
+   "part": 1,
+   "rules": [
+    "30",
+    "33"
+   ]
+  },
+  {
+   "n": 9,
+   "label": "Chapter IX",
+   "title": "Miscellaneous",
+   "part": 1,
+   "rules": [
+    "34",
+    "44"
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "n": "1",
+   "chapter": 1,
+   "part": 1,
+   "page": 8,
+   "heading": "Short title, extent, commencement and application",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) This Act may be called the [Karnataka] Shops and Commercial Establishments Act, 1961.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) It extends to the whole of the [State of Karnataka].",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) It shall come into force on such [date] as the State Government may by notification appoint.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) (a ) It shall apply, in the first instance, to the areas specified in the Schedule to this Act, and to such other areas in which any of the Acts repealed by section 42 applied.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(b) It shall apply to any other area with effect from such date as the State Government may by notification specify which date shall not be earlier than the expiry of three months from the date of publication of such notification in the official Gazette.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": "2",
+   "chapter": 1,
+   "part": 1,
+   "page": 9,
+   "heading": "Definitions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) “adult” means a person who has completed his eighteenth year;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) “apprentice” means a person aged not less than [fourteen years], who is employed whether on payment of wages or not for the purpose of being trained in any trade, craft or employment in any establishment; [(ba) ‘banking company’ means,— is at the end of the Act.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) the Reserve Bank of India;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) the Banking Company as defined under the Banking Regulations, Act, 1949;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(iii) the State Bank of India constituted under the State Bank of India Act, 1955;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(iv) a Subsidiary Bank as defined in the State Bank of India (Subsidiary Banks) Act, 1959;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(v) a corresponding new bank constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(vi) a corresponding new bank constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980.]",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(c) “child” means a person who has not completed his [fourteenth year];",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) “closed” means not open for the service of any customer or for any business connected with the establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) “commercial establishment” means a commercial or trading or banking or insurance establishment, an establishment or administrative service in which persons employed are mainly engaged in office work, a hotel, restaurant, boarding or eating house, a cafe or any other refreshment house, a theatre or any other place of public amusement or entertainment and includes such establishments as the State Government may by notification declare to be a commercial establishment for the purposes of this Act;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) “day” means a period of twenty-four hours beginning at midnight:",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Provided that in the case of an employee whose hours of work extend beyond midnight, “day” means a period of twenty-four hours beginning from the time when such employment commences irrespective of midnight;",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(g) “employee” means a person wholly or principally employed in or in connection with, any establishment whether working on permanent, periodical, contract or piece-rate wages, or on commission basis, even though he receives no reward for his labour and includes an apprentice, any clerical or other member of the staff of a factory or industrial establishment who falls outside the scope of the Factories Act, 1948, but does not include a member of the employer’s family; and “employed” shall be construed accordingly;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) “employer” means a person having charge of or owning or having ultimate control over the affairs of an establishment and includes members of the family of an employer, a manager, agent or other person acting in the general management or control of an establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) “establishment” means a shop or a commercial establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(j) “family” in relation to an employer means the husband or wife, son, daughter, father, mother, brother or sister of such employer who lives with and is dependent on him;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(k) “Inspector” means an Inspector appointed under section 26 and includes the Chief Inspector and an Assistant Inspector;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(l) “leave” means leave provided for in Chapter IV of this Act;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(m) “night” means a period of at least twelve consecutive hours which shall include the interval between 8 P.M. and 6 A.M.;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(n) “notification” means a notification published in the official Gazette;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(o) “opened” means opened for the service of any customer or for any business, connected with the establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(p) “period of work” means the time during which an employee is at the disposal of the employer;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(q) “prescribed” means prescribed by rules made under this Act; [(r) x x x]",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(s) “register of establishments” means a register maintained for the registration of establishments under this Act;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(t) “registration certificate” means a certificate showing the registration of an establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(u) “shop” means any premises where any trade or business is carried on or where services are rendered to customers, and includes offices, storerooms, godowns, or warehouses, whether in the same premises or otherwise, used in connection with such trade or business, but does not include a commercial establishment or a shop attached to a factory where the persons employed in the shop fall within the scope of the Factories Act, 1948;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(v) “spread over” means the period between the commencement and the termination of the work of an employee on any day;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(w) “wages” shall have the meaning assigned to it in the Payment of Wages Act, 1936 (Central Act IV of 1936);",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(x) “week” means a period of seven days beginning at midnight of Saturday or such other night as may be approved in writing for a particular area by the prescribed authority;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(y) “year” means the year commencing on the first day of January;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(z) “young person” means a person who is not a child and who has not completed his eighteenth year.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": "3",
+   "chapter": 1,
+   "part": 1,
+   "page": 12,
+   "heading": "Exemptions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Nothing in this Act shall apply to,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) offices of or under the Central or State Governments or local authorities, except commercial undertakings;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) any railway service, water transport service, postal, telegraph or telephone service, any system of public conservancy or sanitation or any industry, business or undertaking which supplies power, light or water to the public;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) railway dining cars;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) establishments for the treatment or care of the sick, infirm, or the mentally unfit; [(dd) establishments of the Food Corporation of India;] 1",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) offices of legal practitioners and medical practitioners in which not more than three persons are employed;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) offices of [a banking company];",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) any person employed about the business of any establishment mentioned in clauses (a) to (f) aforesaid;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) persons occupying positions of management in any establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) persons whose work is inherently intermittent such as drivers, care-takers, watch and ward staff, or canvassers; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(j) persons directly engaged in preparatory or complementary work, such as, clearing and forwarding clerks responsible for the despatch of goods.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(2) Nothing contained in section 11 or sub-section (1) of section 12 shall apply to,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) shops dealing mainly in medicines or medical or surgical requisites or appliances;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) clubs, residential hotels, boarding houses, hostels attached to schools or colleges, and establishments maintained in boarding schools in connection with the boarding and lodging of pupils and resident-masters;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Explanation.—“residential hotel” means any premises in which business is carried on bona fide for the supply of dwelling accommodation and meals on payment of a sum of money to a traveller or any member of the public or class of the public.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(c) stalls and refreshment rooms at railway stations, bus stands, ports or aerodromes;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) shops of barbers and hairdressers;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(e) shops dealing mainly in meat, fish, poultry, eggs, dairy produce (except ghee), bread, confectionery, sweets, chocolates, ice, ice cream, cooked food, fruits, flowers, vegetables or green fodder;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(f) shops dealing in articles required for funerals, burials or cremations;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(g) shops dealing in pan (betel leaf), pan with beedies or cigarettes, or liquid refreshments sold retail for consumption on the premises;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(h) shops dealing in newspapers or periodicals, editing sections of newspaper offices and offices of news agencies;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(i) cinemas, theatres and other places of public entertainment and stalls and refreshment rooms attached to such cinemas, theatres and places of public entertainment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(j) establishments for the retail sale of petrol;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(k) shops in regimental institutes, garrison shops and troop canteens in cantonments;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(l) tanneries;",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(m) retail trade carried on at an exhibition or show, if such retail trade is subsidiary or ancillary only to the main purpose of the exhibition or show;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(n) oil-mills and flour-mills not registered under the Factories Act, 1948;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(o) brick and lime kilns;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(p) commercial establishments engaged in the manufacture of bronze and brass utensils so far as it is confined to the process of melting in furnaces. [(q) Information Technology Establishments;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(r) Information Technology enabling services or establishments;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(s) Bio-Technology and Research Centres or establishments of epidemic and other diseases.]",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(3) Notwithstanding anything contained in sub-section (1) or sub-section",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2), the State Government may by notification declare that any establishment or person specified therein shall not be exempt from the operation of such provisions of this Act as may be specified in the notification and that the provisions of this Act specified in such notification shall apply to such establishment or person.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The State Government may by notification exempt establishments where the nature of work is,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(i) intermittent, or",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) seasonal, or",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(iii) for a short duration, not exceeding two months, and it is difficult to enforce the provisions of this Act, -from all or any of the provisions of this Act subject to such conditions as may be specified in the notification.",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "n": "4",
+   "chapter": 2,
+   "part": 1,
+   "page": 14,
+   "heading": "Registration of Establishments",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Within the period specified in sub-section (3), the employer of every establishment shall send to the Inspector of the area concerned, a statement in the prescribed form together with such fees as may be prescribed, containing,—",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) the name of the employer and the manager, if any;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) the postal address of the establishment;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) the name, if any, of the establishment; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) such other particulars as may be prescribed.",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(2) On receipt of the statement and the fees, the Inspector shall, on being satisfied about the correctness of the statement, register the establishment in the register of establishments in such manner as may be prescribed, and shall issue, in a prescribed form, a registration certificate to the employer. The registration certificate shall be prominently displayed at the establishment.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Within thirty days from the date mentioned in column (2) below in respect of an establishment mentioned in column (1), the statement together with fees shall be sent to the Inspector under sub-section (1). Establishments. Date from which the period of thirty days to commence.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(1) (2)",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(i) Establishment existing (i) The date on which this Act on the date on which this comes Into force. Act comes into force.",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) New establishments. (ii) The date on which the establishment commences its work. [(3A) In case the Inspector is not satisfied about the correctness of the statement together with fees under sub-section (3) shall within thirty days from the date of receipt of the same communicate to the employer his decision for refusing to register the establishment with the reasons therefor, failing which the establishment shall be deemed to have been registered.] [(4) A registration certificate issued under sub-section (2), shall be valid for [five years] and shall be renewed [before the expiry of the period of registration certificate] on payment of such fees and in such manner as may be prescribed. [(5) The registration certificate issued or renewed before the commencement of the Karnataka Shops and Commercial Establishments (Amendment) Act, 1997 shall, on such commencement, continue to be valid till the expiry of the period of registration certificate already granted and the employer of every such establishment shall renew his registration certificate before the expiry of such period in accordance with sub-section (4).]] [(6) In case the Inspector is not satisfied about the correctness of the statement or the renewal application or the payment fee prescribed or any other condition of renewal shall within thirty days from the date of receipt of statement together with fees from the employer seeking renewal of registration certificate communicate to the employer his decision for refusing to renew the registration with the reasons therefor, failing which the registration certificate shall be deemed to have been renewed.",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(7) In case the certificate of registration or renewal of registration is not received by any employer within the period specified in sub-section (3A) or (6), the employer shall display a self-certification statement sent by Registered Post with Acknowledgement Due to the Registering Authority for registration or renewal, as the case may be, along with the acknowledgement to that effect stating that he has got the deemed benefit. In case the certificate of registration or renewal of registration as the case may be, is received by the employer subsequently, such self certification shall be replaced with a regular certificate as soon as the same is received.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(8) If any employer has falsely claimed the benefit of deemed registration and has displayed such self certificate under sub-section (7), he shall on conviction be punished with an imprisonment of not less than six months and with a fine which may extend to five thousand rupees] into force.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "5",
+   "chapter": 2,
+   "part": 1,
+   "page": 16,
+   "heading": "Change to be communicated to Inspector",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "It shall be the duty of an employer to notify to the Inspector, in the prescribed form, any change in respect of any information contained in his statement under section 4, within fifteen days after the change has taken place. The Inspector shall, on receiving such notice and on being satisfied about its correctness, make the change in the register of establishments and shall amend the registration certificate or issue a fresh registration certificate, if necessary.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "6",
+   "chapter": 2,
+   "part": 1,
+   "page": 17,
+   "heading": "Closing of establishment to be communicated to Inspector",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The employer shall, within fifteen days of his closing the establishment, notify to the Inspector in writing the date of such closure and return the registration certificate. The Inspector shall, on receiving the information and being satisfied about its correctness, remove such establishment from the register of establishments and cancel the registration certificate:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that if the Inspector does not receive the information, but is otherwise satisfied that the establishment has been closed, he may remove such establishment from such register.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "6A",
+   "chapter": 2,
+   "part": 1,
+   "page": 17,
+   "heading": "Issue of appointment orders",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every employer, employing any person in or in connection with his establishment, shall issue an appointment order in writing indicating the name, designation, wage scale of such person and terms and conditions of his employment and serve the same on such person within thirty days from the date of appointment in his establishment:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that in case of employees appointed in any establishment prior to the commencement of the Karnataka Shops and Commercial Establishments (Amendment) Act, 1997, the employer of such establishment shall, if he has not yet issued any appointment order in writing to such employee, communicate in writing to the employee incorporating therein his name, designation and wage scale and the terms and conditions of employment and serve the same on him within thirty days from the date of such commencement.]",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "7",
+   "chapter": 3,
+   "part": 1,
+   "page": 17,
+   "heading": "Daily and weekly hours",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) No employee in any establishment shall be required or allowed to work for more than nine hours on any day and forty-eight hours in any week:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the total number of hours of work including overtime shall not exceed ten hours in any day except on days of stock-taking and preparation of accounts:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided further that the total number of overtime hours worked by an employee does not exceed fifty in a period of three continuous months.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) No young person [x x x] shall be allowed to work in any establishment for more than five hours in a day.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "8",
+   "chapter": 3,
+   "part": 1,
+   "page": 18,
+   "heading": "Extra wages for overtime work",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Where an employee works in any establishment for more than nine hours in any day or for more than forty-eight hours in any week he shall in respect of such overtime work be entitled to wages at twice the rate of normal wages.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) For the purposes of this section “normal wages” means the basic wages plus such allowances, including the cash equivalent of the advantage accruing through the concessional sale to workers of food grains and other articles, as the worker is for the time being entitled to, but does not include a bonus.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The cash equivalent of the advantage accruing through the concessional sale to a worker of food grains and other articles shall be computed as often as may be prescribed on the basis of the maximum quantity of food grains and other articles admissible to a standard family.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Explanation 1.—“standard family” means a family consisting of an employee, his or her spouse and two children below the age of fourteen years requiring in all three adult consumption units.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Explanation 2.—“adult consumption unit” means the consumption unit of a male above the age of fourteen years; and the consumption unit of a female above the age of fourteen years and that of a child below the age of fourteen years shall be calculated at the rates of .8 and .6 respectively of one adult consumption unit.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(4) The State Government may make rules prescribing,-",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(a) the manner in which the cash equivalent of the advantage accruing through the concessional sale to a worker of food grains and other articles shall be computed;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) the registers that shall be maintained in an establishment for the purpose of securing compliance with the provisions of this section.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": "9",
+   "chapter": 3,
+   "part": 1,
+   "page": 18,
+   "heading": "Interval for rest",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The periods of work of an employee in an establishment each day shall be so fixed that no period shall exceed five hours and that no such person shall work for more than five hours before he has had an interval of rest of at least one hour.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "chapter": 3,
+   "part": 1,
+   "page": 19,
+   "heading": "Spreadover",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The periods of work of an employee in an establishment shall be so fixed that, inclusive of his interval for rest, they shall not spreadover more than twelve hours in any day.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "chapter": 3,
+   "part": 1,
+   "page": 19,
+   "heading": "Opening and closing hours",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) No establishment shall on any day, be opened earlier than and closed later than such hours as may be fixed by a notification issued by the State Government:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that any customer who was being served or was waiting to be served in any establishment at the hour fixed for its closing may be served during the quarter of an hour immediately following such hour.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) Before issuing a notification under sub-section (1), the State Government shall hold an enquiry in the prescribed manner.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) The State Government may, for the purpose of this section, fix different hours for different establishments or different classes of establishments or for different areas or for different times of the year.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "chapter": 3,
+   "part": 1,
+   "page": 19,
+   "heading": "Weekly Holidays",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Every establishment shall remain closed for one day of the week. The employer shall fix such date at the beginning of the year, [or within thirty days from the date of commencement of establishments, as the case may be] notify it to the Inspector and specify it in a notice prominently displayed in a conspicuous place in the establishment. The employer shall not alter such date more often than once in three months, shall notify the alteration to the Inspector, and shall make the necessary change in the notice in the establishment.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Notwithstanding anything contained in sub-section (1), the State Government may allow an establishment to remain open throughout the week if it is satisfied that the establishment employs additional staff for meeting the requirements of sub-section (3) of this section.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Every employee in an establishment shall be given at least one whole day in a week as a holiday for rest:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that in establishments in which rest for one-and-a-half days in a week is allowed, such period of rest shall be continued.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(4) It shall not be lawful for an employer to call an employee at, or for an employee to go to, his establishment or any other place for any work in connection with the business of his establishment on a weekly holiday given to the employee under sub-section (3) or on a day on which such establishment remains closed.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) No deduction shall be made from the wages of an employee in any establishment on account of the holiday given to him under sub-section (3). If any employee is employed on daily wages, he shall nonetheless be paid his wages for the weekly holiday.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "chapter": 3,
+   "part": 1,
+   "page": 20,
+   "heading": "Selling outside establishments prohibited after closing hours",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Save as provided by or under any other enactment for the time being in force, no person shall carry on, in or adjacent to a street or public place, the sale of any goods after the hour fixed under section 11 for the closing of establishments dealing in the same class of goods in the locality in which such street or public place is situated:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that nothing in this section shall apply to the sale of newspapers and such other articles as may be exempted by notification by the State Government.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "14",
+   "chapter": 4,
+   "part": 1,
+   "page": 20,
+   "heading": "Application of Chapter",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The provisions of this Chapter shall not operate to the prejudice of any rights to which an employee may be entitled under any other law or under the terms of any award, agreement or contract of service:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that where such award, agreement or contract of service provides for a longer leave with wages or weekly holidays than are provided in this Chapter, the employee shall be entitled to only such longer leave or weekly holidays, as the case may be.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "15",
+   "chapter": 4,
+   "part": 1,
+   "page": 20,
+   "heading": "Annual leave with wages",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "[(1) Every employee in an establishment shall be entitled to leave with wages and shall be allowed to avail such leave for the number of days calculated at the rate of,-",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(i) one day for every twenty days work performed by him, in case of an adult;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "(ii) one day for every fifteen days of work performed by him, in case of a young person;",
+     "level": 3
+    },
+    {
+     "t": "p",
+     "text": "Explanation: For the purpose of this sub-section,—",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) any day of lay-off, by agreement or contract as permissible under the standing order or for any other reasons beyond the employer’s control;",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) in the case of female employee, maternity leave for any number of days not exceeding twelve weeks; and",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) the leave earned in the year prior to that in which the leave is enjoyed: -shall be deemed to be days on which the employee has worked in an establishment for the purposes of computation of leave under this section, but the employee shall not earn leave for that period.] [(2) x x x]",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(3) Every employee shall also be entitled during the first twelve months of continuous service and during every subsequent twelve months of such service in any establishment to leave with wages for a period not exceeding twelve days, on the ground of any sickness incurred or accident sustained by him or for any other reasonable cause.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) If an employee is discharged or dismissed from service during the course of the year he shall be entitled to leave with wages at the rates laid down in sub-section (1) even if he has not worked for the entire period specified in sub-section (1) [x x x] entitling him to earn leave.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) If an employee entitled to any leave under sub-section (3) is discharged or dismissed from service when he is sick or suffering from the result of an accident, the employer shall pay him the amount payable under this Act in respect of the period of the leave to which he was entitled at the time of his discharge or dismissal, in addition to the amount, if any, payable to him under sub-section (4).",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) In calculating leave under this section, fraction of leave of half a day or more shall be treated as one full day’s leave, an fraction of less than half a day shall be omitted.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) If an employee does not in any one calendar year take the whole of the leave allowed to him under sub-section (1) or sub-section (2), as the case may be, any leave not taken by him shall be added to the leave to be allowed to him in the succeeding calendar year:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the total number of the days of leave that may be carried forward to a succeeding year shall not exceed thirty days in the case of an adult and forty days in the case of a young person:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided further that an employee who has applied for leave with wages but has not been given such leave in accordance with any scheme laid down in sub-sections (10) and (11) shall be entitled to carry forward the unavailed leave without any limit.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(8) An employee may at any time apply in writing to the manager of the establishment, not less than ten days before the date on which he wishes his leave to begin, to take all the leave or any portion thereof allowable to him during the calendar year:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that the number of times in which leave may be taken during any year shall not exceed three or such number as may be agreed upon between the employer and the employee.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(9) If any employee wants to avail himself of the leave with wages due to him under sub-section (3), he shall be granted such leave even if the application for leave is not made within the time specified in sub-section (8), and in such a case wages as admissible under section 17 shall be paid not later than fifteen days from the date on which the leave begins.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(10) For the purpose of ensuring continuity of work in an establishment, the employer in agreement with the representatives of employees therein, chosen in the prescribed manner, may formulate a scheme in writing whereby the grant of leave allowable under this section may be regulated.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(11) A scheme formulated under sub-section (10) shall be posted in convenient places in the premises of the establishment and shall be in force for a period for twelve months from the date on which it comes into force and may thereafter be renewed, with or without modification, for a further period of twelve months at a time by the employer in agreement with the representatives of the employees as specified in sub-section (10).",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(12) An application for leave which does not contravene the provisions of sub-section (8) shall not be refused, unless the refusal is in accordance with the scheme for the time being in operation under sub-sections (10) and (11).",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(13) If the employment of an employee who is entitled to leave under sub-section (1) [x x x] is terminated by the employer before he has taken the entire leave to which he is entitled or if having applied for and having not been granted such leave, the employee quits his employment before he has taken the leave, the employer shall pay him the amount payable under section 16 in respect of the leave not taken, and such payment shall be made, where the employment of the employee is terminated by the employer, before the expiry of the second working day after such termination, and where an employee quits his employment, on or before the next pay day.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(14) The unavailed leave of an employee shall not be taken into consideration in computing the period of any notice required to be given before discharge or dismissal.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "16",
+   "chapter": 4,
+   "part": 1,
+   "page": 23,
+   "heading": "Wages during leave period",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) For the leave allowed to him under section 15, an employee shall be paid at the rate equal to the daily average of his total full-time earnings for the days on which he worked during the month immediately preceding his leave, exclusive of any overtime wages and bonus but inclusive of dearness allowance and the cash equivalent of the advantage accruing through the concessional sale to the employee of foodgrains and other articles.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The cash equivalent of the advantage accruing through the concessional sale to the employee of foodgrains and other articles shall be computed as often as may be prescribed on the basis of the maximum quantity of foodgrains and other articles admissible to a standard family.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Explanation. —The explanations to sub-section (3) of section 8 shall be applicable for purposes of determining standard family under this sub- section.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "17",
+   "chapter": 4,
+   "part": 1,
+   "page": 23,
+   "heading": "Payment in advance in certain cases",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An employee who has been allowed leave for not less than four days in the case of an adult, and for not less than five days in the case of a young person, shall before his leave begins, be paid the wages due for the period of leave allowed.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "18",
+   "chapter": 4,
+   "part": 1,
+   "page": 24,
+   "heading": "Mode of recovery of unpaid wages",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Any sum required to be paid by an employer under this Chapter but not paid by him shall be recoverable as delayed wages under the provisions of the Payment of Wages Act, 1936 (Central Act IV of 1936).",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "19",
+   "chapter": 4,
+   "part": 1,
+   "page": 24,
+   "heading": "Power to make rules",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The State Government may, to carry out the purposes of this Chapter, make rules directing employers to keep registers containing such particulars as may be prescribed and requiring the registers to be made available for examination by Inspectors.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "20",
+   "chapter": 4,
+   "part": 1,
+   "page": 24,
+   "heading": "Power to exempt establishment",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Where the State Government is satisfied that the leave rules applicable to employees in an establishment provide benefits which in its opinion are not less favourable than those for which this Chapter makes provision, it may, by notification, exempt the establishment from all or any of the provisions of this Chapter, subject to such conditions as may be specified in the notification.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "21",
+   "chapter": 5,
+   "part": 1,
+   "page": 24,
+   "heading": "Application of the Payment of Wages Act",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Notwithstanding anything contained in the Payment of Wages Act, 1936 (Central Act IV of 1936) (referred to in this section as “the said Act”), the State Government may, by notification, direct that subject to the provisions of sub-section (2), the said Act or any of the provisions thereof as in force on the date of passing of this Act by the State Legislature shall apply to all or any class of employees and their employers in establishments to which this Act applies, and thereupon, the said Act or the provisions thereof shall be applicable to the employers and employees, as if enacted in this Act.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) On the application of the provisions of the said Act to any establishment under sub-section (1), the Inspector appointed under this Act shall be deemed to be the Inspector for the purpose of the enforcement of the provisions of the said Act within the local limits of his jurisdiction.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "22",
+   "chapter": 5,
+   "part": 1,
+   "page": 24,
+   "heading": "Application of the Workmen’s Compensation Act",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The provisions of the Workmen’s Compensation Act, 1923 (Central Act VIII of 1923), as in force on the date of passing of this Act by the State Legislature, and the rules made thereunder by the State Government for the time being in force shall mutatis mutandis apply to employees and employers of shops and commercial establishments.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "23",
+   "chapter": 5,
+   "part": 1,
+   "page": 25,
+   "heading": "Omitted",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Omitted.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "24",
+   "chapter": 6,
+   "part": 1,
+   "page": 25,
+   "heading": "Prohibition of employment of children",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No child shall be required or allowed to work in any establishment.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "25",
+   "chapter": 6,
+   "part": 1,
+   "page": 25,
+   "heading": "Prohibition of employment of women and young persons during night",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No woman, or a young person [x x x], shall be required or allowed to work whether as an employee or otherwise in any establishment during night: [Provided that the State Government may, by notification exempt any establishment of Information Technology or Information Technology enabled service from the provisions of this section relating to employment of women during night subject to the condition that the establishment provides facilities of transportation and security to such women employees and subject to any 1 other condition as may be specified in the notification.]",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "26",
+   "chapter": 7,
+   "part": 1,
+   "page": 25,
+   "heading": "Inspectors",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The State Government may by notification appoint such persons or such class of persons as it thinks fit, to be Inspectors and Assistant Inspectors for the purposes of this Act within such local limits as it may assign to them respectively. [(2) The State Government may, by notification, appoint such public officers as it thinks fit to be additional Inspectors for all or any of the purposes of this Act, within such local limits as it may assign to them respectively.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) In any area where there are more Inspectors than one, the State Government may, by notification, declare the powers which such Inspectors shall respectively exercise.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The [Commissioner of Labour in Karnataka] shall be the Chief Inspector for the purposes of this Act, for the whole of the [State of Karnataka].] 1. Adapted by the Karnataka adaptations of laws order 1973 w.e.f. 1.11.1973.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "27",
+   "chapter": 7,
+   "part": 1,
+   "page": 26,
+   "heading": "Powers and duties of Inspectors",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Subject to any rules made by the State Government in this behalf, an Inspector may, within the area in his jurisdiction,—",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) enter, at all reasonable times and with such assistants, if any, being persons in the service of the State Government, as he thinks fit, any place which is or which he has reasons to believe is, an establishment; (b ) make such examination of the premises and of any prescribed registers, records and notices, and take on the spot or otherwise, evidence of any person as he may deem necessary, for carrying out the purposes of this Act; and (c ) exercise such other powers as may be necessary for carrying out the purposes of this Act:",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "Provided that no person shall be required under this section to answer any question or give any evidence tending to incriminate himself.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "28",
+   "chapter": 7,
+   "part": 1,
+   "page": 26,
+   "heading": "Inspectors to be public servants",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every person appointed or declared under section 26 to be an Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "29",
+   "chapter": 7,
+   "part": 1,
+   "page": 26,
+   "heading": "Employer to produce registers, records, etc., for inspection",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every employer shall on demand, produce for inspection of an Inspector, all registers, records and notices required to be kept under and for the purposes of this Act.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "30",
+   "chapter": 8,
+   "part": 1,
+   "page": 26,
+   "heading": "Penalties",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) Whoever contravenes any of the provisions of section 4, 5, 6, [6A] 7, 9, 10, 11, 12, 13, 15, 16, [x x x] 25 and 39, shall, on conviction, be punished with fine, which, for a first offence, may extend to [one thousand rupees] and, for a second or any subsequent offence, may extend to [two thousand rupees].",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) Whoever contravenes any of the provisions of sections 8, 17, 29 and 34 shall, on conviction, be punished with a fine which may extend to [two hundred and fifty rupees]. [(3) Whoever contravenes the provisions of section 24, shall be punishable with imprisonment for a term which shall not be less than three months but which may extend to six months or with fine which shall not be less than ten thousand rupees, but which may extend to twenty thousand rupees or with both, for the first offence and for the second and subsequent offences, he shall be punishable with imprisonment of a term which shall not be less than six months but which may extend to one year.]",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "31",
+   "chapter": 8,
+   "part": 1,
+   "page": 27,
+   "heading": "Procedure",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) No prosecution under this Act or the rules or orders made thereunder shall be instituted save on a complaint in writing by an Inspector.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) No court inferior to that of a Magistrate of the Second Class shall try any offence punishable under this Act or any rules or orders made thereunder.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "32",
+   "chapter": 8,
+   "part": 1,
+   "page": 27,
+   "heading": "Limitation of prosecutions",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No court shall take cognizance of any offence under this Act or any rule or order made thereunder, unless complaint thereof is made within six months from the day on which the offence is alleged to have been committed.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "33",
+   "chapter": 8,
+   "part": 1,
+   "page": 27,
+   "heading": "Penalty for obstructing Inspectors, etc",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Any person who wilfully obstructs an Inspector in the exercise of any power conferred on him under this Act, or any person lawfully assisting an Inspector in the exercise of such power or who fails to comply with any lawful direction made by an Inspector, shall be punishable with fine which may extend to [five hundred rupees].",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "34",
+   "chapter": 9,
+   "part": 1,
+   "page": 28,
+   "heading": "Maintenance of registers and records and display of notices",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Subject to the general or special orders of the State Government, an employer shall maintain such registers and records and display on the premises of his establishment, such notices as may be prescribed. All such registers and records shall be kept on the premises of the establishment to which they relate.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "35",
+   "chapter": 9,
+   "part": 1,
+   "page": 28,
+   "heading": "Saving of certain rights and privileges",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Nothing in this Act shall affect any rights or privileges which an employee in any establishment is entitled to under any other law, contract, custom or usage, applicable to such establishment, or any award, settlement or agreement binding on the employer and the employee in such establishment, if such rights or privileges are more favourable to him than those to which he would be entitled under this Act.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "36",
+   "chapter": 9,
+   "part": 1,
+   "page": 28,
+   "heading": "Indemnity",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "No suit, prosecution or other legal proceedings shall lie against the State Government or any officer of the State Government for anything which is in good faith done or intended to be done under this Act.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "37",
+   "chapter": 9,
+   "part": 1,
+   "page": 28,
+   "heading": "Delegation of powers",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The State Government may, by notification, authorize any officer or authority, subordinate to it, to exercise any one or more of the powers vested in it by or under this Act, except the powers under sub-sections (3) and (4) of section 1, sub-sections (3) and (4) of section 3, section 19, section 20, section 21, section 26 and section 40 subject to such restrictions and conditions, if any, as may be specified in the notification.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) The exercise of the powers delegated under sub-section (1) shall be subject to control and revision by the State Government or by such persons as may be empowered by it in that behalf. The State Government shall also have power to control and revise the acts and proceedings of any person so empowered.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "38",
+   "chapter": 9,
+   "part": 1,
+   "page": 28,
+   "heading": "Power of Government to suspend provisions of the Act during fairs and festivals",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "On any special occasion in connection with a fair or festival or a succession of public holidays, the State Government may, by notification, suspend for a specified period the operation of all or any of the provisions of this Act.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "39",
+   "chapter": 9,
+   "part": 1,
+   "page": 29,
+   "heading": "Notice of dismissal",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) No employer shall remove or dismiss an employee who has put in service under him continuously for a period of not less than six months, except for a reasonable cause and unless and until one month’s previous notice or pay in lieu thereof has been given to him:",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "Provided that where misconduct of an employee is brought on record with proof at an enquiry held for the purpose, he shall not be entitled to the notice or pay in lieu of such notice.",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(2) An employee removed or dismissed under sub-section (1) shall have a right of appeal to [such officers having jurisdiction over such areas or such classes of employees as may be prescribed] on the ground that there was no reasonable cause for the removal or dismissal or that he has not been guilty of misconduct as held by the employer.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) Where an employee has been removed or dismissed without reasonable cause or without proof of misconduct, the employee shall, where the employer does not agree to reinstate him, be entitled to such compensation as the appellate authority may determine, provided that such compensation shall not exceed an amount calculated at one month’s pay for every year of service [x x x].",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) Any person aggrieved by an order of the appellate authority may apply to the District Judge for a revision of such order and subject to the result of such application the decision of the appellate authority shall be final and binding on both the employer and the person employed.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(5) The amount payable as compensation under this section shall be in addition to any fine payable under section 30 and shall be recoverable as a fine.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(6) No employee who has been awarded compensation under this section shall be entitled to bring a civil suit in respect of the same claim.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(7) If under any other law or under the terms of an award, agreement or contract of service, any employee is entitled to a longer period of notice or to more favourable benefits that are provided in sub-section (1) or sub-section",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) the provisions of the said sub-sections shall have effect as if such period of notice and such benefits had been enacted in this Act.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "40",
+   "chapter": 9,
+   "part": 1,
+   "page": 30,
+   "heading": "Power to make rules",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "(1) The State Government may by notification, make rules to carry out the purposes of this Act.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(2) In particular and without prejudice to the generality of the foregoing power, rules made under sub-section (1) may provide in respect of the health and safety and welfare of employees.",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(3) In making rules under this section, the State Government may provide that a contravention of any rule shall be punishable with a fine which may extend to [two hundred and fifty rupees].",
+     "level": 1
+    },
+    {
+     "t": "p",
+     "text": "(4) The power to make rules conferred by this section is subject to the condition of the rules being made after previous publication.",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "n": "41",
+   "chapter": 9,
+   "part": 1,
+   "page": 30,
+   "heading": "Notifications and rules to be laid before the State Legislature",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Every notification issued under sub-section (3) and sub-section (4) of section 3, sub-section (1) of section 21 and sub-section (1) of section 37 and every rule made under section 40 shall be laid as soon as may be after it is issued or made before each House of the State Legislature while it is in session for a total period of thirty days which may be comprised in one session or in two successive sessions and if before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the notification or rule or both Houses agree that the notification or rule should not be made, the notification or rule, as the case may be, shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything done previously under that notification or rule.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "42",
+   "chapter": 9,
+   "part": 1,
+   "page": 30,
+   "heading": "Repeal and savings",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Bombay Shops and Establishments Act, 1948 (Bombay Act LXXIX of 1948), as in force in the [Belgaum Area], the Hyderabad Shops and Establishments Act, 1951 (Hyderabad Act X of 1951), as in force in the [Gulbarga Area], the Madras Shops and Establishments Act, 1947 (Madras Act XXXVI of 1947), as in force in the [Mangalore and Kollegal Area], and the Mysore Shops and Establishments Act, 1948 (Mysore Act II of 1948), as in force in the Mysore Area, are hereby repealed:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that section 6 of the [Karnataka] General Clauses Act, 1899 ([Karnataka Act] III of 1899) shall be applicable in respect of such repeal and sections 8 and 24 of the said Act shall be applicable as if the said Acts had been repealed and re-enacted by this Act. 1. Adapted by the Karnataka adaptation of laws order 1973 w.e.f. 1.11.1973.",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "n": "43",
+   "chapter": 9,
+   "part": 1,
+   "page": 31,
+   "heading": "Repeal of Central Act XVIII of 1942",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "On and from such date on which this Act applies to any area of the State, the Weekly Holidays Act, 1942 (Central Act XVIII of 1942), shall in such area stand repealed:",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "Provided that such repeal shall not affect,-",
+     "level": 0
+    },
+    {
+     "t": "p",
+     "text": "(a) the previous operation of the said enactment or anything duly done or suffered thereunder; or",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(b) any right, privilege, obligation or liability acquired, accrued or incurred under the said enactment; or",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(c) any penalty, forfeiture or punishment incurred in respect of any offence committed against the said enactment; or",
+     "level": 2
+    },
+    {
+     "t": "p",
+     "text": "(d) any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, forfeiture or punishment as aforesaid; -and any such investigation, legal proceeding or remedy may be instituted, continued or enforced and any such penalty, forfeiture or punishment may be imposed as if this Act had not been applied to that area.",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "n": "44",
+   "chapter": 9,
+   "part": 1,
+   "page": 31,
+   "heading": "Power to remove difficulties",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act in consequence of the transition to the said provisions from the provisions of the Acts in force immediately before the commencement of this Act, the State Government may by notification, make such provisions as appear to it to be necessary or expedient for removing the difficulty.",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "annexes": []
+}
