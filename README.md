@@ -1,10 +1,10 @@
 # Parallax
 
-Read Indian Acts and rules, and check them for duplicate, overlapping or possibly conflicting provisions side by side.
+Parallax finds where Indian laws overlap and conflict. Type the name of one Act and it is read against a library of 79 Acts and sets of rules, showing which provisions are duplicated elsewhere, which overlap, and which set different terms for the same thing.
 
-**Live site:** https://cheys23.github.io/Parallax/
+**Live site:** https://cheys23.github.io/Parallax/ (runs in a browser, nothing to install)
 
-The site opens on a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
+Indian statutes repeat and contradict each other, and courts spend years deciding which one wins. The aim is to give a drafter or researcher a shortlist of provisions to consolidate or harmonise, in place of reading every Act against every other by hand.
 
 **Status:** a project in progress. The site works and can be tried now; the library, the checks and the list of documented conflicts are still being extended.
 
@@ -32,10 +32,11 @@ The work grew out of statutory analysis of state business, welfare fund and cess
 
 - **Similarity:** cosine similarity of TF-IDF weighted words across all sections of both texts.
 - **Shared wording:** the share of three-word phrases in the shorter section that also appear in the other.
+- **Similar in substance:** the same similarity measure over legal concepts in place of words, so that fine, penalty and punishable count as one idea. This finds provisions on the same subject that are worded differently.
+- **Possible conflict in wording:** each provision is split into clauses; a clause is paired with the closest clause on the other side (at least 60% of words in common), and the pair is flagged when the few words that differ include a number on both sides, shall against may, or a negative on one side only. Cross-references, list markers and years are ignored.
+- **Possible conflict in substance:** where two provisions are on the same subject and each states one time limit, prison term, fine or age, the pair is flagged when those differ.
 
-- **Possible conflict:** each provision is split into clauses; a clause is paired with the closest clause on the other side (at least 60% of words in common), and the pair is flagged when the few words that differ include a number on both sides, shall against may, or a negative on one side only. Cross-references, list markers and years are ignored.
-
-These are text measures. They find candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. A flagged difference may be deliberate, and a conflict expressed in different words will not be found.
+These are text measures. They find candidates for review; whether two provisions are legally redundant or in conflict is a judgment for the reader. A flagged difference may be deliberate, and a conflict that turns on legal reasoning, as most of the documented ones do, will not be found.
 
 ## Sources and limits
 
@@ -45,13 +46,15 @@ These are text measures. They find candidates for review; whether two provisions
 - Acts imported from India Code are shown in reading pages of 25 sections because the source does not record chapters per section. Schedules are not included.
 - The Karnataka Shops and Commercial Establishments Act text comes from PRS Legislative Research, not an official site.
 
-## Run it locally
+## Run it
 
-Any static file server works:
+The quickest way is the [live site](https://cheys23.github.io/Parallax/). To run a copy on your own computer you need Git and Python 3:
 
+    git clone https://github.com/CheyS23/Parallax.git
+    cd Parallax
     python3 -m http.server 8000
 
-Then open http://127.0.0.1:8000.
+Then open http://127.0.0.1:8000. There is no build step; any static file server works.
 
 ### AI answers (optional, local only)
 
