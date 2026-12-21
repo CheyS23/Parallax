@@ -259,6 +259,7 @@
           <p class="eyebrow">Welcome to Parallax</p>
           <h1>See where Indian laws overlap and conflict.</h1>
           <p>A selection of ${state.library.length} Acts and sets of rules, mostly central, not a complete collection. Read any of them section by section, or <a href="#compare">check one against the rest</a> for overlapping and possibly conflicting provisions. See <a href="#cases">real conflicts the courts have had to resolve</a>. To open one, pick a State or an area of law, or start typing a name<span class="ai-only">; you can also ask the AI assistant a question in plain language</span>.</p>
+          <p><a class="btn primary" href="#tour">Take the three-minute tour</a></p>
           ${finderHtml(state.library, 'Click for the full list, or start typing a name such as Contract', true)}
           <p class="muted" id="finderEmpty" hidden>Nothing in the library matches that yet. Try fewer letters, another State or another area of law.</p>
         </section>
@@ -459,6 +460,34 @@
             <a class="btn" href="${esc(c.source[1])}" target="_blank" rel="noopener">Source: ${esc(c.source[0])}</a></p>
         </article>`).join('')}</div>
       <p class="muted small">These summaries are a starting point, not legal advice. Each rests on the source linked under it; read the judgment itself and check for later decisions before relying on any of them. The automatic check on the Compare page works on wording and stated terms, so it will not find every conflict of this kind on its own.</p>`;
+  }
+
+  // ---- Tour: a three-minute run-through of what the site does ----
+  function viewTour() {
+    state.current = null;
+    renderToc();
+    document.title = 'Three-minute tour · Parallax';
+    const steps = [
+      ['Start with a real problem', '#cases', 'Open the documented conflicts',
+        'Seven cases where two Acts collided and a court had to choose. Look at "Two Acts each say they override every other law": the real estate Act and the Insolvency Code each claim to prevail over the other.'],
+      ['Watch the tool find that clash', '#compare~rera-2016~insolvency-code-2016', 'Compare the two Acts',
+        'In the list on the left, find section 89 against section 238. The tool pairs the two override clauses as near-duplicates on its own, with the shared wording highlighted.'],
+      ['Check one Act against the whole library', '#compare~code-on-wages-2019~all', 'Scan the Code on Wages',
+        'It reads the Code on Wages against the other 78 texts in a few seconds. The other three labour codes come out on top: four codes passed together that repeat each other.'],
+      ['Find a conflict in substance', '#compare~water-act-1974~air-act-1981', 'Compare the Water Act and Air Act',
+        'Tick "Only possible conflicts". Two Acts on the same subject, largely copied from one another, set different fines and different appeal periods for the same kind of failure.'],
+      ['Read the law itself', '#contract-act-1872-r-73', 'Open section 73 of the Contract Act',
+        'Every provision can be read in full, with a label showing whether the Act is in force and a link to the official source it came from.'],
+    ];
+    main.innerHTML = `
+      <nav class="crumbs"><a href="#library">Home</a></nav>
+      <header class="chapter-head"><h1>A three-minute tour</h1>
+        <p class="muted">Five steps that show what Parallax is for: finding where Indian laws repeat or contradict each other, so there can be fewer of them and less room for confusion. Each step opens the real page; use the browser's back button to return here.</p></header>
+      <ol class="tour">${steps.map(([t, href, btn, note], i) => `<li class="tour-step">
+          <span class="tour-n">${i + 1}</span>
+          <div><h2>${esc(t)}</h2><p>${esc(note)}</p><a class="btn primary" href="${href}">${esc(btn)}</a></div></li>`).join('')}</ol>
+      <section class="notice"><h2>What it does not do</h2>
+        <p>The library is a selection of ${state.library.length} texts, not the whole statute book. The checks work on wording, legal concepts and stated terms such as time limits and fines, so they produce a shortlist for a lawyer to review. They do not decide whether two provisions truly conflict, and they miss conflicts that turn on reasoning alone.</p></section>`;
   }
 
   function viewNotFound() {
@@ -1071,6 +1100,7 @@ The conversation follows.`;
       if (hash === 'acts') return viewLibrary('act');
       if (hash === 'rules') return viewLibrary('rules');
       if (hash === 'cases') return await viewCases();
+      if (hash === 'tour') return viewTour();
       if (hash === 'compare' || hash.startsWith('compare~')) return await viewCompare(hash.split('~').slice(1));
       if (hash === 'search') return state.query ? await viewSearch(state.query) : viewLibrary();
       const m = state.library.filter((x) => hash === x.id || hash.startsWith(x.id + '-'))

@@ -401,3 +401,10 @@ mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1
 .case-acts a { color: inherit; }
 .case-acts .muted a { color: var(--accent); }
 .case-foot { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px !important; }
+
+/* Tour */
+.tour { list-style: none; margin: 8px 0 22px; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.tour-step { display: grid; grid-template-columns: 44px 1fr; gap: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 16px 18px; }
+.tour-n { width: 40px; height: 40px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 600 19px var(--serif); display: grid; place-items: center; }
+.tour-step h2 { font: 600 19px var(--serif); margin: 4px 0 6px; }
+.tour-step p { margin: 0 0 12px; line-height: 1.6; }

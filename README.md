@@ -6,6 +6,12 @@ Read Indian Acts and rules, and check them for duplicate, overlapping or possibl
 
 The site opens on a reader with a library of 79 Acts and sets of rules, and a **Compare** area that runs the redundancy check on any two of them.
 
+## Try it
+
+- **[Three-minute tour](https://cheys23.github.io/Parallax/#tour)**: five steps through the live site, from a real conflict between two Acts to the tool finding it.
+- **[Documented conflicts](https://cheys23.github.io/Parallax/#cases)**: seven cases where two Acts collided and a court had to choose.
+- **[Scan one Act against the library](https://cheys23.github.io/Parallax/#compare~code-on-wages-2019~all)**: the Code on Wages against the other 78 texts.
+
 ## What it does
 
 - **Library:** 73 Acts and 6 sets of rules, found by State, by area of law (family, commercial, insurance, property, labour, criminal and more) or by typing a name.
