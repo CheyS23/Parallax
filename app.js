@@ -830,10 +830,11 @@ The conversation follows.`;
     const count = (c) => ps.filter((p) => p.cls === c).length;
     const covered = new Set(ps.map((p) => p.i)).size;
     const stats = [
-      [same ? cmp.A.length : cmp.A.length + ' / ' + cmp.B.length, same ? 'Provisions checked' : 'Provisions in each'],
+      ...(same ? [[cmp.A.length, 'Provisions checked']]
+        : [[cmp.A.length, 'Provisions in ' + esc(mA.short)], [cmp.B.length, 'Provisions in ' + esc(mB.short)]]),
       [count('dup'), 'Near-duplicate pairs'], [count('ov'), 'Substantial overlaps'], [count('rel'), 'Related pairs'],
       [cmp.pairs.filter((p) => p.conf.length).length, 'Possible conflicts'],
-      [Math.round(100 * covered / Math.max(1, cmp.A.length)) + '%', same ? 'of provisions resemble another one' : 'of the first text has a match in the second'],
+      [Math.round(100 * covered / Math.max(1, cmp.A.length)) + '%', same ? 'of provisions resemble another one' : 'of ' + esc(mA.short) + ' has a match in ' + esc(mB.short)],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
     if (!ps.length) {
       box.innerHTML = `<div class="cmp-stats">${stats}</div><p class="muted">${cmp.conf ? 'No possible conflicts found between these two. Untick the filter to see all matches.' : 'No pairs at this similarity level. Lower the minimum similarity.'}</p>`;
